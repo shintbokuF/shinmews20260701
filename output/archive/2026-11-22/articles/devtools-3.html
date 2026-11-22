@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AIコーディングエージェントの“中間レビュー”を前進させるplannotator、計画を先に直す開発実務が広がる | AI・クラウド ニュースダイジェスト</title>
+<link rel="icon" href="../static/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,700;125,800&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../static/style.css">
+<script data-goatcounter="https://shinmews.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body style="--cat-light:#8A3FE0;--cat-dark:#6B2EB0;--hl:#8A3FE026">
+<header class="masthead">
+  <a class="back-link" href="../index.html">← ダイジェスト一覧へ</a>
+</header>
+
+<main class="article-container">
+  <div class="article-meta">
+    <span class="pill" style="background:#6B2EB0"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></svg>AI開発ツール</span>
+    <span class="article-date">2026-11-22</span>
+  </div>
+  <h1 class="article-title">AIコーディングエージェントの“中間レビュー”を前進させる<mark style="background:#8A3FE026">plannotator</mark>、計画を先に直す開発実務が広がる</h1>
+
+  <div class="three-block">
+    <div class="three-block-head">3行でわかる！今日のニュース</div>
+    <ul><li><mark style="background:#8A3FE026">plannotator</mark>が計画レビュー層を提供する。</li><li><mark style="background:#8A3FE026">Claude Code</mark>などの案を先に直せる。</li><li><mark style="background:#8A3FE026">Copilot</mark>周辺でも実務の整理が進む。</li></ul>
+  </div>
+
+  <div class="summary-pair">
+    <p class="sum-ja">plannotatorは、Claude CodeやCodex、Gemini CLIなどのAIコーディングエージェントが出した計画をブラウザ上で開き、人が文書のように注釈してそのまま戻せるレビュー層だ。GitHub Copilotの利用可能範囲を巡る整理も進むなか、実装前に計画を確認する新しい実務が注目されている。</p>
+    <p class="sum-en">Plannotator is a browser-based review surface for AI coding agents such as Claude Code, Codex, and Gemini CLI. It lets developers annotate an agent’s plan before code is written and send the feedback back to the agent, highlighting a growing middle-review workflow around AI coding assistants.</p>
+  </div>
+
+  <div class="article-body"><p>AIコーディングエージェントの使い方は、コードを自動生成させる段階から、実装前の「計画をどう確認するか」に重心が移りつつある。今回注目されたplannotatorは、その変化を象徴するツールだ。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup></p>
+<p>plannotatorは、Claude CodeやCodex、Gemini CLIなどのエージェントが示したプランをブラウザで開き、まるで文書をレビューするように注釈を付けられる。コメントやマークアップをそのままエージェントへ返せるため、コードが書かれる前に意図のズレを減らす役割を担う。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup></p>
+<p>見た目の特徴も分かりやすい。紹介文では、Google Docのようにハイライトやコメントを付けたり、差分を並べて確認したりできるとしており、レビュー対象が「コード」だけでなく「計画」そのものに広がっていることが分かる。<sup class="cite"><a id="cite-5" href="#ref-5" style="color:#8A3FE0">[5]</a></sup><sup class="cite"><a id="cite-4" href="#ref-4" style="color:#8A3FE0">[4]</a></sup></p>
+<p>この動きは、AI開発ツール全体の運用にも関係する。GitHub Copilotについては、2026年時点の利用整理として、Copilot CLIやCopilotアプリ、Xcodeの対応、OpenCode側の扱いなど、どのアプリでどのプランが使えるかが整理されつつある。<sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup> つまり、各ツールがAIエージェントを前提に広がる一方で、実際の現場では「どのエージェントをどう承認するか」「どこで人が止めるか」という運用設計が重要になっている。<sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup></p>
+<p>plannotatorの価値は、単なる便利UIではない。AIに丸ごと任せるのではなく、最初の計画段階で人がレビューすることで、後戻りのコストを下げ、チームの承認フローに乗せやすくする点にある。Claude Code、Codex、Gemini CLIのような複数のエージェントを横断して使う時代には、こうした中間レビューの共通層が、実務の標準になっていく可能性がある。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup><sup class="cite"><a id="cite-4" href="#ref-4" style="color:#8A3FE0">[4]</a></sup></p></div>
+
+  
+  <div class="references">
+    <div class="ref-head">▼ 関連リンク / References</div>
+    <ol>
+      
+      <li id="ref-1">
+        <a href="https://www.instagram.com/reel/Df41LYBB7ah" target="_blank" rel="noopener noreferrer">Your coding agents finally have one place to answer to. Annotate plans ...</a>
+        <span class="ref-source">— Instagram</span>
+      </li>
+      
+      <li id="ref-2">
+        <a href="https://www.facebook.com/faizan.builds/posts/mark-up-your-ais-plan-before-it-codes-plannotator-opens-your-ai-agents-plan-in-a/122116965741518972" target="_blank" rel="noopener noreferrer">Mark up your AI&#39;s plan before it codes 📝 Plannotator opens ...</a>
+        <span class="ref-source">— Facebook</span>
+      </li>
+      
+      <li id="ref-3">
+        <a href="https://enjoy.dev/blog/github-copilot-subscription-other-apps" target="_blank" rel="noopener noreferrer">Which apps can use your GitHub Copilot plan in 2026: 8 ways compared — Enjoy Agentic Industries</a>
+        <span class="ref-source">— Enjoy Agentic Industries</span>
+      </li>
+      
+      <li id="ref-4">
+        <a href="https://www.instagram.com/p/Dfy4QSaFUiG" target="_blank" rel="noopener noreferrer">Plannotator is a browser-based review surface for AI coding agents. ...</a>
+        <span class="ref-source">— Instagram</span>
+      </li>
+      
+      <li id="ref-5">
+        <a href="https://www.instagram.com/reel/DfzlaCrHFHM" target="_blank" rel="noopener noreferrer">GitHub Finds | Stop approving your AI&#39;s plans blind 🙈 Plannotator lets you ...</a>
+        <span class="ref-source">— Instagram</span>
+      </li>
+      
+    </ol>
+  </div>
+  
+</main>
+
+<footer class="foot">本記事は複数の公開情報を基にAIが作成したオリジナルの日本語解説です。引用元の原文は上記リンクをご参照ください。</footer>
+</body>
+</html>

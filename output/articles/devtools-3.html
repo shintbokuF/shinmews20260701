@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AIネイティブ開発の実践が採用要件に反映、Claude Code・GitHub Copilot・Cursorの自律活用が前提化 | AI・クラウド ニュースダイジェスト</title>
+<title>AIコーディングエージェントの“中間レビュー”を前進させるplannotator、計画を先に直す開発実務が広がる | AI・クラウド ニュースダイジェスト</title>
 <link rel="icon" href="../static/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,23 +19,25 @@
 <main class="article-container">
   <div class="article-meta">
     <span class="pill" style="background:#6B2EB0"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></svg>AI開発ツール</span>
-    <span class="article-date">2026-11-21</span>
+    <span class="article-date">2026-11-22</span>
   </div>
-  <h1 class="article-title">AIネイティブ開発の実践が採用要件に反映、<mark style="background:#8A3FE026">Claude Code</mark>・<mark style="background:#8A3FE026">GitHub Copilot</mark>・<mark style="background:#8A3FE026">Cursor</mark>の自律活用が前提化</h1>
+  <h1 class="article-title">AIコーディングエージェントの“中間レビュー”を前進させる<mark style="background:#8A3FE026">plannotator</mark>、計画を先に直す開発実務が広がる</h1>
 
   <div class="three-block">
     <div class="three-block-head">3行でわかる！今日のニュース</div>
-    <ul><li><mark style="background:#8A3FE026">Cursor</mark>・<mark style="background:#8A3FE026">Copilot</mark>・<mark style="background:#8A3FE026">Claude Code</mark>が役割分担する</li><li>AIで自律実行する開発が実務標準に近づく</li><li>採用要件もAIネイティブ前提へ移る</li></ul>
+    <ul><li><mark style="background:#8A3FE026">plannotator</mark>が計画レビュー層を提供する。</li><li><mark style="background:#8A3FE026">Claude Code</mark>などの案を先に直せる。</li><li><mark style="background:#8A3FE026">Copilot</mark>周辺でも実務の整理が進む。</li></ul>
   </div>
 
   <div class="summary-pair">
-    <p class="sum-ja">AIコーディング支援は、単なる補助機能から「開発の進め方そのもの」を変える前提へ移りつつあります。Cursorはエディタ一体型、Copilotは既存エディタ拡張、Claude Codeはターミナル起点という違いが示され、実務では複数ツールを使い分ける設計が目立ちます。さらに、AIを使ってタスク漏れを減らす自動化や、複数モデルを“乗り継ぐ”発想まで出てきており、採用側もAIネイティブな開発遂行力を求め始めています。</p>
-    <p class="sum-en">AI coding assistance is moving from a convenience feature to a baseline for how software is built. Cursor, GitHub Copilot, and Claude Code embody different workflows—editor-native, extension-based, and terminal-first—and real-world practice increasingly mixes tools rather than choosing just one. Hiring expectations are starting to reflect this shift, favoring developers who can operate AI-native workflows and automate work across tools and models.</p>
+    <p class="sum-ja">plannotatorは、Claude CodeやCodex、Gemini CLIなどのAIコーディングエージェントが出した計画をブラウザ上で開き、人が文書のように注釈してそのまま戻せるレビュー層だ。GitHub Copilotの利用可能範囲を巡る整理も進むなか、実装前に計画を確認する新しい実務が注目されている。</p>
+    <p class="sum-en">Plannotator is a browser-based review surface for AI coding agents such as Claude Code, Codex, and Gemini CLI. It lets developers annotate an agent’s plan before code is written and send the feedback back to the agent, highlighting a growing middle-review workflow around AI coding assistants.</p>
   </div>
 
-  <div class="article-body"><p>AIコーディング支援の議論は、いまや「どのツールが便利か」から「どんな開発の流れを前提にするか」へ移っている。比較の中では、Copilotは既存エディタに入る拡張、CursorはAIを各所に組み込んだ独立エディタ、Claude Codeはターミナルで動き、ファイルやリポジトリ全体をまたいで扱う、という住み分けが示されている <sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup>。この違いは単なるUIの差ではなく、実装・レビュー・修正の進め方そのものを変える。別の比較では、複数のAIコーディングツールを多面的に評価しており、複雑なリファクタリングや開発体験といった観点で、用途ごとの選択が重要になっていることがうかがえる <sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup>。</p>
-<p>現場の空気も、単一ツール依存から「複数AIの使い分け」に寄っている。たとえば、ひとつのモデルにすべてを任せるのではなく、指揮役のAIがサブタスクを切り分けて、得意なモデルへ次々と“乗り継がせる”発想が登場している <sup class="cite"><a id="cite-4" href="#ref-4" style="color:#8A3FE0">[4]</a></sup>。これは、生成結果をそのまま受け取るのではなく、要件整理、実装、検証、修正をAI同士で分担させる開発スタイルだ。さらに、GitHub Copilotなどを使って非エンジニアがシステム間の自動連携を構築した例もあり、AI支援がコード補完の域を超えて業務フローの組み立てに広がっている <sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup>。</p>
-<p>こうした動きは、採用側の期待値にも波及している。たとえば、AIが仕事を速めるほどタスクの抜け漏れが増えるという課題に対し、Claude Codeを開かずに自動で進める発想のツールまで出てきている <sup class="cite"><a id="cite-5" href="#ref-5" style="color:#8A3FE0">[5]</a></sup>。つまり、単にプロンプトを打てる人より、AIに任せる範囲を設計し、漏れを防ぎ、複数ツールをまたいで仕事を前に進められる人が重視される段階に入ったということだ。LangChainのような開発者向けフレームワークも含め、今後は「AIを使える」より「AIを前提に開発を回せる」ことが、採用要件としてより明確に問われていくだろう。</p></div>
+  <div class="article-body"><p>AIコーディングエージェントの使い方は、コードを自動生成させる段階から、実装前の「計画をどう確認するか」に重心が移りつつある。今回注目されたplannotatorは、その変化を象徴するツールだ。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup></p>
+<p>plannotatorは、Claude CodeやCodex、Gemini CLIなどのエージェントが示したプランをブラウザで開き、まるで文書をレビューするように注釈を付けられる。コメントやマークアップをそのままエージェントへ返せるため、コードが書かれる前に意図のズレを減らす役割を担う。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup></p>
+<p>見た目の特徴も分かりやすい。紹介文では、Google Docのようにハイライトやコメントを付けたり、差分を並べて確認したりできるとしており、レビュー対象が「コード」だけでなく「計画」そのものに広がっていることが分かる。<sup class="cite"><a id="cite-5" href="#ref-5" style="color:#8A3FE0">[5]</a></sup><sup class="cite"><a id="cite-4" href="#ref-4" style="color:#8A3FE0">[4]</a></sup></p>
+<p>この動きは、AI開発ツール全体の運用にも関係する。GitHub Copilotについては、2026年時点の利用整理として、Copilot CLIやCopilotアプリ、Xcodeの対応、OpenCode側の扱いなど、どのアプリでどのプランが使えるかが整理されつつある。<sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup> つまり、各ツールがAIエージェントを前提に広がる一方で、実際の現場では「どのエージェントをどう承認するか」「どこで人が止めるか」という運用設計が重要になっている。<sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup></p>
+<p>plannotatorの価値は、単なる便利UIではない。AIに丸ごと任せるのではなく、最初の計画段階で人がレビューすることで、後戻りのコストを下げ、チームの承認フローに乗せやすくする点にある。Claude Code、Codex、Gemini CLIのような複数のエージェントを横断して使う時代には、こうした中間レビューの共通層が、実務の標準になっていく可能性がある。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup><sup class="cite"><a id="cite-4" href="#ref-4" style="color:#8A3FE0">[4]</a></sup></p></div>
 
   
   <div class="references">
@@ -43,28 +45,28 @@
     <ol>
       
       <li id="ref-1">
-        <a href="https://www.youtube.com/watch?v=daMXl-uD0b8" target="_blank" rel="noopener noreferrer">Cursor vs Claude Code vs Copilot: Which AI Coder Actually Wins?</a>
-        <span class="ref-source">— YouTube</span>
+        <a href="https://www.instagram.com/reel/Df41LYBB7ah" target="_blank" rel="noopener noreferrer">Your coding agents finally have one place to answer to. Annotate plans ...</a>
+        <span class="ref-source">— Instagram</span>
       </li>
       
       <li id="ref-2">
-        <a href="https://www.youtube.com/watch?v=kpEcxATW_vk" target="_blank" rel="noopener noreferrer">17 AI Coding Tools RANKED: God Tier to Total Trash! (Cursor vs Copilot vs Claude Code)</a>
-        <span class="ref-source">— YouTube</span>
+        <a href="https://www.facebook.com/faizan.builds/posts/mark-up-your-ais-plan-before-it-codes-plannotator-opens-your-ai-agents-plan-in-a/122116965741518972" target="_blank" rel="noopener noreferrer">Mark up your AI&#39;s plan before it codes 📝 Plannotator opens ...</a>
+        <span class="ref-source">— Facebook</span>
       </li>
       
       <li id="ref-3">
-        <a href="https://ai-keiei.shift-ai.co.jp/chatgpt-vibe-coding-guide" target="_blank" rel="noopener noreferrer">バイブコーディングをChatGPTで始める方法｜実践ステップと導入の ...</a>
-        <span class="ref-source">— SHIFT AI</span>
+        <a href="https://enjoy.dev/blog/github-copilot-subscription-other-apps" target="_blank" rel="noopener noreferrer">Which apps can use your GitHub Copilot plan in 2026: 8 ways compared — Enjoy Agentic Industries</a>
+        <span class="ref-source">— Enjoy Agentic Industries</span>
       </li>
       
       <li id="ref-4">
-        <a href="https://news.nicovideo.jp/watch/nw20012010" target="_blank" rel="noopener noreferrer">AIは「選ぶ」から「乗り継ぐ」時代へ。Claude も ChatGPT もローカルLLMも</a>
-        <span class="ref-source">— Niconico News</span>
+        <a href="https://www.instagram.com/p/Dfy4QSaFUiG" target="_blank" rel="noopener noreferrer">Plannotator is a browser-based review surface for AI coding agents. ...</a>
+        <span class="ref-source">— Instagram</span>
       </li>
       
       <li id="ref-5">
-        <a href="https://x.com/masahirochaen/with_replies" target="_blank" rel="noopener noreferrer">チャエン | デジライズ CEO《重要AIニュースを毎日最速で発信⚡️》</a>
-        <span class="ref-source">— X</span>
+        <a href="https://www.instagram.com/reel/DfzlaCrHFHM" target="_blank" rel="noopener noreferrer">GitHub Finds | Stop approving your AI&#39;s plans blind 🙈 Plannotator lets you ...</a>
+        <span class="ref-source">— Instagram</span>
       </li>
       
     </ol>

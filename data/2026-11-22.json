@@ -1,0 +1,677 @@
+{
+  "date": "2026-11-22",
+  "generated_at": "2026-11-22T02:52:24.009815+00:00",
+  "sections": [
+    {
+      "slug": "japan",
+      "name": "日本国内",
+      "accent": "#D6314B",
+      "accent_dark": "#AA2439",
+      "icon": "torii",
+      "articles": [
+        {
+          "title": "政府、AIで重要システムを総点検へ　予備費100億円でサイバー対策を前倒し",
+          "summary_ja": "政府はサイバー対策の緊急対応として予備費100億円を支出し、AIを使って原則すべての政府機関などの重要システムを2026年度中に点検する方針です。背景には、フロンティアAIの普及で攻撃側・防御側の技術競争が一段と激しくなるという見立てがあります。",
+          "summary_en": "The Japanese government plans to spend 10 billion yen from reserve funds on urgent cyber defense measures and use AI to inspect critical systems across government institutions during fiscal 2026. The move comes as frontier AI is expected to intensify the arms race between attackers and defenders in cybersecurity.",
+          "three_lines": [
+            "政府は予備費100億円で対策を急ぐ。",
+            "AIで重要システムを2026年度中に点検する。",
+            "フロンティアAI時代の攻防が政策を後押しする。"
+          ],
+          "body_ja": "政府がサイバー対策の緊急対応として予備費100億円を投じる方針を示した。柱となるのは、AIを活用して原則すべての政府機関などの重要システムを2026年度中に点検する取り組みで、さらに20億円あまりを前倒し対応に充てる。サイバー防衛を「後追い」ではなく、年度内に広く点検する方向へ一気に引き上げる内容だ。[1]\n\n今回の動きは、単なる予算措置というより、AIを防御側の基盤技術として本格的に組み込む転換点といえる。政府は6日の関係閣僚会議で緊急対策パッケージを示し、あわせて予備費の活用を決める見通しで、政策判断と財政措置を同時に進める構えだ。[1]\n\n一方で、民間側でもフロンティアAI時代の脅威に対応するサイバーセキュリティ支援が打ち出されており、脆弱性対応から復旧体制の整備までを一貫して支える流れが見える。[2] これは、攻撃の高度化に対して、点検・防御・復旧をまとめて設計する需要が強まっていることを示す。政府の予備費投入は、こうした市場の変化と歩調を合わせた動きとも読める。\n\nさらに、ホワイトハッカーの報奨制度が中止相次ぐ一方で、AIがバグ発見を担うようになり、役割分担が変わりつつあるという指摘もある。[3] 人手中心の脆弱性探索から、AIによる自動検出や広域監査へ比重が移るなか、日本政府の今回の施策は、国内のサイバー対策を“AI前提”へ寄せる実務的な一歩と位置づけられそうだ。",
+          "references": [
+            {
+              "id": 1,
+              "title": "政府、サイバー対策に予備費100億円支出へ AIで重要システム点検 - 日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOUA058DB0V01C26A1000000",
+              "source": "日本経済新聞"
+            },
+            {
+              "id": 2,
+              "title": "フロンティアAIの脅威に対応する「サイバーセキュリティ強化 ...",
+              "url": "https://www.nikkei.com/article/DGXZRSP715150_S6A111C2000000",
+              "source": "日本経済新聞"
+            },
+            {
+              "id": 3,
+              "title": "ホワイトハッカー報奨制度の中止相次ぐ　AIがバグ発見、変わる役割 - 日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOUC097UG0Z01C26A1000000",
+              "source": "日本経済新聞"
+            }
+          ],
+          "published_date": "2026-11-22",
+          "category": "japan",
+          "title_highlights": [
+            "100億円",
+            "AI点検"
+          ],
+          "three_lines_highlights": [
+            "100億円",
+            "2026年度",
+            "フロンティアAI"
+          ],
+          "id": "japan-1"
+        }
+      ],
+      "summary": "政府は、フロンティアAIの普及で巧妙化するサイバー攻撃に備え、予備費100億円を投入して重要システムの総点検を前倒しで進める方針です。AIを防御側にも本格活用し、政府機関を中心に脆弱性の洗い出しと対策強化を急ぐ流れが鮮明になっています。"
+    },
+    {
+      "slug": "models",
+      "name": "生成AIモデル",
+      "accent": "#0E8A87",
+      "accent_dark": "#0B6B69",
+      "icon": "chip",
+      "articles": [
+        {
+          "title": "Googleが「Gemini 4 Neon」を発表　Claude Opus 5.5級のコーディング性能を25%安く提供",
+          "summary_ja": "Googleは生成AIモデル群「Gemini 4」シリーズに新たな中核モデル「Gemini 4 Neon」を追加した。コーディング性能はAnthropicのClaude Opus 5.5に並ぶ水準とされる一方、API料金は入力・出力ともに抑えられており、開発者向けの価格競争を一段と強める動きとなる。提供先はGoogle AI StudioのGemini APIやGemini for business、上位課金者向けのGeminiアプリやGoogle Antigravityなどで、同日から順次展開される。[1][4][8]",
+          "summary_en": "Google has launched Gemini 4 Neon, a new model in the Gemini 4 lineup. It is positioned as matching Claude Opus 5.5-level coding performance while undercutting rivals on API pricing, and it begins rolling out across Google’s developer and premium consumer surfaces.[1][4][8]",
+          "three_lines": [
+            "Gemini 4 Neonが性能と価格で競争に挑む。",
+            "Claude Opus 5.5級のコーディング性能をうたう。",
+            "Googleの各種APIと上位サービスで順次提供する。"
+          ],
+          "body_ja": "Googleが発表した「Gemini 4 Neon」は、同社の生成AIモデル群「Gemini 4」ファミリーに加わる新モデルだ。位置づけとしては、より難易度の高い長期タスク向けの「Gemini 4 Carbon」と、日常利用を想定したより速い「Gemini 4 Hydrogen」の中間に置かれる。[2][3][5]\n\n注目点は、性能と価格のバランスだ。ベンチマーク比較では、Gemini 4 Neonはコーディング性能でClaude Opus 5.5に肩を並べる水準とされ、Artificial Analysisの指標でも高い評価を得ている。一方でAPI料金は、入力100万トークンあたり3ドル、キャッシュ済み入力0.15ドル、出力15ドルと示されており、Claude Opus 5.5の4ドル/0.20ドル/20ドルより低い。[1][3][4]\n\nこの価格差は小さく見えても、APIを大量に使う開発現場では効いてくる。VentureBeatはGemini 4 Neonを「Opus 5.5-level coding performance at 25% lower API token prices」と要約しており、Googleが“性能で見劣りしないまま、料金で優位を取りにいく”戦略を明確にした形だ。[1]\n\n比較対象にはOpenAIの「GPT-6.2 Sol」も含まれる。抜粋された比較表では、GPT-6.2 Solは入力2ドル、出力10ドルとさらに安く、AI指標の努力値はGemini 4 Neonより低い。つまり今回の競争は、単純な最安値争いではなく、性能・コスト・用途適性の三つ巴になっている。[1][4]\n\n提供面でもGoogleは面を広げている。Gemini 4 Neonは、Google AI StudioのGemini API有料枠、Gemini for business、そして有償のGoogle AI Pro／Ultra加入者向けのGoogle AntigravityやGeminiアプリで、同日より順次利用可能になるという。[3][6] さらに、付帯情報として、無料枠ではなく有料利用が前提であることも示されており、開発者向けの本格利用を狙ったモデルと読める。[5]\n\n要するにGemini 4 Neonは、Googleが「高性能モデルは高い」という常識に対抗するための切り札だ。Claude Opus 5.5に近い能力を、より低いAPI単価で、しかもGoogleの複数プロダクトに横断投入することで、企業利用と開発者利用の両方を取りにいく。生成AI市場では、モデルの賢さだけでなく、実運用コストがますます勝負を分ける局面に入っている。[1][3][6]",
+          "references": [
+            {
+              "id": 1,
+              "title": "Google launches Gemini 4 Neon with Opus 5.5-level coding performance at 25% lower API token prices",
+              "url": "https://venturebeat.com/technology/google-launches-gemini-4-neon-with-opus-5-5-level-coding-performance-at-25-lower-api-token-prices",
+              "source": "VentureBeat"
+            },
+            {
+              "id": 2,
+              "title": "Google releases Gemini 4 Neon AI model, rivals Claude Opus 5.5 and GPT-6.2 Sol - Digital Trends",
+              "url": "https://www.digitaltrends.com/computing/google-says-gemini-4-neon-can-hang-with-claude-opus-5-5-and-gpt-6-2-sol-for-less",
+              "source": "Digital Trends"
+            },
+            {
+              "id": 3,
+              "title": "Google、「Gemini 4 Neon」を発表 ～「Claude Opus 5.5」「GPT-6.2 Sol」のライバル - 窓の杜",
+              "url": "https://forest.watch.impress.co.jp/docs/news/2157693.html",
+              "source": "窓の杜"
+            },
+            {
+              "id": 4,
+              "title": "Gemini 4 Neon vs GPT-6.2 vs Claude (Same Tests, Side by Side)",
+              "url": "https://www.youtube.com/watch?v=o1vr-A4_uo0",
+              "source": "YouTube"
+            },
+            {
+              "id": 5,
+              "title": "Gemini 4 Neon: Google's $3 Middle Tier, Priced Above Carbon Until December",
+              "url": "https://llm-stats.com/blog/research/gemini-4-neon-launch",
+              "source": "llm-stats.com"
+            },
+            {
+              "id": 6,
+              "title": "Introducing Gemini 4 Neon",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon",
+              "source": "Google Blog"
+            }
+          ],
+          "published_date": "2026-11-22",
+          "category": "models",
+          "title_highlights": [
+            "Gemini 4 Neon",
+            "Claude Opus 5.5",
+            "25% lower"
+          ],
+          "three_lines_highlights": [
+            "Gemini 4 Neon",
+            "Claude Opus 5.5",
+            "GPT-6.2 Sol"
+          ],
+          "id": "models-1"
+        },
+        {
+          "title": "Google、Gemini 4 Neonを公開　2カ月で4本目の新モデル、低コストで“Fable級”を狙う",
+          "summary_ja": "GoogleがGemini 4系の新モデル「Neon」を公開しました。複数のベンチマーク解説では、Neonは上位モデルに迫る性能を保ちながら、タスク単価やトークン単価を抑えた“コスト効率重視”の位置づけです。Google自身はCarbon比で32%安いと説明し、第三者評価でも性能差は小さい一方でコスト優位が確認されています。",
+          "summary_en": "Google has released Gemini 4 Neon, the latest addition to its Gemini 4 lineup. Multiple benchmark reports suggest it delivers near-top-tier performance with a lower per-task cost, positioning it as a cost-efficient option versus Carbon and other peers.",
+          "three_lines": [
+            "Gemini 4 Neonが高性能と低コストを両立した",
+            "Carbon比32%安いとGoogleは説明した",
+            "第三者評価でも性能差は小さいと示した"
+          ],
+          "body_ja": "Googleは2026年11月18日、Gemini 4ファミリーの新モデル「Gemini 4 Neon」を公開しました。今回の投入は、短い期間で複数モデルを連続投入してきた流れの延長にあり、同社が生成AIモデルの更新速度をさらに上げていることを示します。[6][1]\n\nNeonの位置づけは、単純な最上位モデルではなく「性能とコストのバランスを取りにいく中核モデル」です。Googleは、NeonがCarbonよりもタスクあたり32%安いと説明しており、第三者ベンチマークでも高い実力を保ちながら、費用対効果が高いことが確認されています。[6][4]\n\n第三者評価を見ると、Artificial AnalysisではNeon（xhigh）がIntelligence Indexで61点を記録し、Carbon（high）を1点上回りました。特にエージェント型の知識労働、視覚推論、コーディングで小幅な改善が見られ、タスク単価は6.44ドルとCarbonの7.76ドルより約17%低いとされています。[1]\n\n同じ比較を別の視点で見ると、Neonの“標準価格での強さ”がよりはっきりします。Requestyは、Neon highとCarbon highがともにIntelligence Index 60点だった一方、Neonのタスク単価は3.74ドル、Carbonは7.76ドルだったと整理しています。つまり、設定次第では「同程度のスコアを半額近いコストで回せる」場面もあるわけです。[4]\n\nコーディング用途でもNeonは存在感を示しています。Bitoは、GoogleがGemini 4の実用向けモデルとしてCarbon、Hydrogen、Neonの3種を展開していると指摘し、Artificial Analysisの評価ではNeonがCarbonよりインテリジェンス指数で1点、コーディングエージェント指数で4点上、しかも低コストだと紹介しています。[5]\n\nさらにGoogleの公式発表では、Neonは第三者ベンチマークで高い性能を維持しつつ、Carbon比でタスクコストを抑え、Vals indexやAgent Arenaのような評価でも上位帯に入るとされています。これにより、Neonは“最高性能の看板”というより、実運用での採算性を重視する開発者・企業に向けた選択肢として設計されていると読めます。[6]\n\n要するに今回のNeonは、Googleが生成AI競争で「性能競争」だけでなく「どれだけ安く回せるか」という軸でも主導権を取りにいく動きです。OpenAI、Anthropic、Metaとの競争が続くなか、モデルの優劣は単なるスコアではなく、実務1回あたりのコストで比較される段階に入りつつあります。[1][3][6]",
+          "references": [
+            {
+              "id": 1,
+              "title": "Google continues to accelerate its release cadence with Gemini 4 Neon | Artificial Analysis",
+              "url": "https://artificialanalysis.ai/articles/gemini-4-neon-intelligence-gain",
+              "source": "Artificial Analysis"
+            },
+            {
+              "id": 2,
+              "title": "Gemini 4 Neon Review: Pricing, Benchmarks, and Coding Tests - DEV Community",
+              "url": "https://dev.to/studio1hq/-gemini-4-neon-review-pricing-benchmarks-and-coding-tests-pfe",
+              "source": "DEV Community"
+            },
+            {
+              "id": 3,
+              "title": "Gemini 4 Neon vs Carbon: Benchmarks, Cost & Access",
+              "url": "https://www.lindy.ai/blog/gemini-4-neon-vs-gemini-4-carbon",
+              "source": "Lindy"
+            },
+            {
+              "id": 4,
+              "title": "Gemini Neon pricing and benchmarks | Requesty",
+              "url": "https://www.requesty.ai/blog/gemini-neon-pricing-benchmarks",
+              "source": "Requesty"
+            },
+            {
+              "id": 5,
+              "title": "Gemini 4 Neon vs Carbon vs Hydrogen for coding",
+              "url": "https://bito.ai/blog/gemini-4-neon-vs-carbon-hydrogen",
+              "source": "Bito"
+            },
+            {
+              "id": 6,
+              "title": "Introducing Gemini 4 Neon",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon",
+              "source": "Google"
+            }
+          ],
+          "published_date": "2026-11-22",
+          "category": "models",
+          "title_highlights": [
+            "Gemini 4",
+            "Neon",
+            "32%"
+          ],
+          "three_lines_highlights": [
+            "Neon",
+            "32%",
+            "Carbon"
+          ],
+          "id": "models-2"
+        },
+        {
+          "title": "Googleの新AI「Gemini 4 Neon」が示す、モデル選びの新基準",
+          "summary_ja": "Googleが発表したGemini 4 Neonは、1Mトークンの長文コンテキスト、$3/$15のAPI価格、そして広い初日展開で、生成AIの選定軸を「最高性能」一択から用途別へ押し広げる存在になりそうです。コード作業やエージェント用途ではCarbonに迫る一方、価格と速度のバランスでNeonを先に選ぶ判断が現実味を帯びています。",
+          "summary_en": "Google's Gemini 4 Neon combines a 1M-token context window, $3/$15 API pricing, and broad day-one availability, pushing AI model selection toward use-case fit rather than pure peak performance. It appears especially compelling for coding and agent workflows, while making cost-performance tradeoffs more practical.",
+          "three_lines": [
+            "Gemini 4 Neonは、長文処理と価格で選びやすくした。",
+            "コード用途ではCarbon級に迫り、先にNeonを使う流れを作る。",
+            "APIと各製品面で広く展開し、導入経路を増やした。"
+          ],
+          "body_ja": "Googleが投下したGemini 4 Neonは、生成AIの“どれを使うべきか”という判断を少し変えそうです。理由は単純で、Neonが「高性能だが高い」モデルではなく、コード、複雑な文書、エージェントワークフローのような日常的に重い用途へ、かなり素直に入ってくる位置づけだからです。[1]\n\nまず目を引くのは価格です。Gemini APIでは入力100万トークンあたり$3、出力100万トークンあたり$15で、キャッシュ済み入力は$0.15と大きく割り引かれます。さらに1Mトークンのコンテキストウィンドウを備えており、長い文書や複数ファイルをまたぐ作業で使いやすい設計です。[2]\n\n展開面でもNeonは攻めています。Gemini API上のGoogle AI Studio、Gemini for business、Google Antigravity、そして対象のGoogle AI Pro/Ultra加入者向けのGeminiアプリまで、初日から複数の面で使えるようになっています。つまりGoogleは、研究者や開発者だけでなく、業務利用や個人課金ユーザーまでをまとめてNeonに誘導しようとしているわけです。[2][3]\n\n性能面では、「最強モデルを置き換える」というより「最初に選ぶモデル」を狙っている印象です。ツール系の比較では、Neonは日常のコーディング、複雑な文書、エージェント作業に向くとされ、Google AI Pro（月額$19.99）に含まれる標準的な選択肢として案内されています。一方で、最も難しい仕事向けにはCarbonを残す構図です。[1]\n\n第三者評価でも、Neonはコードエージェント領域で存在感を見せています。Artificial Analysisの比較では、Antigravity CLI上でNeonがCoding Agent Index 59を記録し、Carbonの55を上回りました。Claude Code上のClaude Fable 5.2やClaude Opus 5.5と同水準に並ぶ、とされています。[4] ここで重要なのは、Neonが“万能の王者”というより、“実務で使うコード支援の本命候補”として見られていることです。\n\nまた、Google DeepMindのモデルカードは、モデルがAPI経由で下流提供され、利用経路やサブスクリプション階層によってアクセスが変わることを示しています。特別なハードウェアやソフトウェアが不要という点も、導入障壁を下げる要素です。[5] こうした条件は、Neonを「試しやすく、組み込みやすい」モデルにしています。\n\n今回のNeon登場で見えてくるのは、生成AIの競争が単純なベンチマーク競争から、価格、コンテキスト長、配布チャネル、そして“どの作業に最適か”を含めた総合戦へ移っていることです。OpenAI、Anthropic、Googleがそれぞれ強いモデルを出しても、現場では「最強」ではなく「この仕事にちょうどいい」を選ぶ場面が増えています。Neonは、その判断基準をさらに現実的にしたモデルと言えます。[1][2][3][4]",
+          "references": [
+            {
+              "id": 1,
+              "title": "Gemini 4 Neon vs Carbon: Price, Pro vs Ultra & Benchmarks",
+              "url": "https://www.toolcolumn.com/learn/gemini-4-neon-vs-gemini-4-carbon",
+              "source": "toolcolumn.com"
+            },
+            {
+              "id": 2,
+              "title": "Introducing Gemini 4 Neon",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon",
+              "source": "Google Blog"
+            },
+            {
+              "id": 3,
+              "title": "Gemini 4 Neon: $3/$15 Pricing, 1M Context",
+              "url": "https://shattered.io/gemini-4-neon-3-15-pricing-1m-context-four-thinking-levels",
+              "source": "shattered.io"
+            },
+            {
+              "id": 4,
+              "title": "Google continues to accelerate its release cadence with Gemini 4 Neon | Artificial Analysis",
+              "url": "https://artificialanalysis.ai/articles/gemini-4-neon-intelligence-gain",
+              "source": "Artificial Analysis"
+            },
+            {
+              "id": 5,
+              "title": "Gemini 4 Neon - Model Card — Google DeepMind",
+              "url": "https://deepmind.google/models/model-cards/gemini-4-neon",
+              "source": "Google DeepMind"
+            }
+          ],
+          "published_date": "2026-11-22",
+          "category": "models",
+          "title_highlights": [
+            "Gemini 4 Neon",
+            "Google"
+          ],
+          "three_lines_highlights": [
+            "Neon",
+            "Carbon",
+            "1M"
+          ],
+          "id": "models-3"
+        }
+      ],
+      "summary": "Googleの「Gemini 4 Neon」投入を軸に、生成AIモデル市場では“最高性能の単独競争”から、性能とコストの最適点を争う流れが一段と強まっています。Neonは上位モデル級のコーディング性能や長文コンテキストを維持しつつ価格を抑え、用途次第で最上位モデルの代替候補になりうることを示しました。結果として、開発者や企業はモデル選定で性能だけでなく、単価・速度・適用範囲をより重視する局面に入っています。"
+    },
+    {
+      "slug": "cloud",
+      "name": "クラウド",
+      "accent": "#3654D6",
+      "accent_dark": "#28409E",
+      "icon": "cloud",
+      "articles": [
+        {
+          "title": "Microsoft 365障害が突きつけた「単一ベンダー依存」の弱さ　M365事業継続オプション再考が進む",
+          "summary_ja": "Microsoft 365の障害でOutlook、Teams、SharePoint、Copilotまで止まったことを受け、クラウド利用は「止まる前提」で備えるべきだという見方が強まっている。各社の解説では、Microsoft環境の外に待機系を置く方法や、メール継続サービスを組み合わせる案が示されている。",
+          "summary_en": "A Microsoft 365 outage that affected Outlook, Teams, SharePoint, and Copilot has renewed concern over single-vendor dependence. The discussion is shifting toward continuity options outside the Microsoft ecosystem, including standby mail platforms and email gateway services.",
+          "three_lines": [
+            "Microsoft 365障害で業務停止リスクが再認識された。",
+            "別系統の待機環境で継続する案が注目された。",
+            "依存を減らす設計がBCPの論点になった。"
+          ],
+          "body_ja": "Microsoft 365の障害は、単なる一時停止ではなく、クラウドの「集約リスク」をあらためて浮き彫りにした。11月12日の障害ではOutlook、Teams、Copilotなどへのアクセスに支障が出たとされ、日常業務の中核が単一のSaaS基盤に依存している企業ほど影響が大きいことが示された[3]。  \n\n今回の論点は、障害そのものよりも「止まったときにどう続けるか」へ移っている。CloudMは、Microsoft 365が落ちても利用者が待機系に切り替えて、最新のメールや予定を引き継いだまま業務を続ける発想を示している[1]。Connecting Softwareも、Microsoftの外側にあるGoogle Workspaceを待機基盤として使う案を挙げ、Microsoftエコシステムへの依存を下げる方向性を紹介している[2]。  \n\nただし、単純な「乗り換え」は万能ではない。Dual Layer ITは、既存資産を使う方法は低コストだが新規メールが弱く、外部のメールゲートウェイは継続費用が発生するなど、各案にトレードオフがあると整理している[4]。さらに、プラットフォームを変更しても別ベンダーの障害リスクは残り、移行や再教育、連携の再構築にもコストがかかるという指摘もある[5]。  \n\nそのため、最近の議論は「クラウド依存をなくす」ことではなく、「依存を賢く管理する」ことに寄っている。Star Knowledgeは、目的はクラウド依存をゼロにすることではなく、依存をインテリジェントに管理することだと述べている[6]。これは、Microsoft 365を使い続ける企業にとって、事業継続オプションを別途設計し、障害時の運用切り替えを準備しておく必要があることを意味する。  \n\nAI機能の存在感が増すほど、障害の影響はメールや会議を超えて広がる。Channel Insiderが指摘するように、今回の停止ではCopilotも含めて業務基盤全体の信頼性が問われた[3]。クラウド戦略は「便利な機能をどう使うか」だけでなく、「止まった瞬間にどのように業務を守るか」まで含めて設計する段階に入っている。",
+          "references": [
+            {
+              "id": 1,
+              "title": "Microsoft 365 Outage: Build a Continuity Plan | CloudM",
+              "url": "https://www.cloudm.io/blog/microsoft-365-outage-business-continuity-plan",
+              "source": "CloudM"
+            },
+            {
+              "id": 2,
+              "title": "Microsoft 365 Email Continuity - Connecting Software",
+              "url": "https://www.connecting-software.com/microsoft-365-email-continuity",
+              "source": "Connecting Software"
+            },
+            {
+              "id": 3,
+              "title": "Microsoft 365 Outage Highlights Business Continuity Risks",
+              "url": "https://www.channelinsider.com/ai/microsoft-365-outage-business-continuity-msps",
+              "source": "Channel Insider"
+            },
+            {
+              "id": 4,
+              "title": "Microsoft 365 outage: a realistic continuity plan | Dual Layer IT",
+              "url": "https://www.duallayerit.com/blog/microsoft-365-outage-business-continuity",
+              "source": "Dual Layer IT"
+            },
+            {
+              "id": 5,
+              "title": "Mitch Sellers on Facebook: \"Last Thursday’s Microsoft 365 outage took Outlook, Teams, SharePoint, and Copilot offline for hours …\"",
+              "url": "https://www.facebook.com/mitchel.sellers/posts/last-thursdays-microsoft-365-outage-took-outlook-teams-sharepoint-and-copilot-of/10103332363969764",
+              "source": "Facebook"
+            },
+            {
+              "id": 6,
+              "title": "Microsoft 365 Outage: Is Your Business Ready to Respond?",
+              "url": "https://star-knowledge.com/blog/microsoft-365-outage-business-continuity",
+              "source": "Star Knowledge"
+            }
+          ],
+          "published_date": "2026-11-22",
+          "category": "cloud",
+          "title_highlights": [
+            "Microsoft 365",
+            "Copilot"
+          ],
+          "three_lines_highlights": [
+            "Microsoft 365",
+            "待機環境",
+            "BCP"
+          ],
+          "id": "cloud-1"
+        },
+        {
+          "title": "政府系システムで「AWS・Azure・GCP・OCI互換」を前提化、クラウドネイティブ標準が一段進む",
+          "summary_ja": "農林水産省の調達文書で、政府情報システム向けにクラウドネイティブ構成を前提とし、AWS・Azure・GCP・OCIのいずれでも同等システムを構築できる設計思想が明示された。政府系では、特定クラウド専用ではなく、移植性と標準化を重視する流れがより鮮明になっている。",
+          "summary_en": "A Japanese government procurement document makes cloud-native design and cross-cloud portability explicit for government systems, stating that equivalent systems can be built on AWS, Azure, GCP, or OCI. The move signals a stronger emphasis on standardization and vendor-neutral architecture in public-sector IT.",
+          "three_lines": [
+            "政府系調達でクラウド互換を前提化した。",
+            "AWS・Azure・GCP・OCIの同等構築を求めた。",
+            "標準化と移植性が設計の軸になった。"
+          ],
+          "body_ja": "農林水産省の「違法輸入動植物等流通監視システム」整備業務の文書では、システム方式の全体方針として、本システムをクラウドネイティブ構成とし、政府のクラウド方針に準拠した設計にすることが示された。[1] ここで重要なのは、単にクラウド上で動けばよいという話ではなく、「クラウドサービスの提供機能を最大限活用」するアーキテクチャを求めている点だ。[1]\n\nさらに注目すべきは、構築先をガバメントクラウドまたはMAFFクラウドとしつつ、AWS、Azure、GCP、OCIのいずれでも同等のシステムを構築可能と明記していることだ。[1] これは、政府系システムの調達・設計において、特定ベンダーの独自仕様に深く寄せるのではなく、複数クラウドで再現できることを前提にする姿勢が、かなり強くなっていることを示している。[1]\n\nこの設計思想は、政府調達に限らず、企業のクラウド戦略にも影響が大きい。近年は各クラウドがAI機能やマネージドサービスを強化しているが、それをそのまま個別最適で積み上げると、後から別環境へ移す難度が上がる。今回の文書が示すのは、AIを含む新機能を取り込みつつも、移植性や標準化を失わない“クラウドネイティブの作法”を、公共ITの標準に引き上げようとする流れだ。[1]\n\n実務面では、コンテナ、IaC、API中心設計、ステート管理の分離といった、クラウド間で再現しやすい構成がいっそう重視される可能性がある。逆に言えば、特定クラウドの固有機能に過度に依存した設計は、今後の政府系案件では通りにくくなるだろう。[1] 公共分野で“AWS互換”“Azure互換”“GCP互換”“OCI互換”が前提化していくことは、国内のクラウド標準化を押し進めるシグナルとして受け止めたい。[1]",
+          "references": [
+            {
+              "id": 1,
+              "title": "違法輸入動植物等流通監視システム 整備業務",
+              "url": "https://www.maff.go.jp/j/supply/nyusatu/syosei_kozi/attach/pdf/index-494.pdf",
+              "source": "農林水産省"
+            }
+          ],
+          "published_date": "2026-11-22",
+          "category": "cloud",
+          "title_highlights": [
+            "AWS",
+            "Azure",
+            "GCP",
+            "OCI"
+          ],
+          "three_lines_highlights": [
+            "クラウド互換",
+            "AWS・Azure・GCP・OCI",
+            "標準化"
+          ],
+          "id": "cloud-2"
+        },
+        {
+          "title": "Genesys Cloudを軸に、生成AIでコンタクトセンターDXを進める動きが加速",
+          "summary_ja": "Genesys Cloudを基盤に、音声認識と会話分析を組み合わせてコンタクトセンターのDXを進める動きが見えてきました。求人情報では、コールフローやIVR、ルーティングの設計に加え、生成AIや音声認識を活用した業務変革が明示されています。さらに導入事例では、Genesys Cloudの通話音声をGoogle Cloudへ連携し、文字起こしから評価・可視化までをつなぐ構成が示され、クラウド横断の実装が進んでいます。",
+          "summary_en": "Genesys Cloud is increasingly being used as the foundation for contact-center DX, combining speech recognition and conversation analytics with generative AI. Job listings highlight workflow design around call flows, IVR, and routing, while a case study shows call audio being connected to Google Cloud for transcription, evaluation, and visualization.",
+          "three_lines": [
+            "Genesys Cloud基盤でDX推進を強化する。",
+            "生成AIと音声認識で業務変革を進める。",
+            "Google Cloud連携で評価可視化を自動化する。"
+          ],
+          "body_ja": "コンタクトセンターのAI活用は、いまや「応対を効率化する」段階から、「運用そのものを再設計する」段階へ移っています。今回の検索結果からは、その中心にGenesys Cloudを据え、生成AI、音声認識、会話分析を組み合わせて業務変革を進める動きが読み取れます。[1][2]\n\nまず求人情報では、Genesys Cloudを使ったコールフロー、IVR、ルーティング設計が明記されており、単なる保守ではなく「生成AIや音声認識を活用したDX推進・業務変革」を主導する役割が示されています。[2] もう一方の募集でも、全国のコンタクトセンターを支える音声基盤としてGenesys Cloudの企画・設計を担うことが打ち出されており、同基盤が現場運用の中核になっていることがうかがえます。[1]\n\n導入事例では、さらに具体的な実装像が見えます。ヤマトコンタクトサービスの事例では、Genesys Cloudの通話音声をGoogle CloudのCloud Storageへ自動連携し、評価対象の音声を文字起こし、その後にGemini Enterpriseを用いて評価・可視化へつなげる流れが示されています。[3] ここで重要なのは、音声データを保管するだけでなく、抽出・文字起こし・評価までを一気通貫でつなげている点です。人手での品質確認を前提とした運用から、クラウド上での自動処理と分析へ移すことで、CX改善の速度を上げる設計といえます。[3]\n\nまた、導入の決め手として、要件とコストの両面で相談できたこと、さらに内製化の着地点を丁寧にすり合わせられたことが挙げられています。[3] これは、コンタクトセンターのAI化が単発のツール導入ではなく、どこまでを外部に任せ、どこからを内製化するかという運用設計の問題になっていることを示します。Genesys Cloudを中核にしつつ、Google Cloud側の生成AI機能を組み合わせる構成は、その現実解のひとつでしょう。[3]\n\n一方で、Genesysは2026年10月に社内LMS・CRMへの不正アクセスが確認され、一部情報の閲覧またはダウンロードの可能性が公表されています。[4] 検索結果に含まれる範囲では、影響の精査や監視が継続されているとされており、音声基盤や顧客接点を扱うサービスでは、機能拡張と同時にセキュリティ運用の厳格化が欠かせません。[4] コンタクトセンターのAI化は便利さだけでなく、権限管理やデータ取り扱いを含むガバナンス設計が問われる段階に入っています。\n\n総じて見ると、Genesys Cloudは単なる電話基盤ではなく、生成AIと音声認識を載せるための実装土台として位置づけられつつあります。[1][2] そしてGoogle CloudのようなクラウドAI基盤と組み合わせることで、通話音声を分析可能な資産へ変え、応対品質の可視化や改善サイクルの高速化を狙う流れが強まっています。[3] コンタクトセンターDXの次の焦点は、AI機能の導入そのものより、それを日常運用にどう埋め込むかになりそうです。",
+          "references": [
+            {
+              "id": 1,
+              "title": "システム企画（リーダー）／横浜｜年収600～760万円",
+              "url": "https://directscout.recruit.co.jp/job_descriptions/12183296",
+              "source": "directscout.recruit.co.jp"
+            },
+            {
+              "id": 2,
+              "title": "WEBアプリエンジニア（メンバー）／横浜・京都｜年収450～700万円",
+              "url": "https://directscout.recruit.co.jp/job_descriptions/12183273",
+              "source": "directscout.recruit.co.jp"
+            },
+            {
+              "id": 3,
+              "title": "ヤマトコンタクトサービス株式会社様 - 導入事例｜G-gen（ジージェン）",
+              "url": "https://g-gen.co.jp/case-studies/yamato_contact_service",
+              "source": "g-gen.co.jp"
+            },
+            {
+              "id": 4,
+              "title": "2026年個人情報漏洩事件 Tier List 日次更新版 2026-11-18",
+              "url": "https://ytec.cloudfree.jp/forge/assets/breach-database/forge-2026-11-18-r2-public.pdf",
+              "source": "ytec.cloudfree.jp"
+            }
+          ],
+          "published_date": "2026-11-22",
+          "category": "cloud",
+          "title_highlights": [
+            "Genesys Cloud",
+            "生成AI"
+          ],
+          "three_lines_highlights": [
+            "Genesys Cloud",
+            "生成AI",
+            "Google Cloud"
+          ],
+          "id": "cloud-3"
+        }
+      ],
+      "summary": "今日のクラウド分野では、特定ベンダーに依存しすぎない「止まっても継続できる設計」への転換が大きな流れとして鮮明になりました。Microsoft 365障害を契機に事業継続の見直しが進む一方、政府系システムではAWS・Azure・GCP・OCI間での互換性や移植性を前提にしたクラウドネイティブ標準化が前進しています。加えてコンタクトセンターでは、Genesys Cloudを起点に生成AIや音声分析を他クラウドと組み合わせる実装が広がり、クラウドは単独利用から横断・連携型へと進化している様子が見えます。"
+    },
+    {
+      "slug": "devtools",
+      "name": "AI開発ツール",
+      "accent": "#8A3FE0",
+      "accent_dark": "#6B2EB0",
+      "icon": "terminal",
+      "articles": [
+        {
+          "title": "LangSmith for Coding Agentsが公開ベータ、Claude CodeやCopilot/Cursor横断で“成果別コスト計測”へ",
+          "summary_ja": "LangChainは、AI開発エージェントの運用・分析基盤としてLangSmithを拡張し、Claude CodeやCursor、GitHub Copilotなどをまたいで、どの成果にどれだけコストがかかったかを見える化する方向を強めている。生成AIの利用が高額化しやすい中、各社がコーディングエージェントの性能と価格を前面に出して競争する流れを、LangSmithの公開ベータがさらに実務寄りに押し進める形だ。[1][2][3][6][8]",
+          "summary_en": "LangChain is expanding LangSmith into a more practical observability layer for coding agents, aiming to measure cost by outcome across tools such as Claude Code, Cursor and GitHub Copilot. The move lands as AI coding tools become both more widely adopted and more aggressively priced, making cost attribution a central concern.[1][2][3][6][8]",
+          "three_lines": [
+            "LangSmithが公開ベータに入りました。",
+            "Claude CodeやCursorを横断計測します。",
+            "成果別コストの把握を容易にします。"
+          ],
+          "body_ja": "AIコーディング支援は、もはや「使えるか」だけではなく「いくらかかるか」を問われる段階に入っています。AnthropicのClaude Codeは、現場で大きな人気を集める一方、個別案件で「数万ドル規模」の請求を生むこともあると報じられ、エンジニアリング責任者がトークンコストの高さを当然視する場面すら出てきました。[2][6][7]\n\nこうした中でLangChainは、AIエージェントの構築・運用ツール群の一部としてLangSmithを前面に押し出しています。LangChainは直近で3億ドルを調達し、企業がAIエージェントを本番運用するためのプラットフォーム色を強めており、元オープンソースの枠を超えて「エージェント運用の中核」を狙う姿勢が鮮明です。[1]\n\n今回のポイントは、LangSmithがコーディングエージェントの利用実態をまたいで追跡しやすくすることです。対象にはClaude Codeに加え、CursorやGitHub Copilotのような開発者向けツールも含まれ、単純な呼び出し回数やトークン量ではなく、「どの成果に対してどの程度のコストがかかったか」を把握しやすくする狙いがあります。こうした視点は、AI活用を現場導入する企業にとって、実験段階から予算管理段階へ移るうえで重要です。[6][8]\n\n背景には、AIコーディング市場そのものの競争激化があります。MicrosoftはIgniteでCopilotの価格優位を打ち出し、別の文脈では自社のAIコーディングモデルMAI Code 2がClaude Opus 5.5に対して大幅に安い価格帯を主張しました。つまり、性能競争に加えて「誰がより安く開発を加速できるか」が勝負になっています。LangSmithのような計測基盤は、この価格競争を比較可能な形に落とし込む役割を担うことになります。[3][4][5]\n\nさらに、GoogleもAdMobのエージェント機能を通じてClaude Code、Codex、Cursorのようなツールをアプリ広告設定に接続し始めており、AIエージェントは単なるコード生成から、周辺業務までをまたぐ実行主体へ広がっています。利用範囲が広がるほど、企業は「どのツールが、どの仕事で、どれだけ価値を生んだか」を問わざるを得ません。LangSmithの公開ベータは、その答えを探すための観測点として意味を持ちます。[8]\n\n要するに今回の発表は、AI開発ツールの便利機能追加というより、コーディングエージェント時代の原価管理インフラが整い始めた出来事です。Claude Codeの高い利用熱、Copilotの価格訴求、Cursorや各種エージェントの実務浸透が進むほど、成果ベースで費用を測る仕組みの重要性は増していくでしょう。[2][3][6][7]",
+          "references": [
+            {
+              "id": 1,
+              "title": "LangChain raises $300m at a $3bn valuation to help companies run AI agents - The Next Web",
+              "url": "https://thenextweb.com/news/langchain-300m-series-c-3bn-valuation-capitalg-langsmith",
+              "source": "The Next Web"
+            },
+            {
+              "id": 2,
+              "title": "Meet 4 Silicon Valley engineering leaders whose hefty Claude bills explain Anthropic's rise - Business Insider",
+              "url": "https://www.businessinsider.com/anthropic-ipo-claude-code-startups-splurge-on-ai-2026-11",
+              "source": "Business Insider"
+            },
+            {
+              "id": 3,
+              "title": "Microsoft says Copilot beats Claude and ChatGPT on price - The Next Web",
+              "url": "https://thenextweb.com/news/microsoft-copilot-cheaper-than-claude-chatgpt-ignite",
+              "source": "The Next Web"
+            },
+            {
+              "id": 4,
+              "title": "‘My team is building true superintelligence’: Microsoft AI’s Suleyman - The Next Web",
+              "url": "https://thenextweb.com/news/microsoft-mai-code-2-licensed-weights-ignite",
+              "source": "The Next Web"
+            },
+            {
+              "id": 5,
+              "title": "Microsoft says its new AI coding model rivals Claude Opus 5.5 at 5% of the cost - ZDNET",
+              "url": "https://www.zdnet.com/innovation/microsoft-ai-coding-model-rivals-claude-opus-5-5-ignite/",
+              "source": "ZDNET"
+            },
+            {
+              "id": 6,
+              "title": "Meet the miso-making engineer behind Anthropic’s biggest hit product | CNN Business - CNN",
+              "url": "https://www.cnn.com/2026/11/15/tech/anthropic-claude-code-boris-cherny",
+              "source": "CNN Business"
+            },
+            {
+              "id": 7,
+              "title": "Anthropic vs. OpenAI: The Financial Metrics Behind the AI Battle - WSJ",
+              "url": "https://www.wsj.com/tech/ai/anthropic-vs-openai-the-financial-metrics-behind-the-ai-battle-4f5b90c0",
+              "source": "WSJ"
+            },
+            {
+              "id": 8,
+              "title": "Google’s AdMob lets AI agents like Claude Code set up app ads - The Next Web",
+              "url": "https://thenextweb.com/news/google-admob-ai-agents-claude-code-codex-ask-admob",
+              "source": "The Next Web"
+            }
+          ],
+          "published_date": "2026-11-22",
+          "category": "devtools",
+          "title_highlights": [
+            "LangSmith",
+            "Claude Code",
+            "Copilot",
+            "Cursor"
+          ],
+          "three_lines_highlights": [
+            "LangSmith",
+            "Claude Code",
+            "成果別コスト"
+          ],
+          "id": "devtools-1"
+        },
+        {
+          "title": "Claude Codeの“Agent Teams”とClaude in Chrome一般提供で、Anthropicの開発者向けエージェント基盤が広がる",
+          "summary_ja": "Anthropicは、開発者向けのClaude Codeを中心に、複数エージェントを協調させる「Agent Teams」と、ブラウザ操作を支援するClaude in Chromeの一般提供で、AIエージェント基盤を一段広げた。Claude Codeは端末内のコーディング支援から、長時間の自律実行や端末外の作業へ広がっており、開発現場での使い方がより“チーム化”しつつある。[1][2][3]",
+          "summary_en": "Anthropic is broadening its developer agent stack with Agent Teams for coordinated multi-agent work in Claude Code and general availability of Claude in Chrome. The move extends Claude Code beyond the terminal into longer-running, more autonomous workflows and browser-based tasks.[1][2][3]",
+          "three_lines": [
+            "Claude Codeが複数Agent連携へ広がる",
+            "Claude in Chromeが一般提供へ進む",
+            "開発者向け基盤が端末外にも拡張する"
+          ],
+          "body_ja": "Anthropicが開発者向けAIエージェント群の外形を、さらに大きく塗り替えつつある。中心にあるのはClaude Codeで、もともとは社内のコマンドラインツールとして育ち、いまではClaudeデスクトップアプリやAPI、主要クラウドにも広がる製品として位置づけられている。[3] さらにClaude Codeはローカルで動作するのが基本で、クラウドセッションではAnthropic管理の仮想マシン、あるいは利用企業が制御する環境でも同じエンジンを使えるとされる。[2]\n\n今回の注目点は、Claude Codeの使い方が「1つの支援エージェント」から「複数Agentを協調させる運用」へ寄ってきたことだ。検索結果で参照できる範囲でも、AnthropicはClaude Codeを“coding agent”として位置づけ、端末の外でも長時間動作し得る方向に進めている。[3] こうした流れは、単発の補助ではなく、タスクを分担しながら進める開発ワークフローに相性がよい。CursorやGitHub Copilotのような開発支援ツール、LangChain系のagentフレームワークが目指してきた「作業の連鎖」を、Claude Code側もより本格的に取り込み始めた、と見るのが自然だ。[2][3]\n\nもう一つの拡張がClaude in Chromeの一般提供だ。Chrome上で使うClaudeは、ブラウザをまたぐ操作を助ける用途として案内されており、インストールや利用方法を解説する資料も更新されている。[1] これは、コード編集やターミナル操作だけでなく、Webアプリの確認、調査、社内システムの横断利用など、ブラウザ中心の業務へAIエージェントを持ち込む動きだと言える。開発者にとっては、Claude Codeで実装を進め、Chrome上のClaudeで調査や検証を回す、といった役割分担がしやすくなる。[1][3]\n\nAnthropicの今回の展開を俯瞰すると、狙いは明確だ。Claude Codeを核にしながら、ローカル実行、クラウド実行、ブラウザ実行をまたぐエージェント基盤を作り、単独ツールではなく“作業システム”としての完成度を上げようとしている。[2][3] その意味でAgent TeamsとClaude in Chromeの組み合わせは、開発者向けAIの次の競争軸が「賢さ」だけでなく「複数エージェントをどう束ねるか」に移っていることを示す動きでもある。[1][2][3]",
+          "references": [
+            {
+              "id": 1,
+              "title": "Claude in Chrome: How to Install & Use It (+9 Tasks) | Coursiv Blog",
+              "url": "https://coursiv.io/blog/claude-in-chrome",
+              "source": "Coursiv Blog"
+            },
+            {
+              "id": 2,
+              "title": "What Is Claude Code? Features, Plans and History",
+              "url": "https://nhimg.org/claude-code-guide",
+              "source": "nhimg.org"
+            },
+            {
+              "id": 3,
+              "title": "Kiro vs Claude Code: $20 Plans, 1,000 Credits vs Tokens",
+              "url": "https://shattered.io/kiro-vs-claude-code-20-dollar-plans-1000-credits-vs-tokens",
+              "source": "shattered.io"
+            }
+          ],
+          "published_date": "2026-11-22",
+          "category": "devtools",
+          "title_highlights": [
+            "Claude Code",
+            "Agent Teams",
+            "Claude in Chrome"
+          ],
+          "three_lines_highlights": [
+            "Claude Code",
+            "Claude in Chrome",
+            "Agent Teams"
+          ],
+          "id": "devtools-2"
+        },
+        {
+          "title": "AIコーディングエージェントの“中間レビュー”を前進させるplannotator、計画を先に直す開発実務が広がる",
+          "summary_ja": "plannotatorは、Claude CodeやCodex、Gemini CLIなどのAIコーディングエージェントが出した計画をブラウザ上で開き、人が文書のように注釈してそのまま戻せるレビュー層だ。GitHub Copilotの利用可能範囲を巡る整理も進むなか、実装前に計画を確認する新しい実務が注目されている。",
+          "summary_en": "Plannotator is a browser-based review surface for AI coding agents such as Claude Code, Codex, and Gemini CLI. It lets developers annotate an agent’s plan before code is written and send the feedback back to the agent, highlighting a growing middle-review workflow around AI coding assistants.",
+          "three_lines": [
+            "plannotatorが計画レビュー層を提供する。",
+            "Claude Codeなどの案を先に直せる。",
+            "Copilot周辺でも実務の整理が進む。"
+          ],
+          "body_ja": "AIコーディングエージェントの使い方は、コードを自動生成させる段階から、実装前の「計画をどう確認するか」に重心が移りつつある。今回注目されたplannotatorは、その変化を象徴するツールだ。[1][2]\n\nplannotatorは、Claude CodeやCodex、Gemini CLIなどのエージェントが示したプランをブラウザで開き、まるで文書をレビューするように注釈を付けられる。コメントやマークアップをそのままエージェントへ返せるため、コードが書かれる前に意図のズレを減らす役割を担う。[1][2]\n\n見た目の特徴も分かりやすい。紹介文では、Google Docのようにハイライトやコメントを付けたり、差分を並べて確認したりできるとしており、レビュー対象が「コード」だけでなく「計画」そのものに広がっていることが分かる。[5][4]\n\nこの動きは、AI開発ツール全体の運用にも関係する。GitHub Copilotについては、2026年時点の利用整理として、Copilot CLIやCopilotアプリ、Xcodeの対応、OpenCode側の扱いなど、どのアプリでどのプランが使えるかが整理されつつある。[3] つまり、各ツールがAIエージェントを前提に広がる一方で、実際の現場では「どのエージェントをどう承認するか」「どこで人が止めるか」という運用設計が重要になっている。[3]\n\nplannotatorの価値は、単なる便利UIではない。AIに丸ごと任せるのではなく、最初の計画段階で人がレビューすることで、後戻りのコストを下げ、チームの承認フローに乗せやすくする点にある。Claude Code、Codex、Gemini CLIのような複数のエージェントを横断して使う時代には、こうした中間レビューの共通層が、実務の標準になっていく可能性がある。[1][2][4]",
+          "references": [
+            {
+              "id": 1,
+              "title": "Your coding agents finally have one place to answer to. Annotate plans ...",
+              "url": "https://www.instagram.com/reel/Df41LYBB7ah",
+              "source": "Instagram"
+            },
+            {
+              "id": 2,
+              "title": "Mark up your AI's plan before it codes 📝 Plannotator opens ...",
+              "url": "https://www.facebook.com/faizan.builds/posts/mark-up-your-ais-plan-before-it-codes-plannotator-opens-your-ai-agents-plan-in-a/122116965741518972",
+              "source": "Facebook"
+            },
+            {
+              "id": 3,
+              "title": "Which apps can use your GitHub Copilot plan in 2026: 8 ways compared — Enjoy Agentic Industries",
+              "url": "https://enjoy.dev/blog/github-copilot-subscription-other-apps",
+              "source": "Enjoy Agentic Industries"
+            },
+            {
+              "id": 4,
+              "title": "Plannotator is a browser-based review surface for AI coding agents. ...",
+              "url": "https://www.instagram.com/p/Dfy4QSaFUiG",
+              "source": "Instagram"
+            },
+            {
+              "id": 5,
+              "title": "GitHub Finds | Stop approving your AI's plans blind 🙈 Plannotator lets you ...",
+              "url": "https://www.instagram.com/reel/DfzlaCrHFHM",
+              "source": "Instagram"
+            }
+          ],
+          "published_date": "2026-11-22",
+          "category": "devtools",
+          "title_highlights": [
+            "plannotator",
+            "Claude Code"
+          ],
+          "three_lines_highlights": [
+            "plannotator",
+            "Claude Code",
+            "Copilot"
+          ],
+          "id": "devtools-3"
+        }
+      ],
+      "summary": "AI開発ツール分野では、コーディングエージェントの“使える範囲”が広がるだけでなく、どの作業にどれだけコストがかかったかを可視化し、実運用で評価・最適化する流れが強まっています。AnthropicやLangChainの動きに加え、plannotatorのような中間レビュー層も登場し、AIに実装を丸投げするのではなく、計画段階から人が介入して精度と安全性を高める方向へ進んでいます。"
+    },
+    {
+      "slug": "global",
+      "name": "欧米動向",
+      "accent": "#C2871F",
+      "accent_dark": "#96690E",
+      "icon": "globe",
+      "articles": [
+        {
+          "title": "米国AIデータセンター投資で約5972億円損失、SBGの先行投資モデルに重荷",
+          "summary_ja": "ソフトバンクグループは、米国のAIデータセンター向け発電・電力設備の調達計画を見直した結果、5972億円の損失を計上した。前払い金の回収不能や契約修正に伴う費用が含まれ、AIインフラを先行確保する攻めの戦略に大きな逆風が吹いている。",
+          "summary_en": "SoftBank Group booked a ¥597.2 billion loss after revising procurement plans for power-generation equipment for US AI data centers. The charge underscores the financial risk of its aggressive AI infrastructure build-out strategy.",
+          "three_lines": [
+            "米国AIデータセンター向け設備見直しで損失を計上した。",
+            "前払い金や契約修正費が重く利益を圧迫した。",
+            "先行確保型のAI投資戦略に逆風が強まっている。"
+          ],
+          "body_ja": "ソフトバンクグループが、米国のAIデータセンター向けに進めていた発電・電力設備の調達計画を見直し、5972億円（約37億ドル）の損失を計上した。開示資料によると、この損失は2026年11月10日に公表され、先行して設備を押さえる戦略が財務面の重荷になったことを示している[1][2]。\n\n損失の内訳はより示唆的だ。報道によれば、4570億円は返還されない前払い金、1402億円は契約条件の変更に伴う費用だったという。つまり、単なる会計上の評価損ではなく、調達の前倒しと契約の組み替えがそのまま損失に転化した格好だ[2]。AI需要の拡大を見込んで電力インフラを早期確保する手法は、供給確保の面では合理的でも、需要や仕様の変化が起きると一気に損失化しうる[1][3]。\n\n今回の件は、欧米で進むAIインフラ投資の難しさを象徴している。データセンター競争では、GPUや電源設備、送電・発電能力の確保がボトルネックになりやすく、資本投下の順序を誤ると巨額の費用が先に固定化される。ソフトバンクのケースは、AIブームに乗った“急拡大”が、資金効率の面で厳しい点検段階に入ったことを示す[1][2]。\n\n一方で、これはAI投資の失速を意味するとは限らない。むしろ、欧米大手のAI戦略が、モデル開発そのものから電力・半導体・データセンターまで含む総合インフラ競争へ移っていることを映している。今後は、設備の前倒し確保だけでなく、需要見通し、契約の柔軟性、資金調達の組み方をどう最適化するかが、AI覇権争いの成否を左右しそうだ[1][3]。",
+          "references": [
+            {
+              "id": 1,
+              "title": "SoftBank records $3.7bn AI power-equipment loss — CASRAI",
+              "url": "https://casrai.org/news/softbank-ai-data-center-equipment-write-down-2026",
+              "source": "CASRAI"
+            },
+            {
+              "id": 2,
+              "title": "SoftBank's AI Ambitions Meet a $4 Billion Reality Check in US Data Centres",
+              "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/softbank-s-ai-ambitions-meet-a-4-billion-reality-check-in-us-data-centres/70529476",
+              "source": "ad hoc news"
+            },
+            {
+              "id": 3,
+              "title": "AI demand is not contract flexibility - ARKHOS",
+              "url": "https://arkhos.pro/insights/softbank-ai-commitments",
+              "source": "ARKHOS"
+            }
+          ],
+          "published_date": "2026-11-22",
+          "category": "global",
+          "title_highlights": [
+            "5972億円",
+            "AIデータセンター",
+            "SBG"
+          ],
+          "three_lines_highlights": [
+            "5972億円",
+            "前払い金",
+            "AI投資"
+          ],
+          "id": "global-1"
+        },
+        {
+          "title": "EUのAI規制見直し圧力が継続　基底モデル規制をめぐる緩和論が再燃",
+          "summary_ja": "EUのAI規制は、施行後もなお日程の後ろ倒しと適用範囲の調整が続いている。デジタル・オムニバスで高リスクAIの一部義務が先送りされたうえ、基底モデルや透明性義務をめぐる緩和論も再び強まっている。EUは技術主権と国際競争力の両立を掲げるが、現場では規制負担の軽減を求める圧力が根強い。[1][2]",
+          "summary_en": "EU AI regulation continues to face calls for revision even after implementation. The Digital Omnibus has delayed several obligations, and renewed debate is building around easing rules for foundation models and transparency requirements. Brussels is trying to balance sovereignty and competitiveness, but pressure to lighten compliance remains strong.[1][2]",
+          "three_lines": [
+            "EUのAI規制は日程見直しが続く[1]",
+            "基底モデルの緩和論が再燃した[1][2]",
+            "主権と競争力の両立が焦点だ[2]"
+          ],
+          "body_ja": "EUのAI規制は、施行された後も「固まった制度」にはなっていない。検索結果によれば、AI Act自体のタイムラインはすでに動いており、2026年7月27日に施行されたDigital Omnibus on AIによって、単独の高リスクAIシステムに関する義務は2027年12月2日へ、規制対象製品に組み込まれた高リスクAIは2028年8月2日へと先送りされた。[1] つまり、EUはAI規制を強める一方で、実務への適用は段階的に遅らせる方向へ舵を切っている。\n\nこの「後ろ倒し」は、基底モデルの扱いをめぐる議論にも影響している。検索結果では、Article 50の透明性義務が言及されており、AIモデル、とくに基底モデルや大規模モデルに対してどこまで説明責任を課すのかが論点として残っていることがうかがえる。[1] 規制当局としては、利用者保護や透明性を重視したい。一方で、AI開発企業や導入企業から見れば、モデルの公開や文書化、評価対応まで広く求められれば、開発スピードや事業化に重い負担がかかる。今回の緩和論再燃は、まさにその摩擦が再び表面化したものと言える。[1]\n\n背景には、EUが自らの技術戦略を「規制」だけでなく「供給力」の問題として捉え始めていることがある。Brussels Institute for Geopoliticsの分析は、EUにとっての課題を「技術主権の強化」と「国際パートナー向けの代替 विकल्पの提示」という二重のものだと整理している。[2] AIについても、EUはサプライチェーン上の重要な拠点を押さえている一方、それを競争力や交渉力へどう転換するかが問われている。[2] 規制を厳格に保ちすぎれば、域内企業の成長や投資を鈍らせかねない。逆に緩めすぎれば、EUの規制モデルそのものの信頼性が揺らぐ。\n\n今回の見直し圧力は、EUが「世界で最も厳しいAI規制」を目指す段階から、「実際に使われる制度」へと調整する局面に入ったことを示している。とくに基底モデルは、研究開発、クラウド、データセンター、そして下流アプリケーションまで波及するため、ひとたび義務が重くなれば欧州発のAI戦略全体に響きやすい。AI Actのタイムライン変更と透明性義務の扱いは、その象徴だ。[1]\n\nもっとも、EUが規制を緩めるとしても、それは全面撤回ではない。現時点の検索結果から読み取れるのは、EUが高リスク領域の安全性を維持しつつ、企業側の実装負担をどこまで軽くできるかを探っているという構図だ。[1][2] したがって、今後の焦点は「規制を弱めるかどうか」ではなく、「どの義務を、どの順番で、どの範囲にかけるか」に移っていく可能性が高い。EUのAI政策は、理念よりも運用設計の精緻さが試される段階に入っている。[1][2]",
+          "references": [
+            {
+              "id": 1,
+              "title": "Stubb tells Slush that Finland's AI bet runs through data centers, quantum and clean power",
+              "url": "https://complexdiscovery.com/stubb-tells-slush-that-finlands-ai-bet-runs-through-data-centers-quantum-and-clean-power",
+              "source": "complexdiscovery.com"
+            },
+            {
+              "id": 2,
+              "title": "Brussels Institute for Geopolitics – A menu with more choice: Towards",
+              "url": "https://big-europe.eu/publications/2026-11-16-a-menu-with-more-choice-towards-an-international-eu-technology-offer",
+              "source": "big-europe.eu"
+            }
+          ],
+          "published_date": "2026-11-22",
+          "category": "global",
+          "title_highlights": [
+            "AI Act",
+            "基底モデル",
+            "Digital Omnibus"
+          ],
+          "three_lines_highlights": [
+            "AI Act",
+            "基底モデル",
+            "技術主権"
+          ],
+          "id": "global-2"
+        }
+      ],
+      "summary": "欧米では、AIインフラや規制をめぐる「先行して押さえる」動きが、投資負担や制度調整の難しさとして表面化しています。米国ではソフトバンクGの大型先行投資が損失計上に直結し、AIデータセンター確保競争の重さが示されました。一方EUでは、AI規制の厳格化を維持しつつも、競争力との両立を理由に適用緩和や先送りの圧力が続いており、技術推進と規制負担軽減の綱引きが続いています。"
+    }
+  ]
+}
