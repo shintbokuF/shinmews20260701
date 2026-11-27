@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Microsoft Foundryの観測・評価・最適化・検証を結ぶ新機能群、AI開発運用の一体化が進む | AI・クラウド ニュースダイジェスト</title>
+<link rel="icon" href="../static/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,700;125,800&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../static/style.css">
+<script data-goatcounter="https://shinmews.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body style="--cat-light:#8A3FE0;--cat-dark:#6B2EB0;--hl:#8A3FE026">
+<header class="masthead">
+  <a class="back-link" href="../index.html">← ダイジェスト一覧へ</a>
+</header>
+
+<main class="article-container">
+  <div class="article-meta">
+    <span class="pill" style="background:#6B2EB0"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></svg>AI開発ツール</span>
+    <span class="article-date">2026-11-27</span>
+  </div>
+  <h1 class="article-title">Microsoft <mark style="background:#8A3FE026">Foundry</mark>の観測・評価・最適化・検証を結ぶ新機能群、AI開発運用の一体化が進む</h1>
+
+  <div class="three-block">
+    <div class="three-block-head">3行でわかる！今日のニュース</div>
+    <ul><li><mark style="background:#8A3FE026">Foundry</mark>で観測と評価をつなぎ、改善ループを回す。</li><li>本番<mark style="background:#8A3FE026">トレース</mark>を基に、品質とコストを最適化する。</li><li>検証まで一体化し、AI運用を継続改善へ進める。</li></ul>
+  </div>
+
+  <div class="summary-pair">
+    <p class="sum-ja">Microsoft Ignite 2026で、Microsoft Foundryの観測、評価、最適化、検証をつなぐ新機能群が示された。開発時のベースライン作成から本番トレース、改善ループまでをFoundry内で回しやすくし、AIエージェントの運用を一体化する狙いが鮮明になっている。</p>
+    <p class="sum-en">At Microsoft Ignite 2026, Microsoft showcased a new set of Microsoft Foundry capabilities that connect observability, evaluation, optimization, and validation. The goal is to make it easier to run a closed improvement loop for AI agents and unify development operations inside Foundry.</p>
+  </div>
+
+  <div class="article-body"><p>Microsoft Ignite 2026では、Microsoft Foundryを中心に、AIエージェントの開発運用を“作って終わり”から“継続的に学習して改善する”形へ寄せる動きが目立った。注目点は、観測、評価、最適化、検証を個別機能としてではなく、ひとつの改善ループとしてつなごうとしていることだ。既存の可観測性と評価機能を土台に、品質・安全性・レイテンシ・コストの基準を作り、本番でのトレースをその後の改善に生かすという流れが示されている <sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-5" href="#ref-5" style="color:#8A3FE0">[5]</a></sup>。</p>
+<p>この考え方は、Foundryを単なるモデル実行基盤ではなく、運用しながら育てるAIプラットフォームとして位置づけるものだ。検索結果によれば、評価は「ベースライン」を作る役割を持ち、トレースはエージェントが実際にどう振る舞ったかを示す。つまり、設計時の想定と本番挙動の差を見える化し、その差分を次の改善に回す仕組みである <sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-5" href="#ref-5" style="color:#8A3FE0">[5]</a></sup>。エンタープライズAIでは、精度だけでなく安全性やコスト、応答速度も継続管理の対象になるため、この一連の流れは運用品質の標準化にもつながる <sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup><sup class="cite"><a id="cite-4" href="#ref-4" style="color:#8A3FE0">[4]</a></sup>。</p>
+<p>また、関連発表からは、MicrosoftがFoundryを“分断の少ないAI開発環境”にしようとしていることも読み取れる。たとえば、Foundry IQは管理された知識基盤とエージェント向け検索をFoundry内にまとめ、別の検索サービスを別管理しなくてよい設計として説明されている <sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup>。さらにMicrosoft IQとして、Work、Fabric、Foundry、Web IQをまとめたガバナンス付きの文脈を提供する考え方も示されており、エージェントに与えるコンテキストそのものを統制しようとしている <sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup>。こうした方向性は、エージェントフレームワークや開発者ツールが増えるほど問題になりやすい“文脈の散在”を抑える意味を持つ。</p>
+<p>今回の流れを、Claude Code、Cursor、GitHub Copilot、LangChainのような開発者ツールやagentフレームワークの文脈で見ると、Microsoftは機能の足し算ではなく、運用の面倒を減らす統合を進めていると言える。エージェントを作るだけでなく、何が起きたかを観測し、結果を評価し、性能やコストを最適化し、再検証して改善を続ける。この一連の工程がFoundryの中でつながるほど、開発者は個別ツールの寄せ集めではなく、共通の運用基盤の上でAIエージェントを扱いやすくなる <sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup><sup class="cite"><a id="cite-5" href="#ref-5" style="color:#8A3FE0">[5]</a></sup>。</p>
+<p>背景には、観測性や運用への投資が今後さらに増えるという市場の見方もある。検索結果では、企業の開発・運用投資の関心が高まっていることが示されており、AIも同様に“作成”より“継続運用”が重要になっている <sup class="cite"><a id="cite-4" href="#ref-4" style="color:#8A3FE0">[4]</a></sup>。Microsoft Foundryの新機能群は、その現実に合わせて、AI開発を実験段階から本番改善のサイクルへ押し上げるための布石と見ることができる <sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-4" href="#ref-4" style="color:#8A3FE0">[4]</a></sup><sup class="cite"><a id="cite-5" href="#ref-5" style="color:#8A3FE0">[5]</a></sup>。</p></div>
+
+  
+  <div class="references">
+    <div class="ref-head">▼ 関連リンク / References</div>
+    <ol>
+      
+      <li id="ref-1">
+        <a href="https://azuretracks.com/2026/11/azure-updates-ignite-2026-november-24" target="_blank" rel="noopener noreferrer">Azure Updates – Microsoft Ignite Daily Roundup – November 24, 2026 – AzureTracks</a>
+        <span class="ref-source">— AzureTracks</span>
+      </li>
+      
+      <li id="ref-2">
+        <a href="https://azinsider.net/events/microsoft-ignite-2026" target="_blank" rel="noopener noreferrer">Microsoft Ignite 2026: What AI Agents Need Before They Can Act | AzInsider</a>
+        <span class="ref-source">— AzInsider</span>
+      </li>
+      
+      <li id="ref-3">
+        <a href="https://www.linkedin.com/pulse/microsoft-ignite-2026-next-chapter-enterprise-ai-agentic-chandan-malu-slg6f" target="_blank" rel="noopener noreferrer">Microsoft Ignite 2026: The Next Chapter of Enterprise AI Is Agentic, Intelligent, and Governed</a>
+        <span class="ref-source">— LinkedIn</span>
+      </li>
+      
+      <li id="ref-4">
+        <a href="https://www.efficientlyconnected.com/microsoft-ignite-2026-enterprise-ai-platform" target="_blank" rel="noopener noreferrer">Microsoft Ignite 2026: The Enterprise AI Platform Bet</a>
+        <span class="ref-source">— Efficiently Connected</span>
+      </li>
+      
+      <li id="ref-5">
+        <a href="https://medium.com/@kenny.nagano/microsoft-ignite-2026-5-key-takeaways-for-ai-and-data-leaders-28ea1ba37076" target="_blank" rel="noopener noreferrer">Medium</a>
+        <span class="ref-source">— Medium</span>
+      </li>
+      
+    </ol>
+  </div>
+  
+</main>
+
+<footer class="foot">本記事は複数の公開情報を基にAIが作成したオリジナルの日本語解説です。引用元の原文は上記リンクをご参照ください。</footer>
+</body>
+</html>

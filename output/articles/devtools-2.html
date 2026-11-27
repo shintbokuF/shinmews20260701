@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Foundry SkillがGitHub Copilot・Claude Code・Cursor互換ホストで使えるように、Microsoft Foundryの“共通実行面”が広がる | AI・クラウド ニュースダイジェスト</title>
+<link rel="icon" href="../static/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,700;125,800&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../static/style.css">
+<script data-goatcounter="https://shinmews.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body style="--cat-light:#8A3FE0;--cat-dark:#6B2EB0;--hl:#8A3FE026">
+<header class="masthead">
+  <a class="back-link" href="../index.html">← ダイジェスト一覧へ</a>
+</header>
+
+<main class="article-container">
+  <div class="article-meta">
+    <span class="pill" style="background:#6B2EB0"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></svg>AI開発ツール</span>
+    <span class="article-date">2026-11-27</span>
+  </div>
+  <h1 class="article-title"><mark style="background:#8A3FE026">Foundry</mark> <mark style="background:#8A3FE026">Skill</mark>がGitHub <mark style="background:#8A3FE026">Copilot</mark>・<mark style="background:#8A3FE026">Claude Code</mark>・Cursor互換ホストで使えるように、Microsoft Foundryの“共通実行面”が広がる</h1>
+
+  <div class="three-block">
+    <div class="three-block-head">3行でわかる！今日のニュース</div>
+    <ul><li><mark style="background:#8A3FE026">Foundry Skill</mark>を主要開発ツールへ広げた</li><li><mark style="background:#8A3FE026">Claude Code</mark>のホスト対応が拡大した</li><li>共通プロジェクト資産で移動性が増した</li></ul>
+  </div>
+
+  <div class="summary-pair">
+    <p class="sum-ja">Microsoft FoundryはIgnite 2026にあわせて、Foundry CLI、Foundry Skill、VS Code向けツール、GitHub Copilotアプリ向けプラグインをひとまとめにした開発パックを打ち出した。加えてClaude CodeはMicrosoft FoundryやAWS、Google Cloud上でも動かせる形が示され、ツールやホストをまたいで同じプロジェクト資産を使う流れが強まっている。</p>
+    <p class="sum-en">At Ignite 2026, Microsoft Foundry bundled its CLI, Foundry Skill, VS Code toolkit, and GitHub Copilot app plugin into one install, while Claude Code also gained support for running in Microsoft Foundry and other cloud-hosted environments. The result is a broader shared execution layer across developer tools and agent frameworks.</p>
+  </div>
+
+  <div class="article-body"><p>Microsoft FoundryがIgnite 2026で示したのは、単なる新機能の追加ではなく、開発者ツール間をまたぐ“共通実行面”の拡張だ。Rong LuのFoundry Dev Packでは、Foundry CLI（`azd ai`）、Microsoft Foundry Skill、Foundry Toolkit for VS Code、GitHub Copilotアプリ向けプラグインが「1回のインストール」でそろい、しかも「同じプロジェクトファイル」を共有してターミナル、エディタ、コーディングエージェント間を行き来できるとされている<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup>。これは、AI開発の入り口を1つの製品に閉じず、複数のフロントエンドを同じ背後の定義でつなぐ設計に見える。</p>
+<p>この流れの中で注目されるのが、Foundry Skillの利用可能範囲がGitHub CopilotやClaude Code、Cursor系のホストまで広がる点だ。検索結果に含まれる周辺情報では、AI開発ツールの“Landscape”としてClaude Codeは「terminal and IDE」で動くコーディングエージェント、Clineは「editor inside」、Codexは「terminal, IDE and cloud」と整理されており<sup class="cite"><a id="cite-5" href="#ref-5" style="color:#8A3FE0">[5]</a></sup>、実際の現場では単一製品よりも、端末・IDE・クラウドをまたぐ運用が主流になりつつあることがうかがえる。Foundry Skillがこうした環境に対応するなら、作業場所の違いよりも、同じスキル定義やプロジェクト構成をどこでも再利用できることが価値になる。</p>
+<p>さらに、Anthropic側のClaude CodeもMicrosoft Foundry上での展開が示されている。リリース情報では、Claude CodeのターミナルセッションにおけるCode ModeがAmazon Bedrock、Google CloudのAgent Platform、Microsoft Foundry、Claude Platform on AWSで使えるようになったとあり<sup class="cite"><a id="cite-4" href="#ref-4" style="color:#8A3FE0">[4]</a></sup>、Claude Codeが特定ベンダーの外側にも伸びていることが分かる。別ソースでは、AnthropicがIgnite周辺でClaude CodeをMicrosoft Foundry経由で企業向けにホストできると説明したと要約されている<sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup>。つまりFoundryは、Microsoft製の開発基盤であると同時に、他社のエージェント実行基盤も受け入れる“中立的な受け皿”としての顔を強めている。</p>
+<p>こうした相互運用の文脈は、開発者がツールごとに設定や知識を持ち直す負担を減らす方向に働く。たとえば、あるオープンな実装例では、`AGENTS.md`をClaude Code、Cursor、Codex、OpenCodeが読む「universal cross-tool file」と位置づけ、GitHub Copilotだけは代替として`.github/copilot-instructions.md`を使うと整理している<sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup>。この種の共通ファイル設計が広く使われるほど、エージェントやIDEが違っても、指示・手順・スキルを同じ形で持ち回る発想が定着する。Foundry Skillの拡大は、まさにその実務版といえる。</p>
+<p>要するに今回のポイントは、Foundry Skillの“機能追加”そのものより、Claude CodeやCursor、GitHub Copilotといった主要ツールをまたいで同じ資産を運べる環境づくりが進んだことだ。Microsoft Foundryは自社ツールの束ね売りではなく、複数のコーディングエージェントやホストをつなぐ共通面を前面に出している<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-4" href="#ref-4" style="color:#8A3FE0">[4]</a></sup>。AI開発ツールの差がUIではなく実行面や運用面に移るにつれ、今後は「どのエージェントを使うか」以上に、「どのスキル定義をどこまで共有できるか」が競争軸になりそうだ。</p></div>
+
+  
+  <div class="references">
+    <div class="ref-head">▼ 関連リンク / References</div>
+    <ol>
+      
+      <li id="ref-1">
+        <a href="https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026" target="_blank" rel="noopener noreferrer">What&#39;s new in Microsoft Foundry | Ignite 2026 | Microsoft Foundry Blog</a>
+        <span class="ref-source">— Microsoft Foundry Blog</span>
+      </li>
+      
+      <li id="ref-2">
+        <a href="https://shattered.io/cline-vs-claude-code-9-99-vs-20-plans-2026" target="_blank" rel="noopener noreferrer">Cline vs Claude Code: $9.99 vs $20 Plans</a>
+        <span class="ref-source">— shattered.io</span>
+      </li>
+      
+      <li id="ref-3">
+        <a href="https://github.com/affaan-m/ECC?ref=blog.twms.ai" target="_blank" rel="noopener noreferrer">GitHub - affaan-m/ECC at blog.twms.ai · GitHub</a>
+        <span class="ref-source">— GitHub</span>
+      </li>
+      
+      <li id="ref-4">
+        <a href="https://github.com/anthropics/claude-code/releases" target="_blank" rel="noopener noreferrer">Releases · anthropics/claude-code · GitHub</a>
+        <span class="ref-source">— GitHub</span>
+      </li>
+      
+      <li id="ref-5">
+        <a href="https://aiengineeringfromscratch.com/landscape" target="_blank" rel="noopener noreferrer">AI Engineering Landscape - AI Engineering from Scratch</a>
+        <span class="ref-source">— AI Engineering from Scratch</span>
+      </li>
+      
+    </ol>
+  </div>
+  
+</main>
+
+<footer class="foot">本記事は複数の公開情報を基にAIが作成したオリジナルの日本語解説です。引用元の原文は上記リンクをご参照ください。</footer>
+</body>
+</html>
