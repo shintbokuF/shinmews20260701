@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WePocketModel1.0-2B vs MiniCPM5 2B：実測値と公称値のズレが示す、開発者向け小型モデル比較の落とし穴 | AI・クラウド ニュースダイジェスト</title>
+<link rel="icon" href="../static/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,700;125,800&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../static/style.css">
+<script data-goatcounter="https://shinmews.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body style="--cat-light:#8A3FE0;--cat-dark:#6B2EB0;--hl:#8A3FE026">
+<header class="masthead">
+  <a class="back-link" href="../index.html">← ダイジェスト一覧へ</a>
+</header>
+
+<main class="article-container">
+  <div class="article-meta">
+    <span class="pill" style="background:#6B2EB0"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></svg>AI開発ツール</span>
+    <span class="article-date">2026-11-28</span>
+  </div>
+  <h1 class="article-title"><mark style="background:#8A3FE026">WePocketModel1.0-2B</mark> vs <mark style="background:#8A3FE026">MiniCPM5 2B</mark>：<mark style="background:#8A3FE026">実測値</mark>と<mark style="background:#8A3FE026">公称値</mark>のズレが示す、開発者向け小型モデル比較の落とし穴</h1>
+
+  <div class="three-block">
+    <div class="three-block-head">3行でわかる！今日のニュース</div>
+    <ul><li><mark style="background:#8A3FE026">WePocketModel1.0-2B</mark>は公称値より実測を見よう。</li><li><mark style="background:#8A3FE026">MiniCPM5 2B</mark>はテキスト専用で用途が違う。</li><li>開発者は比較軸を揃えて判断すべきだ。</li></ul>
+  </div>
+
+  <div class="summary-pair">
+    <p class="sum-ja">WePocketModel1.0-2BとMiniCPM5 2Bの比較は、単純なベンチマーク対決として見ると見誤りやすい。検索結果では、両者は同じ製品ではなく、MiniCPM5 2Bはテキスト専用のエージェント／コーディング向け、WePocketModel1.0-2Bは画像入力・埋め込み・型付き निर्णयまで返すマルチヘッド型だとされる。また、WePocketModel1.0-2B側の公開平均値はベンダー報告ベースで再現検証されていないとされ、実測値との見極めが重要だ。</p>
+    <p class="sum-en">The comparison between WePocketModel1.0-2B and MiniCPM5 2B is easy to misread if treated as a simple benchmark showdown. The search results indicate they are not the same product: MiniCPM5 2B is a text-only model for agentic and coding use, while WePocketModel1.0-2B also accepts images and returns embeddings and typed decisions. The published averages for WePocketModel1.0-2B are vendor-reported rather than reproduced, making the gap between claimed and measured performance central to the story.</p>
+  </div>
+
+  <div class="article-body"><p>WePocketModel1.0-2BとMiniCPM5 2Bの比較は、見た目ほど一直線ではありません。検索結果がまず強調するのは、両者は「同じ土俵の製品ではない」という点です。MiniCPM5 2Bは、エージェント用途とコーディング用途に向けたテキスト専用の小型モデル。一方のWePocketModel1.0-2Bは、画像も受け付け、埋め込みと型付きの意思決定まで返す構成で、単なるチャット用モデルではありません<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup><sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup>。</p>
+<p>この違いは、Claude Code、Cursor、GitHub Copilot、LangChainのような開発者向けツールやagentフレームワークの文脈では特に重要です。なぜなら、実際の組み込み先では「どのベンチマーク平均が高いか」だけでなく、「入力の種類」「返せる出力の形」「エージェントループでの役割」が効いてくるからです。MiniCPM5 2Bはテキスト中心のエージェントやコーディング支援に寄せた設計で、WePocketModel1.0-2Bはマルチモーダルかつ埋め込み・意思決定も扱うため、用途の幅がそもそも異なります<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup><sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup>。</p>
+<p>さらに、WePocketModel1.0-2Bの公開平均値については注意が必要です。別ソースでは、生成系39ベンチマークの平均55.69、埋め込み30ベンチマークの平均70.73、型付き意思決定7ベンチマークの平均55.81という数値が示されている一方、これらは「ベンダー報告であり再現されていない」と説明されています<sup class="cite"><a id="cite-6" href="#ref-6" style="color:#8A3FE0">[6]</a></sup>。つまり、数字そのものよりも、その数字が何を測っていて、独立に確かめられているかが重要です<sup class="cite"><a id="cite-6" href="#ref-6" style="color:#8A3FE0">[6]</a></sup>。</p>
+<p>同じく、WePocketModel1.0-2Bの内部比較では、39個の生成ベンチマーク平均が55.69で、2B級の比較対象を11.20点と16.42点上回るとする記述もありますが、これもあくまで紙上の比較です<sup class="cite"><a id="cite-5" href="#ref-5" style="color:#8A3FE0">[5]</a></sup>。一方で、別記事では「ベンチマーク平均を直接比較するのは意味がない」と明言されており、モデルの役割差を無視した順位付けへの警戒がにじみます<sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup><sup class="cite"><a id="cite-4" href="#ref-4" style="color:#8A3FE0">[4]</a></sup>。</p>
+<p>実務の観点では、ここから学べることはシンプルです。小型モデル選定では、実測スループット、入力モダリティ、出力形式、再現可能な評価の4点をまず揃えるべきです。たとえば、エージェントの長いループで待ち時間を詰めたいなら、他記事が示すような実測トークン速度のような指標が効きますし、画像や埋め込みまで一体化したいなら、純テキスト型との単純比較は不適切です<sup class="cite"><a id="cite-7" href="#ref-7" style="color:#8A3FE0">[7]</a></sup><sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup>。</p>
+<p>結局のところ、今回の「WePocketModel1.0-2B vs MiniCPM5 2B」は、どちらが万能かを競う話ではありません。開発者ツールやagentフレームワークに組み込む際に、モデルの見せる数字と、実際に担わせる仕事を分けて考えられるか。その判断力こそが、Claude CodeやCursor、GitHub Copilot、LangChain時代のモデル選定で最も問われる部分だと言えます<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup><sup class="cite"><a id="cite-6" href="#ref-6" style="color:#8A3FE0">[6]</a></sup>。</p></div>
+
+  
+  <div class="references">
+    <div class="ref-head">▼ 関連リンク / References</div>
+    <ol>
+      
+      <li id="ref-1">
+        <a href="https://www.orcarouter.ai/blog/wepocketmodel1-0-2b-vs-minicpm5-2b" target="_blank" rel="noopener noreferrer">WePocketModel1.0-2B vs MiniCPM5 2B: Measured vs Claimed</a>
+        <span class="ref-source">— orcarouter.ai</span>
+      </li>
+      
+      <li id="ref-2">
+        <a href="https://www.orcarouter.ai/pt/blog/wepocketmodel1-0-4b-vs-minicpm5-2b" target="_blank" rel="noopener noreferrer">WePocketModel1.0-4B vs. MiniCPM5 2B: 914.692 downloads vs. 12</a>
+        <span class="ref-source">— orcarouter.ai</span>
+      </li>
+      
+      <li id="ref-3">
+        <a href="https://www.orcarouter.ai/it/blog/wepocketmodel1-0-4b-vs-minicpm5-2b" target="_blank" rel="noopener noreferrer">WePocketModel1.0-4B vs MiniCPM5 2B: 914,692 Downloads vs 12</a>
+        <span class="ref-source">— orcarouter.ai</span>
+      </li>
+      
+      <li id="ref-4">
+        <a href="https://www.orcarouter.ai/de/blog/wepocketmodel1-0-4b-vs-minicpm5-2b" target="_blank" rel="noopener noreferrer">WePocketModel1.0-4B vs. MiniCPM5 2B: 914.692 Downloads vs. 12</a>
+        <span class="ref-source">— orcarouter.ai</span>
+      </li>
+      
+      <li id="ref-5">
+        <a href="https://www.orcarouter.ai/it/blog/wepocketmodel1-0-2b-vs-gemma-4-12b" target="_blank" rel="noopener noreferrer">WePocketModel1.0-2B vs Gemma 4 12B: quale si adatta alla tua app?</a>
+        <span class="ref-source">— orcarouter.ai</span>
+      </li>
+      
+      <li id="ref-6">
+        <a href="https://www.orcarouter.ai/nl/blog/wepocketmodel1-0-2b-vs-qwen-3-8" target="_blank" rel="noopener noreferrer">WePocketModel1.0-2B vs Qwen 3.8: een fine-tune versus het vlaggenschip</a>
+        <span class="ref-source">— orcarouter.ai</span>
+      </li>
+      
+      <li id="ref-7">
+        <a href="https://www.orcarouter.ai/blog/lingsante-3-1-flash-vs-minimax-m3-1-flash" target="_blank" rel="noopener noreferrer">LingSante-3.1-flash vs MiniMax M3.1 Flash: Which One?</a>
+        <span class="ref-source">— orcarouter.ai</span>
+      </li>
+      
+    </ol>
+  </div>
+  
+</main>
+
+<footer class="foot">本記事は複数の公開情報を基にAIが作成したオリジナルの日本語解説です。引用元の原文は上記リンクをご参照ください。</footer>
+</body>
+</html>
