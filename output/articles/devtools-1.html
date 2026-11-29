@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Microsoft FoundryのIgnite 2026新機能まとめ：観測・評価・最適化・検証をつなぐ | AI・クラウド ニュースダイジェスト</title>
+<title>AI教科書 基本編 第7章：AIで開発はどう変わる？要件定義からテスト・レビュー・エージェントまで工程別の使い方と注意点 | AI・クラウド ニュースダイジェスト</title>
 <link rel="icon" href="../static/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,25 +19,26 @@
 <main class="article-container">
   <div class="article-meta">
     <span class="pill" style="background:#6B2EB0"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></svg>AI開発ツール</span>
-    <span class="article-date">2026-11-28</span>
+    <span class="article-date">2026-11-29</span>
   </div>
-  <h1 class="article-title">Microsoft <mark style="background:#8A3FE026">Foundry</mark>の<mark style="background:#8A3FE026">Ignite 2026</mark>新機能まとめ：観測・評価・最適化・検証をつなぐ</h1>
+  <h1 class="article-title">AI教科書 基本編 第7章：AIで開発はどう変わる？要件定義からテスト・レビュー・エージェントまで工程別の使い方と注意点</h1>
 
   <div class="three-block">
     <div class="three-block-head">3行でわかる！今日のニュース</div>
-    <ul><li><mark style="background:#8A3FE026">Foundry Dev Pack</mark>で開発導線を統合する</li><li><mark style="background:#8A3FE026">同じプロジェクトファイル</mark>で環境をまたぐ</li><li>観測から検証までを一続きに回せる</li></ul>
+    <ul><li>仕様を先に固める開発へ移る。</li><li><mark style="background:#8A3FE026">AIエージェント</mark>で計画を分解して進める。</li><li>汎用ツールでも承認前提で運用できる。</li></ul>
   </div>
 
   <div class="summary-pair">
-    <p class="sum-ja">Ignite 2026でMicrosoft Foundryは、開発者がターミナル、VS Code、Copilotアプリ間を同じプロジェクトファイルで行き来できる新しい開発導線を前面に出した。Foundry CLI（azd ai）、Foundry Toolkit for VS Code、GitHub Copilotアプリ向けプラグインを束ね、観測・評価・最適化・検証を一気通貫で回しやすくするのが狙いだ。</p>
-    <p class="sum-en">At Ignite 2026, Microsoft Foundry highlighted a new developer workflow that lets teams move across terminal, VS Code, and the GitHub Copilot app using the same project files. The new stack centers on Foundry CLI (azd ai), the Foundry Toolkit for VS Code, and the Foundry plugin for the GitHub Copilot app to streamline observability, evaluation, optimization, and validation.</p>
+    <p class="sum-ja">AI開発は「実装を速くする話」から、「要件定義→計画→分解→実装」を一連で支える話へ移っています。GitHub Spec KitやKiro、Claude Codeのようなツールは、仕様を先に固めてから進める流れを後押しし、開発の進め方そのものを変えつつあります。</p>
+    <p class="sum-en">AI-assisted development is shifting from simply speeding up coding to supporting the entire flow of requirements, planning, task breakdown, and implementation. Tools such as GitHub Spec Kit, Kiro, and Claude Code encourage spec-first workflows and are changing how software is built.</p>
   </div>
 
-  <div class="article-body"><p>Microsoft FoundryのIgnite 2026発表で目立ったのは、AI開発の入口を増やすことではなく、分断されがちな作業を1本の流れにまとめる発想だった。MicrosoftはFoundry Dev Packとして、Foundry CLI（azd ai）、Microsoft Foundry Skill、Foundry Toolkit for VS Code、そしてGitHub Copilotアプリ向けのFoundryプラグインをまとめて導入できるようにしており、いずれも同じプロジェクトファイルを共有するという。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup></p>
-<p>この「同じファイルを中心に回す」設計は、ターミナル、エディタ、コーディングエージェント、CanvasのようなUIを行き来しながらも設定の整合性を保ちやすいのが利点だ。特に、Foundry CLIは構成管理と実行・デプロイ・CI/CDの自動化、VS Code向けToolkitはエディタ内でのモデル試行やエージェントのデバッグ、Copilotアプリ向けプラグインは会話やCanvasで構成を編集する役割として整理されており、役割分担が明確になっている。<sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup></p>
-<p>もう一つの注目点は、AIエージェントを「作って終わり」にしないための観測・評価・最適化・検証の接続だ。Ignite 2026では、GitHub CopilotとAzure Monitorのガイダンスを組み合わせて、検出・調査・修復・検証までを支えるAzure Observability Skills Pluginが示され、さらにコスト面ではAzure Cost pluginやARM MCPをCopilotに持ち込み、Azure Copilot側でAIによる最適化を行うAI for FinOpsの流れも打ち出された。<sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup></p>
-<p>この方向性を開発者目線で見ると、Microsoft Foundryは「モデルを試す場」から「運用しながら改善する場」へと重心を移していると言える。評価の結果をそのまま設定やデプロイに反映し、監視で得た兆候を修復や再検証につなげ、さらにコスト最適化まで含めて回すことで、開発・運用・財務の境界をまたぐ改善ループを作ろうとしているからだ。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup><sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup></p>
-<p>Claude Code、Cursor、GitHub Copilot、LangChainのような開発者ツールやagentフレームワークが増えるほど、現場では「どのUIで何を編集し、どこで検証し、どこで本番設定に落とすか」が複雑になる。今回のFoundryの更新は、その複雑さに対して、単機能の追加ではなく、CLI・VS Code・Copilotアプリ・監視・コスト最適化を同じ線上に並べることで答えようとした点に意味がある。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup><sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup></p></div>
+  <div class="article-body"><p>AIを使った開発は、もはや「コード補完が便利」という段階を超えつつあります。今回の論点は、要件定義から設計、タスク分解、実装、そしてレビューやテストまでを、AIにどう分担させるかです。ポイントは、いきなり書かせるのではなく、仕様を起点に流れを作ることにあります。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup></p>
+<p>まず注目したいのが GitHub Spec Kit です。検索結果によれば、これはGitHubが2025年に公開したオープンソースのツールキットで、仕様作成、計画、タスク分解、実装を順番に進めるためのコマンドとテンプレートを備えています。重要なのは、これがClaude CodeやGitHub Copilotなど複数のAIエージェントで使える点です。つまり、特定の製品専用ではなく、仕様駆動の開発プロセス自体を共有しやすくする仕組みだと言えます。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup></p>
+<p>この発想は、AWSのKiroにもつながります。抜粋では、Kiroは仕様駆動を中心に据えたAI開発環境であり、要求をEARS記法で整理し、設計文書、タスク文書の3つを作ってから実装する流れを取るとされています。要するに、AIに「まず書く」ことを許すのではなく、「まず理解させる」ことを徹底する設計です。大きな変更や複数人開発では、この順番が抜けると後工程で手戻りが増えやすいため、仕様→設計→実装の分離は実務上かなり重要です。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup></p>
+<p>一方で、専用ツールがなくても運用は可能です。検索結果では、Claude Codeのような汎用エージェントでも、「まず仕様と計画を書かせて承認し、それから実装させる」やり方が実践できると説明されています。さらに、計画だけを先に立てる「プランモード」のような考え方も示されており、これはレビュー前提でAIを使う現場と相性が良いでしょう。つまり、AI開発の本質はツール名よりも、承認された計画を境に人間とAIの責任範囲を分けることにあります。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup></p>
+<p>工程別に見ると、AIの使いどころは明確です。要件定義では曖昧な要求を整理し、設計では抜け漏れを洗い出し、タスク分解では実装可能な単位まで落とし込みます。実装では、AIに一気に全体を書かせるより、承認済みの小さな単位を積み上げさせる方が安全です。テストやレビューでも、AIは候補を出す役には立ちますが、最終判断は人が担うべきです。なぜなら、仕様の意図や品質基準は、機械が生成したコードだけでは十分に読み取れないからです。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup></p>
+<p>今回の情報から見えるのは、AI開発ツールの競争軸が「どれだけ賢くコードを書くか」から、「どれだけ開発フローを仕様中心で再構成できるか」へ移っていることです。GitHub Spec Kitは複数エージェントにまたがる共通基盤として、Kiroは仕様駆動の専用環境として、Claude Codeは汎用エージェントの運用例として、それぞれ違う入口を示しています。開発現場にとっては、AIを“作業者”として使うより、“工程を整える道具”として使う視点がより重要になってきたと言えそうです。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup></p></div>
 
   
   <div class="references">
@@ -45,18 +46,13 @@
     <ol>
       
       <li id="ref-1">
-        <a href="https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026" target="_blank" rel="noopener noreferrer">What&#39;s new in Microsoft Foundry | Ignite 2026 | Microsoft Foundry Blog</a>
-        <span class="ref-source">— Microsoft Foundry Blog</span>
+        <a href="https://note.com/humble_holly2672/n/nefc71a00bd09" target="_blank" rel="noopener noreferrer">【AI教科書 基本編 第7章】AIで開発はどう変わる？要件定義からテスト・レビュー・エージェントまで工程別の使い方と注意点｜shotiki_tin</a>
+        <span class="ref-source">— note.com</span>
       </li>
       
       <li id="ref-2">
-        <a href="https://www.memobog.net/en/blog/2026-11-23-microsoft-foundry-ignite-updates" target="_blank" rel="noopener noreferrer">Microsoft Foundry Updates at Microsoft Ignite 2026 | Memolog</a>
-        <span class="ref-source">— Memolog</span>
-      </li>
-      
-      <li id="ref-3">
-        <a href="https://azinsider.net/events/microsoft-ignite-2026" target="_blank" rel="noopener noreferrer">Microsoft Ignite 2026: What AI Agents Need Before They Can Act | AzInsider</a>
-        <span class="ref-source">— AzInsider</span>
+        <a href="https://tavily.com/knowledge/company/QtTQcL9HSSZL" target="_blank" rel="noopener noreferrer">AWS Philippines (Advanced World Systems, Inc. and Advanced World Solutions, Inc.)</a>
+        <span class="ref-source">— tavily.com</span>
       </li>
       
     </ol>

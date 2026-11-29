@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Google Cloud上のClaude Sonnet 5.5、`thinking.type` に `between_tools` 追加 | AI・クラウド ニュースダイジェスト</title>
+<link rel="icon" href="../static/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,700;125,800&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../static/style.css">
+<script data-goatcounter="https://shinmews.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body style="--cat-light:#0E8A87;--cat-dark:#0B6B69;--hl:#0E8A8726">
+<header class="masthead">
+  <a class="back-link" href="../index.html">← ダイジェスト一覧へ</a>
+</header>
+
+<main class="article-container">
+  <div class="article-meta">
+    <span class="pill" style="background:#0B6B69"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3v3M12 3v3M16 3v3M8 18v3M12 18v3M16 18v3M3 8h3M3 12h3M3 16h3M18 8h3M18 12h3M18 16h3"/><rect x="6" y="6" width="12" height="12" rx="1.5"/><rect x="9.5" y="9.5" width="5" height="5" rx=".8"/></svg>生成AIモデル</span>
+    <span class="article-date">2026-11-29</span>
+  </div>
+  <h1 class="article-title">Google Cloud上の<mark style="background:#0E8A8726">Claude</mark> <mark style="background:#0E8A8726">Sonnet 5.5</mark>、`thinking.type` に `<mark style="background:#0E8A8726">between_tools</mark>` 追加</h1>
+
+  <div class="three-block">
+    <div class="three-block-head">3行でわかる！今日のニュース</div>
+    <ul><li>Claude <mark style="background:#0E8A8726">Sonnet 5.5</mark> が推論設定を更新</li><li>`disabled` は使えず `<mark style="background:#0E8A8726">between_tools</mark>` に変更</li><li><mark style="background:#0E8A8726">Google Cloud</mark> と公式文書が挙動を案内</li></ul>
+  </div>
+
+  <div class="summary-pair">
+    <p class="sum-ja">Google Cloud の Claude Sonnet 5.5 で、推論設定の新しい値 `between_tools` が案内された。従来の `disabled` ではなく、思考をオフにしたい場合はこの設定を使う必要がある。[1][2]</p>
+    <p class="sum-en">Google Cloud’s Claude Sonnet 5.5 adds a new `thinking.type` value, `between_tools`. Users who previously relied on `disabled` must switch to this setting when turning thinking off.[1][2]</p>
+  </div>
+
+  <div class="article-body"><p>Google Cloud 上で提供される Anthropic の Claude Sonnet 5.5 に、`thinking.type` の新しい値 `between_tools` が追加された。Google Cloud のドキュメントは、これがこのモデルで利用できる“最も低い”思考設定だと説明している。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#0E8A87">[1]</a></sup></p>
+<p>重要なのは、従来の `thinking: {&#34;type&#34;: &#34;disabled&#34;}` がこのモデルでは受け付けられない点だ。Google Cloud 側の案内では、思考を止めたい場合でも `disabled` ではなく `between_tools` を使うよう明示している。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#0E8A87">[1]</a></sup> さらに、別の解説では、`disabled` を送ると 400 エラーになり、メッセージで `between_tools` を使うよう促されるとされている。<sup class="cite"><a id="cite-2" href="#ref-2" style="color:#0E8A87">[2]</a></sup></p>
+<p>この変更は、Claude Sonnet 5.5 の“思考を完全に切る”というより、ツール呼び出しの合間に最小限の振る舞いへ落とし込む設計変更と見ると分かりやすい。`between_tools` は「前もって長く考える」挙動を避ける一方で、モデルの内部処理を完全無効化する選択肢ではないことがうかがえる。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#0E8A87">[1]</a></sup><sup class="cite"><a id="cite-2" href="#ref-2" style="color:#0E8A87">[2]</a></sup></p>
+<p>なお、Claude のプラットフォーム文書でも、`disabled` と `between_tools` の両方が thought blocks に関する扱いに関係する設定として言及されている。今回の更新は、Google Cloud 経由で Claude Sonnet 5.5 を使う開発者にとって、API の書き換えを伴う実務上の注意点になる。<sup class="cite"><a id="cite-3" href="#ref-3" style="color:#0E8A87">[3]</a></sup></p></div>
+
+  
+  <div class="references">
+    <div class="ref-head">▼ 関連リンク / References</div>
+    <ol>
+      
+      <li id="ref-1">
+        <a href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/partner-models/claude/sonnet-5-5" target="_blank" rel="noopener noreferrer">Anthropic&#39;s Claude Sonnet 5.5 on Google Cloud | Gemini Enterprise Agent Platform | Google Cloud Documentation</a>
+        <span class="ref-source">— Google Cloud Documentation</span>
+      </li>
+      
+      <li id="ref-2">
+        <a href="https://claudefa.st/blog/models/claude-sonnet-5-5" target="_blank" rel="noopener noreferrer">Claude Sonnet 5.5: Near-Opus Scores at Half the Price</a>
+        <span class="ref-source">— claudefa.st</span>
+      </li>
+      
+      <li id="ref-3">
+        <a href="https://platform.claude.com/docs/en/build-with-claude/preserved-thinking/prefix-checks" target="_blank" rel="noopener noreferrer">Prefix checks on thinking blocks - Claude Platform Docs</a>
+        <span class="ref-source">— Claude Platform Docs</span>
+      </li>
+      
+    </ol>
+  </div>
+  
+</main>
+
+<footer class="foot">本記事は複数の公開情報を基にAIが作成したオリジナルの日本語解説です。引用元の原文は上記リンクをご参照ください。</footer>
+</body>
+</html>
