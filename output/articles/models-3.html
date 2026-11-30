@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>中学生でもわかるAPI入門。ChatGPT・Claude・Geminiを「自分の鍵」でつなぐ | AI・クラウド ニュースダイジェスト</title>
+<title>OpenAIの最上位モデル「GPT-6.2 Astra」と効率重視の「GPT-6.2 Sol」が登場 | AI・クラウド ニュースダイジェスト</title>
 <link rel="icon" href="../static/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,27 +19,25 @@
 <main class="article-container">
   <div class="article-meta">
     <span class="pill" style="background:#0B6B69"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3v3M12 3v3M16 3v3M8 18v3M12 18v3M16 18v3M3 8h3M3 12h3M3 16h3M18 8h3M18 12h3M18 16h3"/><rect x="6" y="6" width="12" height="12" rx="1.5"/><rect x="9.5" y="9.5" width="5" height="5" rx=".8"/></svg>生成AIモデル</span>
-    <span class="article-date">2026-11-29</span>
+    <span class="article-date">2026-11-30</span>
   </div>
-  <h1 class="article-title">中学生でもわかる<mark style="background:#0E8A8726">API</mark>入門。<mark style="background:#0E8A8726">ChatGPT</mark>・<mark style="background:#0E8A8726">Claude</mark>・Geminiを「自分の鍵」でつなぐ</h1>
+  <h1 class="article-title">OpenAIの最上位モデル「<mark style="background:#0E8A8726">GPT-6.2</mark> <mark style="background:#0E8A8726">Astra</mark>」と効率重視の「GPT-6.2 <mark style="background:#0E8A8726">Sol</mark>」が登場</h1>
 
   <div class="three-block">
     <div class="three-block-head">3行でわかる！今日のニュース</div>
-    <ul><li><mark style="background:#0E8A8726">APIキー</mark>で複数AIを安全に使い分ける。</li><li><mark style="background:#0E8A8726">ChatGPT</mark>・Claude・Geminiを自分の鍵でつなぐ。</li><li><mark style="background:#0E8A8726">Claude Ship</mark>で作業フローまでAI化が進む。</li></ul>
+    <ul><li><mark style="background:#0E8A8726">Astra</mark>と<mark style="background:#0E8A8726">Sol</mark>を同時に公開した。</li><li><mark style="background:#0E8A8726">Astra</mark>は難作業向けで価格も下げた。</li><li><mark style="background:#0E8A8726">Sol</mark>は日常向けの効率モデルになった。</li></ul>
   </div>
 
   <div class="summary-pair">
-    <p class="sum-ja">ChatGPT、Claude、Geminiを使い分ける時代は、「どのAIが強いか」だけでなく「どう安全につなぐか」が重要になる。今回のテーマは、APIキーを自分の“鍵”として持ち、上限を決めながら複数の生成AIを呼び分ける考え方だ。さらにAnthropicは、PRレビューから修正・承認までを支援するClaude Shipを公開し、AIを“読むだけ”でなく“仕事の流れ”へ組み込む動きも強めている。[3][8]</p>
-    <p class="sum-en">As ChatGPT, Claude, and Gemini become part of everyday workflows, the key question is no longer just which model is best, but how to connect them safely. This article explains the idea of using API keys as your own “keys” to switch between multiple AI services with limits, while Anthropic also pushes deeper workflow integration with Claude Ship for PR review, fixes, and approvals.[3][8]</p>
+    <p class="sum-ja">OpenAIは2026年11月17日、最上位のAstraと効率重視のSolからなるGPT-6.2を公開した。Astraは難度の高い業務向けで、価格は20%引き下げられた。Solは日常作業向けの低コストモデルとして、ChatGPT WorkやCodex、APIで利用できる。[1][2][3][4][6]</p>
+    <p class="sum-en">On November 17, 2026, OpenAI launched GPT-6.2 with two models: Astra, its flagship for demanding professional work, and Sol, its efficient everyday model. Astra’s API price was cut by 20%, while Sol targets lower-cost daily use. Both are available in ChatGPT Work, Codex, and the API.[1][2][3][4][6]</p>
   </div>
 
-  <div class="article-body"><p>生成AIを使う人が増えるほど、「同じAIに全部やらせる」よりも、「用途ごとにAIを呼び分ける」ほうが現実的になってきました。今回の見出しが示すのは、その入口となるAPI入門です。ポイントはむずかしい技術というより、ChatGPT・Claude・Geminiをそれぞれ“自分の鍵”で呼び出し、上限を決めて安全に使う、という発想です。<sup class="cite"><a id="cite-3" href="#ref-3" style="color:#0E8A87">[3]</a></sup></p>
-<p>ここでいう“鍵”は、サービスごとに発行するAPIキーのことです。記事の抜粋では、ChatGPT・Claude・GeminiのAPIキーを作り、使いすぎないよう上限を決め、必要に応じてAIを切り替えるイメージが示されています。たとえば、文章の下書きはChatGPT、長文の整理はClaude、Google系の情報と相性がよい処理はGemini、というように役割分担を作れば、1つの画面の中で複数モデルを運用しやすくなります。<sup class="cite"><a id="cite-3" href="#ref-3" style="color:#0E8A87">[3]</a></sup></p>
-<p>この考え方の大事な点は、APIが単なる「開発者向け機能」ではなく、AI活用の管理方法そのものだということです。検索結果にある別記事でも、APIで返ってきた文章は検査を通すまでは下書きであり、用途を混ぜずに「モデルの回答を使う」のか「作業環境に組み込む」のかを分けて考えるべきだと整理されています。つまり、AIは便利でも、どこまでを自動化し、どこからを人が確認するかを決める設計が欠かせません。<sup class="cite"><a id="cite-4" href="#ref-4" style="color:#0E8A87">[4]</a></sup></p>
-<p>こうした流れは、Anthropicの動きにも表れています。ITmedia AI＋経由の記事では、AnthropicがPRのレビューから修正、承認までをAIで支援する「Claude Ship」を公開したと伝えられています。コメント欄でも、AIにコードを書かせた人が内容を説明できない問題が指摘されており、AIを使うだけでなくレビューや承認まで含めた運用設計が必要だという問題意識がにじみます。<sup class="cite"><a id="cite-8" href="#ref-8" style="color:#0E8A87">[8]</a></sup></p>
-<p>さらに、NewsPicks上の関連見出しでは、Anthropicがメールや予定を確認してその日に対応が必要なことを知らせるAIアプリ「Claude Duet」の試験提供を日本にも広げたことが示されています。これは、AIが単なる会話相手から、日々のタスクを先回りして整理する“相棒”へ近づいていることを意味します。<sup class="cite"><a id="cite-7" href="#ref-7" style="color:#0E8A87">[7]</a></sup></p>
-<p>一方で、OpenAI側でも企業情報をChatGPTに正しく登録する方法が話題になっており、生成AIの競争軸が「賢さ」だけでなく「実務でどう正しく使われるか」に移っていることがうかがえます。情報の整合性、運用の安全性、社内での使い分け――こうした地味な論点こそ、API入門で最初に押さえるべきところです。<sup class="cite"><a id="cite-2" href="#ref-2" style="color:#0E8A87">[2]</a></sup></p>
-<p>要するに、今回のニュースが教えているのは、ChatGPT・Claude・Geminiを“全部試す”ことより、“自分の鍵”で安全に呼び分ける設計のほうが大切だということです。APIキー、利用上限、役割分担、レビュー工程。この4つを押さえるだけで、生成AIは「遊ぶ道具」から「仕事を回す仕組み」へ変わります。<sup class="cite"><a id="cite-3" href="#ref-3" style="color:#0E8A87">[3]</a></sup><sup class="cite"><a id="cite-4" href="#ref-4" style="color:#0E8A87">[4]</a></sup><sup class="cite"><a id="cite-8" href="#ref-8" style="color:#0E8A87">[8]</a></sup></p></div>
+  <div class="article-body"><p>OpenAIは2026年11月17日、GPT-6.2として2つの新モデルを同時投入した。最上位の「GPT-6.2 Astra」は、長文書類、スプレッドシート、科学研究、そして本格的なコーディングのような“最も難しい業務”を担う旗艦モデルとして位置づけられている。一方の「GPT-6.2 Sol」は、日常的な作業を低コストでさばく効率重視モデルだという。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#0E8A87">[1]</a></sup><sup class="cite"><a id="cite-2" href="#ref-2" style="color:#0E8A87">[2]</a></sup><sup class="cite"><a id="cite-3" href="#ref-3" style="color:#0E8A87">[3]</a></sup><sup class="cite"><a id="cite-4" href="#ref-4" style="color:#0E8A87">[4]</a></sup></p>
+<p>今回の発表で注目されるのは、性能だけでなく価格設計だ。複数のソースは、AstraのAPI価格が20%引き下げられたと伝えている。さらに、Astraは難度の高い業務向けでありながら、OpenAI側はより少ない出力トークンで良い結果を出せるようになったと説明している。加えて、Solは日常のコーディングや文章作成を担う、より手頃な選択肢として整理されている。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#0E8A87">[1]</a></sup><sup class="cite"><a id="cite-3" href="#ref-3" style="color:#0E8A87">[3]</a></sup><sup class="cite"><a id="cite-4" href="#ref-4" style="color:#0E8A87">[4]</a></sup><sup class="cite"><a id="cite-6" href="#ref-6" style="color:#0E8A87">[6]</a></sup></p>
+<p>実運用面では、AstraとSolの両方がChatGPT WorkとCodexに加え、APIでも利用可能になった。API上の名称はそれぞれ「gpt-6.2-astra」「gpt-6.2-sol」で、ローンチ時点では両モデルにUltrafastオプションも用意されたとされる。対象ユーザーはPlus、Pro、Enterprise、Eduまで広がっており、個人・法人の双方で使い分けやすい構成になっている。<sup class="cite"><a id="cite-2" href="#ref-2" style="color:#0E8A87">[2]</a></sup><sup class="cite"><a id="cite-3" href="#ref-3" style="color:#0E8A87">[3]</a></sup><sup class="cite"><a id="cite-5" href="#ref-5" style="color:#0E8A87">[5]</a></sup><sup class="cite"><a id="cite-6" href="#ref-6" style="color:#0E8A87">[6]</a></sup></p>
+<p>性能評価については、Solが特定のコーディングテストでAstraにかなり迫る結果を示したという見方もある。たとえば、CognitionのFrontierCode 2.0では、SolはAstraとの差がわずかで、しかもコストは5分の1だったとされる。もしこの評価が広く再現されるなら、OpenAIは高性能モデルの一本足打法ではなく、用途とコストで明確に分けた“二枚看板”へと戦略を進めたことになる。<sup class="cite"><a id="cite-6" href="#ref-6" style="color:#0E8A87">[6]</a></sup></p>
+<p>今回のGPT-6.2は、生成AIモデルの競争が「最大性能」だけではなく、「その性能をどれだけ安く、どれだけ少ない出力で、どの業務に最適化して届けるか」に移っていることを示す。Astraは重い専門業務を、Solは日常タスクを、それぞれ担当する。OpenAIはこの2モデルで、上位市場と実務市場の両方を同時に取りにいく構えだ。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#0E8A87">[1]</a></sup><sup class="cite"><a id="cite-2" href="#ref-2" style="color:#0E8A87">[2]</a></sup><sup class="cite"><a id="cite-3" href="#ref-3" style="color:#0E8A87">[3]</a></sup><sup class="cite"><a id="cite-4" href="#ref-4" style="color:#0E8A87">[4]</a></sup><sup class="cite"><a id="cite-6" href="#ref-6" style="color:#0E8A87">[6]</a></sup></p></div>
 
   
   <div class="references">
@@ -47,43 +45,33 @@
     <ol>
       
       <li id="ref-1">
-        <a href="https://newspicks.com/news/17988271?ref=news-body_16462074" target="_blank" rel="noopener noreferrer">記事の入稿から分析まで、ChatGPTやClaudeに頼める「note pro MCP(β) ...</a>
-        <span class="ref-source">— NewsPicks</span>
+        <a href="https://www.youtube.com/watch?v=El2EH0xi2m0" target="_blank" rel="noopener noreferrer">GPT-6.2 Is Here: OpenAI&#39;s Astra &amp; Sol Explained</a>
+        <span class="ref-source">— YouTube</span>
       </li>
       
       <li id="ref-2">
-        <a href="https://newspicks.com/news/18008451" target="_blank" rel="noopener noreferrer">ChatGPTに正しい自社情報を登録する方法──地図や口コミサイトも ...</a>
-        <span class="ref-source">— NewsPicks</span>
+        <a href="https://thepromptinsider.com/news/openai-gpt-6-2-astra-sol-launch" target="_blank" rel="noopener noreferrer">GPT-6.2 Astra and Sol: Price, Benchmarks, and Availability</a>
+        <span class="ref-source">— The Prompt Insider</span>
       </li>
       
       <li id="ref-3">
-        <a href="https://newspicks.com/news/17969485/body" target="_blank" rel="noopener noreferrer">中学生でもわかるAPI入門。ChatGPT・Claude・Geminiを「自分の鍵」で ...</a>
-        <span class="ref-source">— NewsPicks</span>
+        <a href="https://zaidanlab.dev/news/openai-gpt-6-2-astra-sol-launch" target="_blank" rel="noopener noreferrer">OpenAI launches GPT-6.2 Astra and Sol, with Astra priced 20% lower</a>
+        <span class="ref-source">— zaidanlab.dev</span>
       </li>
       
       <li id="ref-4">
-        <a href="https://note.com/kawaidesign/n/n3c528b932832" target="_blank" rel="noopener noreferrer">【完全解説・全文無料】ChatGPTを仕事で使いこなす教科書〜PCへの導入からCodex・dots・API・常時稼働・スマホ操作まで〜（47,000文字超）｜KAWAI</a>
-        <span class="ref-source">— note.com</span>
+        <a href="https://ask.yugatech.com/news/gpt-6-2-astra-and-sol-launch-in-chatgpt-codex-and-the-api" target="_blank" rel="noopener noreferrer">GPT-6.2 Astra And Sol Launch In ChatGPT, Codex And The API • Ask Yuga!</a>
+        <span class="ref-source">— Ask Yuga!</span>
       </li>
       
       <li id="ref-5">
-        <a href="https://uravation.com/media/claude-ship-announcement-2026-11" target="_blank" rel="noopener noreferrer">Claude Shipの使い方｜料金・対象プラン【2026年11月最新】 ｜ 株式会社Uravation</a>
-        <span class="ref-source">— 株式会社Uravation</span>
+        <a href="https://inklaretaal.com/edition/zorg/202648" target="_blank" rel="noopener noreferrer">OpenAI releases GPT-6.2 Astra and Sol: one heavy-duty model…</a>
+        <span class="ref-source">— inklaretaal</span>
       </li>
       
       <li id="ref-6">
-        <a href="https://tavily.com/knowledge/company/AYBw6M3s6hN7" target="_blank" rel="noopener noreferrer">NewsPicks</a>
-        <span class="ref-source">— Tavily</span>
-      </li>
-      
-      <li id="ref-7">
-        <a href="https://newspicks.com/news/18001834?ref=picked-news_9985&amp;tabKey=U%3A9985" target="_blank" rel="noopener noreferrer">ChatGPT「Dots」対抗の「Claude Duet」が日本上陸 メールや予定をAI ...</a>
-        <span class="ref-source">— NewsPicks</span>
-      </li>
-      
-      <li id="ref-8">
-        <a href="https://newspicks.com/news/17973837" target="_blank" rel="noopener noreferrer">Anthropic、PRのレビューから修正、承認までをAIで支援する「Claude Ship」公開 (ITmedia AI＋)</a>
-        <span class="ref-source">— NewsPicks</span>
+        <a href="https://trends.glance.com/story/articles/Auto/US/en/rapid-read/s-c06640630b-e638bacc-3f50-5af0-bfb8-fc72bbce8ffd" target="_blank" rel="noopener noreferrer">OpenAI Releases GPT-6.2 Astra and Sol Models for ChatGPT Work and Codex</a>
+        <span class="ref-source">— Glance Trends</span>
       </li>
       
     </ol>

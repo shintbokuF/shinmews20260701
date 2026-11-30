@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI教科書 基本編 第7章：AIで開発はどう変わる？要件定義からテスト・レビュー・エージェントまで工程別の使い方と注意点 | AI・クラウド ニュースダイジェスト</title>
+<title>GLM-5.4とClaude Fable 5.1比較で見えた、長文コンテキストとキャッシュ課金が変えるエージェント開発コスト | AI・クラウド ニュースダイジェスト</title>
 <link rel="icon" href="../static/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,26 +19,24 @@
 <main class="article-container">
   <div class="article-meta">
     <span class="pill" style="background:#6B2EB0"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></svg>AI開発ツール</span>
-    <span class="article-date">2026-11-29</span>
+    <span class="article-date">2026-11-30</span>
   </div>
-  <h1 class="article-title">AI教科書 基本編 第7章：AIで開発はどう変わる？要件定義からテスト・レビュー・エージェントまで工程別の使い方と注意点</h1>
+  <h1 class="article-title"><mark style="background:#8A3FE026">GLM-5.4</mark>と<mark style="background:#8A3FE026">Claude</mark> Fable 5.1比較で見えた、長文コンテキストと<mark style="background:#8A3FE026">キャッシュ</mark>課金が変えるエージェント開発コスト</h1>
 
   <div class="three-block">
     <div class="three-block-head">3行でわかる！今日のニュース</div>
-    <ul><li>仕様を先に固める開発へ移る。</li><li><mark style="background:#8A3FE026">AIエージェント</mark>で計画を分解して進める。</li><li>汎用ツールでも承認前提で運用できる。</li></ul>
+    <ul><li><mark style="background:#8A3FE026">GLM-5.4</mark>は出力量でセッション費が大きく変わる。</li><li><mark style="background:#8A3FE026">Claude</mark>系はキャッシュ読み取り費が効きやすい。</li><li>エージェント開発は単価より実運用<mark style="background:#8A3FE026">コスト</mark>を見る。</li></ul>
   </div>
 
   <div class="summary-pair">
-    <p class="sum-ja">AI開発は「実装を速くする話」から、「要件定義→計画→分解→実装」を一連で支える話へ移っています。GitHub Spec KitやKiro、Claude Codeのようなツールは、仕様を先に固めてから進める流れを後押しし、開発の進め方そのものを変えつつあります。</p>
-    <p class="sum-en">AI-assisted development is shifting from simply speeding up coding to supporting the entire flow of requirements, planning, task breakdown, and implementation. Tools such as GitHub Spec Kit, Kiro, and Claude Code encourage spec-first workflows and are changing how software is built.</p>
+    <p class="sum-ja">GLM-5.4の料金感と、Claude側でキャッシュ読み取りがコストの大半を占めるという見方を手がかりに、エージェント開発では「単価」よりも「キャッシュ課金」と「長時間セッション」の設計が効いてくることを整理します。</p>
+    <p class="sum-en">A comparison of GLM-5.4 and Claude Fable 5.1 highlights how long-context usage and cache-read billing are reshaping the cost structure of agent development.</p>
   </div>
 
-  <div class="article-body"><p>AIを使った開発は、もはや「コード補完が便利」という段階を超えつつあります。今回の論点は、要件定義から設計、タスク分解、実装、そしてレビューやテストまでを、AIにどう分担させるかです。ポイントは、いきなり書かせるのではなく、仕様を起点に流れを作ることにあります。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup></p>
-<p>まず注目したいのが GitHub Spec Kit です。検索結果によれば、これはGitHubが2025年に公開したオープンソースのツールキットで、仕様作成、計画、タスク分解、実装を順番に進めるためのコマンドとテンプレートを備えています。重要なのは、これがClaude CodeやGitHub Copilotなど複数のAIエージェントで使える点です。つまり、特定の製品専用ではなく、仕様駆動の開発プロセス自体を共有しやすくする仕組みだと言えます。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup></p>
-<p>この発想は、AWSのKiroにもつながります。抜粋では、Kiroは仕様駆動を中心に据えたAI開発環境であり、要求をEARS記法で整理し、設計文書、タスク文書の3つを作ってから実装する流れを取るとされています。要するに、AIに「まず書く」ことを許すのではなく、「まず理解させる」ことを徹底する設計です。大きな変更や複数人開発では、この順番が抜けると後工程で手戻りが増えやすいため、仕様→設計→実装の分離は実務上かなり重要です。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup></p>
-<p>一方で、専用ツールがなくても運用は可能です。検索結果では、Claude Codeのような汎用エージェントでも、「まず仕様と計画を書かせて承認し、それから実装させる」やり方が実践できると説明されています。さらに、計画だけを先に立てる「プランモード」のような考え方も示されており、これはレビュー前提でAIを使う現場と相性が良いでしょう。つまり、AI開発の本質はツール名よりも、承認された計画を境に人間とAIの責任範囲を分けることにあります。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup></p>
-<p>工程別に見ると、AIの使いどころは明確です。要件定義では曖昧な要求を整理し、設計では抜け漏れを洗い出し、タスク分解では実装可能な単位まで落とし込みます。実装では、AIに一気に全体を書かせるより、承認済みの小さな単位を積み上げさせる方が安全です。テストやレビューでも、AIは候補を出す役には立ちますが、最終判断は人が担うべきです。なぜなら、仕様の意図や品質基準は、機械が生成したコードだけでは十分に読み取れないからです。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup></p>
-<p>今回の情報から見えるのは、AI開発ツールの競争軸が「どれだけ賢くコードを書くか」から、「どれだけ開発フローを仕様中心で再構成できるか」へ移っていることです。GitHub Spec Kitは複数エージェントにまたがる共通基盤として、Kiroは仕様駆動の専用環境として、Claude Codeは汎用エージェントの運用例として、それぞれ違う入口を示しています。開発現場にとっては、AIを“作業者”として使うより、“工程を整える道具”として使う視点がより重要になってきたと言えそうです。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup></p></div>
+  <div class="article-body"><p>GLM-5.4とClaude Fable 5.1の比較でまず目を引くのは、見かけのモデル単価そのものより、実際のエージェント運用で効く課金要素が違うことだ。GLM-5.4については、出力トークン量を積み上げるとセッション費がかなり現実的な規模に達する計算例が示されており、1回の長い推論や大量生成がそのままコストに跳ね返る構図が見える<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup>。一方でClaude側は、エージェントやコーディング用途では「cache reads」がコストの大半を占めるとされ、表示価格よりキャッシュ課金の比重が重要になるという見方が示されている<sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup>。</p>
+<p>この差は、Claude CodeやCursor、GitHub Copilotのような開発者向けツール、あるいはLangChain系のエージェント実装にとって示唆が大きい。単純なチャット利用なら総トークン単価を比較すれば足りるが、実際の開発支援では、同じコンテキストを何度も参照しながら修正を重ねるため、キャッシュの再利用効率が費用に直結しやすい<sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup>。つまり、長文コンテキストをどれだけ保持するかだけでなく、その再利用が「新規入力」ではなく「キャッシュ読み取り」として扱われるかが、月額コストの差を生みやすい。</p>
+<p>GLM-5.4の料金感をみると、出力が増えるほど消費が急速に膨らむため、長い応答を何度も出すエージェントでは、1回あたりのタスク完了コストが無視できない水準になる<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup>。これは、リポジトリ全体の要約、複数ファイルの修正案、テスト失敗時の再推論など、出力が長くなりがちなワークロードほど効いてくる。逆にClaude系の比較では、思考を切った安価な使い方ではなく、常時推論を前提にした運用になりやすい点が指摘されており、そのぶんキャッシュ読み取りの比率が実際の請求に響きやすい<sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup>。</p>
+<p>要するに、エージェント開発のコスト最適化は「どのモデルが安いか」より、「どの課金項目が支配的か」を見極める段階に入っている。GLM-5.4は長い出力をどれだけ出すか、Claude側はどれだけ既存文脈を再利用するかが鍵になる。Claude CodeやCursorのような対話型IDE、GitHub Copilotのような補助生成、LangChainのようなオーケストレーションでは、モデル選定と同時に、コンテキストの持ち方、キャッシュの再利用、再問い合わせの回数を設計しないと、見積もりより高い請求につながりやすい<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup>。</p></div>
 
   
   <div class="references">
@@ -46,13 +44,13 @@
     <ol>
       
       <li id="ref-1">
-        <a href="https://note.com/humble_holly2672/n/nefc71a00bd09" target="_blank" rel="noopener noreferrer">【AI教科書 基本編 第7章】AIで開発はどう変わる？要件定義からテスト・レビュー・エージェントまで工程別の使い方と注意点｜shotiki_tin</a>
-        <span class="ref-source">— note.com</span>
+        <a href="https://techjacksolutions.com/ai-tools/zai/glm-5-4-pricing-and-api" target="_blank" rel="noopener noreferrer">How to Use GLM 5.4: Pricing, API Access and Limits</a>
+        <span class="ref-source">— TechJack Solutions</span>
       </li>
       
       <li id="ref-2">
-        <a href="https://tavily.com/knowledge/company/QtTQcL9HSSZL" target="_blank" rel="noopener noreferrer">AWS Philippines (Advanced World Systems, Inc. and Advanced World Solutions, Inc.)</a>
-        <span class="ref-source">— tavily.com</span>
+        <a href="https://www.datacamp.com/blog/glm-5-4-vs-claude-opus-5-5" target="_blank" rel="noopener noreferrer">GLM-5.4 vs Claude Opus 5.5: Can It Replace Claude Code? | DataCamp</a>
+        <span class="ref-source">— DataCamp</span>
       </li>
       
     </ol>

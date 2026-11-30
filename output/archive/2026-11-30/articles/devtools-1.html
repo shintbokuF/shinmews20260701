@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GLM-5.4とClaude Fable 5.1比較で見えた、長文コンテキストとキャッシュ課金が変えるエージェント開発コスト | AI・クラウド ニュースダイジェスト</title>
+<link rel="icon" href="../static/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,700;125,800&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../static/style.css">
+<script data-goatcounter="https://shinmews.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body style="--cat-light:#8A3FE0;--cat-dark:#6B2EB0;--hl:#8A3FE026">
+<header class="masthead">
+  <a class="back-link" href="../index.html">← ダイジェスト一覧へ</a>
+</header>
+
+<main class="article-container">
+  <div class="article-meta">
+    <span class="pill" style="background:#6B2EB0"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></svg>AI開発ツール</span>
+    <span class="article-date">2026-11-30</span>
+  </div>
+  <h1 class="article-title"><mark style="background:#8A3FE026">GLM-5.4</mark>と<mark style="background:#8A3FE026">Claude</mark> Fable 5.1比較で見えた、長文コンテキストと<mark style="background:#8A3FE026">キャッシュ</mark>課金が変えるエージェント開発コスト</h1>
+
+  <div class="three-block">
+    <div class="three-block-head">3行でわかる！今日のニュース</div>
+    <ul><li><mark style="background:#8A3FE026">GLM-5.4</mark>は出力量でセッション費が大きく変わる。</li><li><mark style="background:#8A3FE026">Claude</mark>系はキャッシュ読み取り費が効きやすい。</li><li>エージェント開発は単価より実運用<mark style="background:#8A3FE026">コスト</mark>を見る。</li></ul>
+  </div>
+
+  <div class="summary-pair">
+    <p class="sum-ja">GLM-5.4の料金感と、Claude側でキャッシュ読み取りがコストの大半を占めるという見方を手がかりに、エージェント開発では「単価」よりも「キャッシュ課金」と「長時間セッション」の設計が効いてくることを整理します。</p>
+    <p class="sum-en">A comparison of GLM-5.4 and Claude Fable 5.1 highlights how long-context usage and cache-read billing are reshaping the cost structure of agent development.</p>
+  </div>
+
+  <div class="article-body"><p>GLM-5.4とClaude Fable 5.1の比較でまず目を引くのは、見かけのモデル単価そのものより、実際のエージェント運用で効く課金要素が違うことだ。GLM-5.4については、出力トークン量を積み上げるとセッション費がかなり現実的な規模に達する計算例が示されており、1回の長い推論や大量生成がそのままコストに跳ね返る構図が見える<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup>。一方でClaude側は、エージェントやコーディング用途では「cache reads」がコストの大半を占めるとされ、表示価格よりキャッシュ課金の比重が重要になるという見方が示されている<sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup>。</p>
+<p>この差は、Claude CodeやCursor、GitHub Copilotのような開発者向けツール、あるいはLangChain系のエージェント実装にとって示唆が大きい。単純なチャット利用なら総トークン単価を比較すれば足りるが、実際の開発支援では、同じコンテキストを何度も参照しながら修正を重ねるため、キャッシュの再利用効率が費用に直結しやすい<sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup>。つまり、長文コンテキストをどれだけ保持するかだけでなく、その再利用が「新規入力」ではなく「キャッシュ読み取り」として扱われるかが、月額コストの差を生みやすい。</p>
+<p>GLM-5.4の料金感をみると、出力が増えるほど消費が急速に膨らむため、長い応答を何度も出すエージェントでは、1回あたりのタスク完了コストが無視できない水準になる<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup>。これは、リポジトリ全体の要約、複数ファイルの修正案、テスト失敗時の再推論など、出力が長くなりがちなワークロードほど効いてくる。逆にClaude系の比較では、思考を切った安価な使い方ではなく、常時推論を前提にした運用になりやすい点が指摘されており、そのぶんキャッシュ読み取りの比率が実際の請求に響きやすい<sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup>。</p>
+<p>要するに、エージェント開発のコスト最適化は「どのモデルが安いか」より、「どの課金項目が支配的か」を見極める段階に入っている。GLM-5.4は長い出力をどれだけ出すか、Claude側はどれだけ既存文脈を再利用するかが鍵になる。Claude CodeやCursorのような対話型IDE、GitHub Copilotのような補助生成、LangChainのようなオーケストレーションでは、モデル選定と同時に、コンテキストの持ち方、キャッシュの再利用、再問い合わせの回数を設計しないと、見積もりより高い請求につながりやすい<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup>。</p></div>
+
+  
+  <div class="references">
+    <div class="ref-head">▼ 関連リンク / References</div>
+    <ol>
+      
+      <li id="ref-1">
+        <a href="https://techjacksolutions.com/ai-tools/zai/glm-5-4-pricing-and-api" target="_blank" rel="noopener noreferrer">How to Use GLM 5.4: Pricing, API Access and Limits</a>
+        <span class="ref-source">— TechJack Solutions</span>
+      </li>
+      
+      <li id="ref-2">
+        <a href="https://www.datacamp.com/blog/glm-5-4-vs-claude-opus-5-5" target="_blank" rel="noopener noreferrer">GLM-5.4 vs Claude Opus 5.5: Can It Replace Claude Code? | DataCamp</a>
+        <span class="ref-source">— DataCamp</span>
+      </li>
+      
+    </ol>
+  </div>
+  
+</main>
+
+<footer class="foot">本記事は複数の公開情報を基にAIが作成したオリジナルの日本語解説です。引用元の原文は上記リンクをご参照ください。</footer>
+</body>
+</html>
