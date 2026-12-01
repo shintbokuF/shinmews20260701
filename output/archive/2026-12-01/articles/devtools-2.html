@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GLM-5.4 vs Claude Fable 5.1：シート価格とトークン価格で分かれるAI開発ツールの勝ち筋 | AI・クラウド ニュースダイジェスト</title>
+<link rel="icon" href="../static/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,700;125,800&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../static/style.css">
+<script data-goatcounter="https://shinmews.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body style="--cat-light:#8A3FE0;--cat-dark:#6B2EB0;--hl:#8A3FE026">
+<header class="masthead">
+  <a class="back-link" href="../index.html">← ダイジェスト一覧へ</a>
+</header>
+
+<main class="article-container">
+  <div class="article-meta">
+    <span class="pill" style="background:#6B2EB0"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></svg>AI開発ツール</span>
+    <span class="article-date">2026-12-01</span>
+  </div>
+  <h1 class="article-title"><mark style="background:#8A3FE026">GLM-5.4</mark> vs <mark style="background:#8A3FE026">Claude Fable 5.1</mark>：シート<mark style="background:#8A3FE026">価格</mark>とトークン価格で分かれるAI開発ツールの勝ち筋</h1>
+
+  <div class="three-block">
+    <div class="three-block-head">3行でわかる！今日のニュース</div>
+    <ul><li><mark style="background:#8A3FE026">Claude Fable 5.1</mark>は従量課金を下げた。</li><li><mark style="background:#8A3FE026">GLM-5.4</mark>は安さと実装色で注目された。</li><li>開発AIは<mark style="background:#8A3FE026">席課金</mark>とトークン課金で選ぶ。</li></ul>
+  </div>
+
+  <div class="summary-pair">
+    <p class="sum-ja">Claude Fable 5.1は価格改定とキャッシュ読み取り値下げで、従量課金の“使った分だけ”がさらに下がった。一方、GLM-5.4は公開情報が限られるものの、安さと開発者向けの実装色の強さが注目されている。開発支援ツールやagentフレームワークでは、モデル性能だけでなく、席課金かトークン課金かという買い方の違いが導入判断を左右し始めている。</p>
+    <p class="sum-en">Claude Fable 5.1’s pricing update further reduced the cost of usage-based billing, especially through cheaper cache reads. GLM-5.4, while lacking full public pricing details, is drawing attention for its low-cost positioning and developer-oriented implementation style. For AI dev tools and agent frameworks, the choice is increasingly shaped by whether buyers pay by seat or by token, not just by model quality.</p>
+  </div>
+
+  <div class="article-body"><p>AI開発ツールの世界では、同じ「強いモデル」でも、どう買うかで総コストの印象が大きく変わります。今回の比較で目立つのは、Anthropic系のClaude Fable 5.1が“トークン価格”を下げる方向で訴求しているのに対し、GLM-5.4は一部の開発者向けプランや実装面の文脈で語られ、価格の見え方そのものが対照的だという点です。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-5" href="#ref-5" style="color:#8A3FE0">[5]</a></sup></p>
+<p>まずClaude Fable 5.1側では、標準レートが$10/$50のまま維持されつつ、cache readの価格が$1.00から$0.25へ75%下がったとされています。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup> この種の値下げは、コード補完やagent実行のように同じ文脈を何度も読むワークロードで効いてきます。つまり、表面上のモデル単価だけでなく、実際の会話履歴やツール呼び出しの再利用まで含めた“実運用コスト”を押し下げる動きです。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup></p>
+<p>比較表の別ソースを見ると、Claude Opus 5.5ではcached inputが$0.20、cache writesが5分$5または1時間$8と整理されており、キャッシュ周りが明確にコスト設計の中心になっています。<sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup> さらに別記事では、cache readsの値下げが「agentic tasks」のコストを下げる要因になったと説明されており、モデル選定が単なるベンチマーク争いではなく、キャッシュをどれだけ使うかという開発運用の設計問題に移っていることが分かります。<sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup></p>
+<p>一方、GLM-5.4は公開比較で、入力価格が「Not announced」とされながらも、同系列のGLM-5.3とClaude Opus 5.5のコスト比較の文脈に置かれています。<sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup> ここで重要なのは、単純な最安モデル探しではなく、“同じ予算でどれだけ実用的な推論やコーディングを回せるか”という視点です。BenchLM.aiの比較では、GLM系列とClaude Fable系列のコーディング性能が並べて論じられており、生成・修正・ソフトウェア工学タスクが主戦場だと分かります。<sup class="cite"><a id="cite-4" href="#ref-4" style="color:#8A3FE0">[4]</a></sup></p>
+<p>また、GLM-5.4については、750B級ベースモデルを複数層にわたって深く使う構成や、スクリーンショットを読めるvision対応、Coding Plan向けの提供といった要素が伝えられています。<sup class="cite"><a id="cite-5" href="#ref-5" style="color:#8A3FE0">[5]</a></sup> これは、Claude Code、Cursor、GitHub Copilot、LangChainのような開発者向けツールやagentフレームワークで重視される「コードだけでなく画面・文脈・実行計画まで扱えるか」という観点と相性がよいと考えられます。<sup class="cite"><a id="cite-5" href="#ref-5" style="color:#8A3FE0">[5]</a></sup></p>
+<p>総じて今回のポイントは、AI開発ツールの選定基準が“モデル名の格”から“課金体系の適性”へ移っていることです。Claude Fable 5.1はキャッシュ読み取りの大幅値下げで、継続利用するagentや長文コードベース処理に強い土俵を作りました。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup> それに対しGLM-5.4は、価格の全容が見えにくい一方で、開発者向けの実装・提供形態で存在感を出しています。<sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup><sup class="cite"><a id="cite-5" href="#ref-5" style="color:#8A3FE0">[5]</a></sup> これからの比較は、性能表だけではなく、席課金でまとめて買うのか、トークン課金で細かく最適化するのかという“調達戦略”まで含めて見る必要がありそうです。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup></p></div>
+
+  
+  <div class="references">
+    <div class="ref-head">▼ 関連リンク / References</div>
+    <ol>
+      
+      <li id="ref-1">
+        <a href="https://www.orcarouter.ai/blog/glm-5-4-vs-claude-fable-5-1" target="_blank" rel="noopener noreferrer">GLM-5.4 vs Claude Fable 5.1: Seat Price vs Token Price</a>
+        <span class="ref-source">— Orca Router</span>
+      </li>
+      
+      <li id="ref-2">
+        <a href="https://promptsrush.com/blog/glm-5-4-vs-opus-5-5" target="_blank" rel="noopener noreferrer">GLM-5.4 vs Opus 5.5: Cost Comparison &amp; Benchmarks | PromptsRush</a>
+        <span class="ref-source">— PromptsRush</span>
+      </li>
+      
+      <li id="ref-3">
+        <a href="https://claudefa.st/blog/models/claude-sonnet-5-5" target="_blank" rel="noopener noreferrer">Claude Sonnet 5.5: Near-Opus Scores at Half the Price</a>
+        <span class="ref-source">— claudefa.st</span>
+      </li>
+      
+      <li id="ref-4">
+        <a href="https://benchlm.ai/compare/claude-fable-vs-glm-5" target="_blank" rel="noopener noreferrer">Claude Fable 5 vs GLM-5: Benchmarks &amp; Cost | BenchLM.ai</a>
+        <span class="ref-source">— BenchLM.ai</span>
+      </li>
+      
+      <li id="ref-5">
+        <a href="https://www.facebook.com/groups/openclawgroup/posts/2066784380694792" target="_blank" rel="noopener noreferrer">Ed Creed AI on Facebook: &#34;Z.ai shipped GLM-5.4 today...&#34;</a>
+        <span class="ref-source">— Facebook</span>
+      </li>
+      
+    </ol>
+  </div>
+  
+</main>
+
+<footer class="foot">本記事は複数の公開情報を基にAIが作成したオリジナルの日本語解説です。引用元の原文は上記リンクをご参照ください。</footer>
+</body>
+</html>
