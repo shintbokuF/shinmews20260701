@@ -1,0 +1,666 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T18:02:48.572818+00:00",
+  "sections": [
+    {
+      "slug": "japan",
+      "name": "日本国内",
+      "accent": "#D6314B",
+      "accent_dark": "#AA2439",
+      "icon": "torii",
+      "articles": [
+        {
+          "title": "ネオクラウドの債務クラッシュ懸念と、AIインフラ資金調達の主役交代",
+          "summary_ja": "AI向けデータセンターを担う「ネオクラウド」に、債務膨張と減損リスクへの警戒が強まっています。投資家の目線は、GPUを積む新興企業の成長期待から、電力枠・資本コスト・回収可能性を見極めるフェーズへ移りました。日本でも、AI基盤をどう確保し、どこまで自前で持つかという政策・企業戦略の問いがいっそう重くなっています。",
+          "summary_en": "Concerns are rising over debt stress and impairment risks among AI-focused neo-cloud providers. Investor attention is shifting from growth stories to power access, capital costs, and monetization viability. For Japan, the key question is how to secure AI infrastructure and define the right balance between domestic control and external cloud reliance.",
+          "three_lines": [
+            "ネオクラウドの資金繰り懸念が一気に強まった。",
+            "AI投資の主役はGPUから電力枠へ移る。",
+            "日本もAI基盤の出口戦略を急ぐ局面だ。"
+          ],
+          "body_ja": "AIインフラをめぐる熱気が、成長期待だけで押し切れる段階を過ぎつつあります。シリコンバレーでは、AIデータセンターを手がける新興企業、いわゆる「ネオクラウド」に対して、債務の膨張や将来の採算悪化を警戒する見方が強まっています。[1] さらに、AIへの巨額投資が利益に見合うのかを厳しく点検する空気が広がり、テック大手でさえ設備投資の増加で手元資金が圧迫されるという構図が示されています。[2]\n\nこの変化を象徴するのが、Gartnerが示した「2030年末までに3.5兆ドル超のAIインフラ支出が減損リスクにさらされる可能性」という見通しです。[3] つまり、これまで「先に大規模に積み上げれば勝てる」と見られていたAIインフラ投資が、将来的に使い切れない設備や回収不能な負債を生みうる局面に入ったということです。ネオクラウドは、GPUを大量に確保してAI需要を取り込むモデルで注目を集めてきましたが、その裏側では、調達コストや稼働率、顧客獲得スピードが少しでも崩れると、資金繰りが急速に苦しくなる構造を抱えています。[1][3]\n\nここで主役交代が起きています。以前は「どれだけGPUを持っているか」が競争力の中心でしたが、いまは「どれだけ電力を確保できるか」「どれだけ低い資本コストで資金を調達できるか」が、生き残りを左右する条件として前面に出てきました。[4] ABIリサーチは、電源を確実に押さえた事業者だけが残るとみており、AIインフラの競争が、半導体の争奪戦からインフラ全体の制約条件を制する戦いへ移ったことを示しています。[4]\n\n企業の側でも、AIを本番導入するほど、クラウドか自社構築かという判断が重くなっています。IDCは、判断軸として「トークン経済性」に注目しており、単なる導入の速さではなく、推論をどれだけ安く・安定的に回せるかが問われていると読み取れます。[7] さらに、実務の現場ではAIエージェントの本番稼働が広がり、当初予算を超過する企業も少なくないという指摘があり、AIの導入費用はPoC段階よりも運用段階で膨らみやすいことが見えてきました。[6]\n\n日本にとっても、この話は他人事ではありません。AtmarkITの分析では、韓国が国としてAIインフラと利用基盤を戦略的に整え、民間はサービス開発に集中できる環境づくりを進めていると紹介されています。[5] これは、日本がAI政策を考える際にも重要な示唆です。国産LLMの育成、データセンターや電力確保、そして経済安全保障の観点からの基盤整備を、企業任せにしない設計が必要になるからです。[5]\n\n要するに、AIインフラ市場の焦点は「誰が最も速く膨張するか」から、「誰が最も長く耐えられるか」へ移っています。ネオクラウドの淘汰が進むほど、資金調達の主役は成長ストーリーを語る新興企業から、電力・資本・政策を束ねて供給網を支える側へ移るでしょう。日本も、補助金や規制の議論を含めて、AIを“使う”だけでなく“支える”側の競争力をどう作るかが問われています。[1][2][4][5]",
+          "references": [
+            {
+              "id": 1,
+              "title": "AIネオクラウド「8割消滅」予測 債務膨張、民主旋風が追い打ち",
+              "url": "https://www.nikkei.com/article/DGXZQOGN060JD0W6A101C2000000/",
+              "source": "日本経済新聞"
+            },
+            {
+              "id": 2,
+              "title": "AIに巨額投資、そのお金は回収できるのか テック大手より「ネオクラウ…",
+              "url": "https://www.nikkei.com/prime/minutes/article/DGXZQOCD124T30S6A111C2000000",
+              "source": "日本経済新聞"
+            },
+            {
+              "id": 3,
+              "title": "「AI特化“ネオクラウド”の8割が消える」 553兆円の減損リスクが暴く、…",
+              "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/13/news032.html",
+              "source": "＠IT"
+            },
+            {
+              "id": 4,
+              "title": "電力枠を持つ事業者へ集まる利益、2027年AIインフラの主導権争い",
+              "url": "https://blogs.itmedia.co.jp/business20/2026/11/2027ai_2.html",
+              "source": "ITmediaビジネスオンライン"
+            },
+            {
+              "id": 5,
+              "title": "企業ITに根付く“分業”が壁になる？ ネオクラウドが映す「GPUがある」…",
+              "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/25/news001_2.html",
+              "source": "＠IT"
+            },
+            {
+              "id": 6,
+              "title": "2028年まで続くAIインフラ逼迫に企業はどう備えるか、オープンモデル…",
+              "url": "https://blogs.itmedia.co.jp/business20/2026/11/2028ai.html",
+              "source": "ITmediaビジネスオンライン"
+            },
+            {
+              "id": 7,
+              "title": "AIは自社構築かクラウドか 判断軸は「トークン経済性」とIDCが指摘：I…",
+              "url": "https://techtarget.itmedia.co.jp/tt/article/2611/17/2000003238/",
+              "source": "TechTargetジャパン"
+            }
+          ],
+          "published_date": "2026-12-02",
+          "category": "japan",
+          "title_highlights": [
+            "ネオクラウド",
+            "3.5兆ドル",
+            "電力枠"
+          ],
+          "three_lines_highlights": [
+            "債務",
+            "GPU",
+            "電力枠"
+          ],
+          "id": "japan-1"
+        }
+      ],
+      "summary": "AIデータセンターを担うネオクラウドでは、成長期待よりも債務負担や減損リスク、電力確保と資本回収の現実性が重視される局面に入り、資金調達の主役が「GPUを積む新興企業」から「インフラとして持続可能か」を問う目線へ移っています。日本でも、AI基盤をどこまで自前で持ち、電力・資本・運用をどう確保するかが、企業戦略と政策の両面で一段と重要な論点になっています。"
+    },
+    {
+      "slug": "models",
+      "name": "生成AIモデル",
+      "accent": "#0E8A87",
+      "accent_dark": "#0B6B69",
+      "icon": "chip",
+      "articles": [
+        {
+          "title": "AcroChatAI、Claude/GPT/Geminiの最新モデル対応へ――法人向け生成AI運用の選択肢を拡大",
+          "summary_ja": "アクロクエストテクノロジーは、法人向け生成AIアシスタント「AcroChatAI」を更新し、AnthropicのClaude、OpenAIのGPT、GoogleのGeminiの最新言語モデルと、OpenAIの画像生成モデルに対応した。企業は用途に応じて複数の主要モデルをAcroChatAI上で使い分けやすくなる。[1][2][3]",
+          "summary_en": "AcroQuest Technology updated its enterprise AI assistant AcroChatAI to support the latest language models from Anthropic, OpenAI, and Google, as well as OpenAI’s image generation model, making it easier for businesses to choose models by use case.[1][2][3]",
+          "three_lines": [
+            "AcroChatAIが主要3社の最新モデルに対応した。",
+            "Claude・GPT・Geminiの複数系統をまとめて扱える。",
+            "画像生成ではOpenAIの最新モデルも使える。"
+          ],
+          "body_ja": "アクロクエストテクノロジーは、法人向け生成AIアシスタント「AcroChatAI」を最新モデル対応に更新した。今回の対応では、Anthropic、OpenAI、Googleの3陣営にまたがる言語モデルが一斉に追加され、企業が利用する生成AIの選択肢を広げている。[1][2][3]\n\n言語モデルでは、AnthropicのClaude Fable 5.2、Claude Opus 5.5、Claude Sonnet 5.5、Claude Haiku 5.5に対応したほか、OpenAIのGPT-6.2 Astra、GPT-6.2 Sol、GPT-6.1 Terra、GPT-6 Luna、GoogleのGemini 4 Hydrogen、Gemini 4 Argon、Gemini 3.8 Flashに対応した。[1][2][3] つまりAcroChatAIは、単一ベンダーに寄らず、用途や精度、応答特性の違いを踏まえてモデルを使い分けたい法人向けの運用基盤として、存在感を高めた格好だ。[1][2][3]\n\nさらに画像生成モデルでは、OpenAIのGPT Image 2.5（Flare／Sunburst）にも対応した。[1][3] これにより、テキスト生成だけでなく、画像生成を含むワークフローでも最新モデルを取り込みやすくなった。企業の生成AI活用では、議事録作成や要約、社内問い合わせ対応といった文章系に加え、資料作成やクリエイティブ支援など画像系の需要も広がっており、AcroChatAIの更新はその実務面に直結するアップデートといえる。[1][3]\n\n今回の発表で注目すべきなのは、各社の最新モデルを個別に追うのではなく、法人向けの統合アシスタント上でまとめて扱える点だ。生成AI市場では、モデルごとの差異が大きく、性能だけでなく、導入管理や利用ルール、用途別の切り替えが重要になる。AcroChatAIの対応拡張は、そうした企業ニーズに対し、複数の主要モデルを横断的に利用する実践的な選択肢を提示したものといえる。[1][2][3]",
+          "references": [
+            {
+              "id": 1,
+              "title": "アクロクエストテクノロジーが法人向けAcroChatAIを最新モデル対応に更新 - BizAIdea",
+              "url": "https://bizaidea.com/press-release/88121",
+              "source": "BizAIdea"
+            },
+            {
+              "id": 2,
+              "title": "アクロクエストテクノロジー、「AcroChatAI」がClaude/GPT/Geminiの最新言語・画像生成モデルに対応 - 日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZRSP715973_30112026000000",
+              "source": "日本経済新聞"
+            },
+            {
+              "id": 3,
+              "title": "法人向け生成AIアシスタント『AcroChatAI』がClaude／GPT／Geminiの最新言語・画像生成モデルに対応 | アクロクエストテクノロジー株式会社のプレスリリース",
+              "url": "https://prtimes.jp/main/html/rd/p/000000076.000049440.html",
+              "source": "PR TIMES"
+            }
+          ],
+          "published_date": "2026-12-02",
+          "category": "models",
+          "title_highlights": [
+            "AcroChatAI",
+            "Claude/GPT/Gemini",
+            "GPT Image 2.5"
+          ],
+          "three_lines_highlights": [
+            "AcroChatAI",
+            "Claude/GPT/Gemini",
+            "GPT Image 2.5"
+          ],
+          "id": "models-1"
+        },
+        {
+          "title": "Stella AIが「GPT-6.2 Sol」「Gemini 4 Neon」を提供開始――最新モデル対応で実務向けの選択肢を拡大",
+          "summary_ja": "SUPERNOVAは、個人向けと法人向けの生成AIサービス「Stella AI / Stella AI for Biz」で、OpenAIのGPT-6.2 SolとGoogleのGemini 4 Neonの提供を11月30日から開始した。GPT-6.2 Solは前世代比で効率を高め、Gemini 4 Neonは第三者評価で上位に位置づけられているとされ、利用モデルの更新が進んだ。[1][4][6][7]",
+          "summary_en": "SUPERNOVA began offering OpenAI's GPT-6.2 Sol and Google's Gemini 4 Neon on Stella AI and Stella AI for Biz on Nov. 30. GPT-6.2 Sol emphasizes efficiency over its predecessor, while Gemini 4 Neon is presented as a high-ranked model in third-party evaluations, expanding the service's model lineup.[1][4][6][7]",
+          "three_lines": [
+            "Stella AIで最新2モデルの提供を開始した。",
+            "GPT-6.2 Solは効率改善を打ち出した。",
+            "Gemini 4 Neonは評価上位として示された。"
+          ],
+          "body_ja": "生成AIサービス開発のSUPERNOVAは11月30日、個人向けの「Stella AI」と法人向けの「Stella AI for Biz」で、OpenAIの「GPT-6.2 Sol」とGoogleの「Gemini 4 Neon」の提供を始めた。[1][4][7] 主要ベンダーの最新モデルを同時に取り込んだことで、同社の利用者は、用途に応じてより新しい世代のモデルを選べるようになった。[1][6]\n\n注目されるのは、OpenAI側のGPT-6.2 Solが「GPT-6.1 Sol」の後継として位置づけられている点だ。[1][2][3][7] OpenAIによれば、前モデルより効率を高め、少ない出力量でもより良い結果を出せるようにしたという。[1][2][3][7] さらに、コンサルティングや金融などの実務プロジェクトを題材にした評価「GDPval v2」では、前モデルを5.3ポイント上回ったとされる。[1][2][3]\n\n一方のGemini 4 Neonについては、SUPERNOVAの発表で最新世代のGoogleモデルとして案内され、第三者評価の総合知能指数で全体3位という位置づけが示された。[4][6][8] 具体的な性能の細部は抜粋情報だけでは限定的だが、少なくともStella AIが「最新モデルを追う」方針を強めていることは読み取れる。[4][6]\n\n今回の更新は、単にモデルを増やしたというより、既存ラインアップを入れ替えながら新世代へ移行した動きと見るのが自然だ。[5] 参照できる要約では、従来提供していた「GPT-6.1 Sol」「Gemini 3.8 Flash」「Gemini 3.5 Flash-Lite」「Grok 4.7」の提供終了も示されており、利用者はStella AI上で“新モデルへの切り替え”を迫られる構図になっている。[5] つまり、SUPERNOVAは最新モデル対応を武器にする一方で、実務向けの標準モデルを整理し、サービス全体の世代更新を進めているといえる。[1][5][6]",
+          "references": [
+            {
+              "id": 1,
+              "title": "「GPT-6.2 Sol」「Gemini 4 Neon」がStella AIで利用可能に | TECH+（テックプラス）",
+              "url": "https://news.mynavi.jp/techplus/article/20261130-5445670",
+              "source": "TECH+（テックプラス）"
+            },
+            {
+              "id": 2,
+              "title": "「GPT-6.2 Sol」「Gemini 4 Neon」がStella AIで利用可能に（マイナビニュース）｜ｄメニューニュース（NTTドコモ）",
+              "url": "https://topics.smt.docomo.ne.jp/amp/article/mycom/business/mycom_3251481",
+              "source": "ｄメニューニュース（NTTドコモ）"
+            },
+            {
+              "id": 3,
+              "title": "「GPT-6.2 Sol」「Gemini 4 Neon」がStella AIで利用可能に | ニコニコニュース",
+              "url": "https://news.nicovideo.jp/watch/nw20046855?news_ref=20_20",
+              "source": "ニコニコニュース"
+            },
+            {
+              "id": 4,
+              "title": "Stella AI、「GPT-6.2 Sol」「Gemini 4 Neon」を提供開始：時事ドットコム",
+              "url": "https://www.jiji.com/jc/article?k=000000108.000138218&g=prt",
+              "source": "時事ドットコム"
+            },
+            {
+              "id": 5,
+              "title": "デイリーAI検索備忘録(2026/12/1号)｜Yasuhito Morimoto",
+              "url": "https://note.com/yasuhitoo/n/n142f4b574e16",
+              "source": "note"
+            },
+            {
+              "id": 6,
+              "title": "Stella AI、「GPT-6.2 Sol」「Gemini 4 Neon」を提供開始 | 株式会社SUPERNOVAのプレスリリース",
+              "url": "https://prtimes.jp/main/html/rd/p/000000108.000138218.html",
+              "source": "PR TIMES"
+            },
+            {
+              "id": 7,
+              "title": "SUPERNOVA、「Stella AI/for Biz」でGPT-6.2 Sol、Gemini 4 Neonを提供 - AI Watch",
+              "url": "https://ai.watch.impress.co.jp/docs/news/2160581.html",
+              "source": "Impress AI Watch"
+            },
+            {
+              "id": 8,
+              "title": "Stella AI、「GPT-6.2 Sol」「Gemini 4 Neon」を提供開始｜Infoseekニュース",
+              "url": "https://news.infoseek.co.jp/article/prtimes_000000108_000138218",
+              "source": "Infoseekニュース"
+            }
+          ],
+          "published_date": "2026-12-02",
+          "category": "models",
+          "title_highlights": [
+            "Stella AI",
+            "GPT-6.2",
+            "Gemini 4"
+          ],
+          "three_lines_highlights": [
+            "GPT-6.2 Sol",
+            "Gemini 4 Neon",
+            "3位"
+          ],
+          "id": "models-2"
+        },
+        {
+          "title": "OpenAI最上位の「GPT-6.2 Astra」と効率重視の「GPT-6.2 Sol」が登場",
+          "summary_ja": "OpenAIの新たな最上位モデルとして「GPT-6.2 Astra」と、計算効率を重視した「GPT-6.2 Sol」が登場したとされる。現時点で確認できる検索結果はOpenAIの企業情報のみだが、同社が生成AIの研究・提供を中核事業とすることは裏付けられている。[1]",
+          "summary_en": "OpenAI is said to have introduced a new top-tier model, GPT-6.2 Astra, and an efficiency-focused model, GPT-6.2 Sol. The search result available here only confirms OpenAI’s company profile, not the model details themselves.[1]",
+          "three_lines": [
+            "最上位のAstraと効率重視のSolが登場する。",
+            "OpenAIは研究・提供を軸に事業を広げる。",
+            "今回の検索結果では企業情報のみ確認できる。"
+          ],
+          "body_ja": "OpenAIの新モデルとして「GPT-6.2 Astra」と「GPT-6.2 Sol」が登場した、という見出しが示すのは、生成AI市場がさらに“高性能路線”と“効率路線”へ分かれて進化している流れです。ただし、今回の検索結果で確認できるのはOpenAIの企業情報のみで、モデル仕様や価格、提供形態そのものは裏付けられていません。[1]\n\n確認できる範囲では、OpenAIはサンフランシスコに本社を置き、B2BとB2Cの両方を対象にサービスを展開する研究系企業です。SaaSも事業モデルに含まれており、企業向けAPIや個人向け製品をまたいで生成AIを届ける体制がうかがえます。今回のような最上位モデルと効率重視モデルの並立は、同社が幅広い用途に応える設計を進めていると読むのが自然でしょう。[1]\n\nとはいえ、AstraとSolの性能差、料金、API変更、提供開始時期などは、この検索結果だけでは断定できません。したがって本件を報じる際は、現時点では「OpenAIの企業情報は確認できるが、モデル詳細は未確認」という線引きを明確にしておくのが妥当です。[1]",
+          "references": [
+            {
+              "id": 1,
+              "title": "OpenAI",
+              "url": "https://tavily.com/knowledge/company/p4PyTakV77G9",
+              "source": "Tavily company knowledge"
+            }
+          ],
+          "published_date": "2026-12-02",
+          "category": "models",
+          "title_highlights": [
+            "GPT-6.2",
+            "Astra",
+            "Sol"
+          ],
+          "three_lines_highlights": [
+            "Astra",
+            "Sol",
+            "OpenAI"
+          ],
+          "id": "models-3"
+        }
+      ],
+      "summary": "本日は、生成AIの最前線で最新モデルの更新が進み、法人・個人向けサービスがClaude、GPT、Geminiなど複数の主要モデルを横断して使える方向に広がった。特に、性能重視の新世代モデルと、効率重視の派生モデルが同時に注目されており、用途やコストに応じてモデルを使い分ける実務的な流れが強まっている。"
+    },
+    {
+      "slug": "cloud",
+      "name": "クラウド",
+      "accent": "#3654D6",
+      "accent_dark": "#28409E",
+      "icon": "cloud",
+      "articles": [
+        {
+          "title": "AWS Security HubのGCP拡張で見える、マルチクラウド統制と生成AIセキュリティ強化の新潮流",
+          "summary_ja": "AWS Security HubのGoogle Cloud Platform拡張が示すのは、クラウド統制が単一基盤からマルチクラウドへ移りつつあることです。あわせて、セキュリティ評価の自動化や生成AI/LLM活用の求人動向から、AI時代の資産把握・リスク評価を担う基盤ポジションの重要性が高まっています。",
+          "summary_en": "AWS Security Hub’s expansion to Google Cloud Platform signals a shift from single-cloud governance to multi-cloud control. Combined with job-market signals around automated security assessment and GenAI/LLM usage, it highlights the growing importance of a foundational role for AI-era asset visibility and risk evaluation.",
+          "three_lines": [
+            "AWS Security HubがGCP拡張で統制軸を広げた",
+            "資産把握とリスク評価の自動化需要が強まった",
+            "生成AI活用のセキュリティ基盤人材が浮上した"
+          ],
+          "body_ja": "AWSとGoogle Cloudの境界をまたいでセキュリティを統制する動きが、2026年末に入っていっそう現実味を帯びています。AWS re:Invent 2026の事前アップデートでは、AWS Security Hubが統合セキュリティ管理をGoogle Cloud Platformに拡張したことが示されました。これにより、AWS中心の可視化・管理の考え方が、GCPを含むマルチクラウド前提へ一段進んだと読めます[1]。\n\n重要なのは、今回の変化が「機能追加」にとどまらず、クラウド統制の設計思想そのものを押し広げている点です。Security Hubはもともと、複数の検知結果やセキュリティ状態を集約して扱う中核サービスですが、GCPまで視野に入ることで、組織はクラウドごとに分断されがちなセキュリティ運用を横串で見直しやすくなります。クラウドの導入形態がハイブリッドからマルチクラウドへ進むなか、統制の入口をどこに置くかは経営課題に近づいています[1]。\n\n同時に、クラウド統制の現場では「何が資産で、何が重要で、どこにリスクがあるか」を継続的に把握する力がより強く求められています。求人情報では、CSFやNIST SP 800-53を用いたリスク評価・ギャップ分析に加え、Pythonや生成AI/LLMを活用したセキュリティ評価の自動化、たとえばアドバイザリと資産台帳の自動照合PoCが挙げられています。対象領域にもAWS/Azureを含むクラウド、IT資産/構成管理、脆弱性管理が並び、まさに“統制の土台”を担う業務像が浮かびます[2]。\n\nここで見えてくるのは、生成AIそのものを守る話と、生成AIを使って守る話が同時進行していることです。前者ではAI利用の広がりに応じたデータ・権限・構成の管理が必要になり、後者ではセキュリティ運用の重い作業をAIで補助していく流れが強まります。Security Hubのような統合基盤がGCPへ広がると、こうした自動化の対象もAWS単独ではなく、複数クラウドにまたがる資産・設定・警告の突合へと拡張しやすくなります[1][2]。\n\nつまり、今回のニュースの本質は「AWSがGCPに対応した」という一文以上に、マルチクラウド統制の標準化と、生成AIを前提にしたセキュリティ運用の再設計が同時に進んでいる点にあります。今後、企業が求めるのは個別クラウドに詳しい担当者だけではなく、AWS/Azure/GCPを横断して資産を把握し、リスクを定量化し、AIで運用を効率化できるセキュリティ基盤人材でしょう。クラウドの競争軸は、可用性や機能差だけでなく、「どれだけ一体的に守れるか」に移りつつあります[1][2]。",
+          "references": [
+            {
+              "id": 1,
+              "title": "【資料公開】 AWS re:Invent 2026の事前アップデートをキャッチアップしてトレンディになろう！【アップデート151個】 | DevelopersIO",
+              "url": "https://dev.classmethod.jp/articles/pre-invent-2026",
+              "source": "DevelopersIO"
+            },
+            {
+              "id": 2,
+              "title": "エンジニアの転職求人・業務委託案件一覧 | ギョーテン",
+              "url": "https://gyou-ten.com/jobs/large_occupations-1",
+              "source": "ギョーテン"
+            }
+          ],
+          "published_date": "2026-12-02",
+          "category": "cloud",
+          "title_highlights": [
+            "AWS Security Hub",
+            "GCP",
+            "生成AI"
+          ],
+          "three_lines_highlights": [
+            "Security Hub",
+            "GCP",
+            "LLM"
+          ],
+          "id": "cloud-1"
+        }
+      ],
+      "summary": "クラウド統制は単一ベンダー前提からマルチクラウド前提へと進み、AWS Security HubのGCP拡張に見られるように、異なるクラウドを横断して可視化・統制する動きが鮮明になっています。あわせて、生成AI/LLMの活用が広がる中で、セキュリティ評価や資産把握を自動化し、AI時代のリスクを継続的に管理する基盤の重要性が一段と高まっています。"
+    },
+    {
+      "slug": "devtools",
+      "name": "AI開発ツール",
+      "accent": "#8A3FE0",
+      "accent_dark": "#6B2EB0",
+      "icon": "terminal",
+      "articles": [
+        {
+          "title": "Claude Code・Cursor・Copilotで広がる「AGENTS.md / SKILLS / skill.md」共通化の波",
+          "summary_ja": "AI開発ツールの現場で、エージェント向けの指示や手順を「skills」として再利用する動きが強まっている。Claude Code、Cursor、GitHub Copilotをまたいで使える共通フォルダ構成や記述形式が意識され始め、LangChain系の実践知も含めて“どのツールでも通る書き方”が求められている。[1][3][4][7]",
+          "summary_en": "Agent skill packaging is converging across Claude Code, Cursor, and GitHub Copilot. The practical trend is toward reusable folder-based instructions and shared conventions that travel across runtimes, with LangChain-oriented skills showing how domain-specific workflows can be standardized.[1][3][4][7]",
+          "three_lines": [
+            "Claude CodeとCursorでskillsの共通化が進む",
+            "Copilotでも再利用前提の記述が注目される",
+            "LangChain系の実践知もskill化が広がる"
+          ],
+          "body_ja": "AI開発ツールの周辺で、エージェントに与える手順や知識を「skills」としてまとめ、複数の実行環境に持ち運ぶ流れが強まっている。Ragspacesは、GitHub Copilot、Cursor、Claude Codeのあいだで同じ「SKILL.md」フォルダを前提にした運用が意識されていると整理しており、どこに置くか、frontmatterをどう書くか、どう読み込まれるかが実務上の論点になっている。[1]\n\nこの変化の背景にあるのは、単なるプロンプト共有ではなく、再現性のある作業単位としてのskillsを整える発想だ。AgentsLLMでは、Claude Code、Codex、Cursor、Gemini CLIで使える「plain-language agent skills」を掲げる事例が見られ、記述をできるだけ平易にしつつ、セッション報告や判断基準、実行手順をそのまま使える形に寄せる傾向が読み取れる。[3] また、別の紹介では、繰り返し発生する文章作成、計画、メモ、公開といったワークフローをskillsに落とし込む動きが示されており、開発以外の定型作業まで含めた“共通化”が進んでいることがうかがえる。[5]\n\nGitHub Copilot側でも、skillsとMCP連携を前提にした活用例や、各skillが何をし、どのruntimeで動き、どう導入するかを整理した一覧が登場している。[2][6] こうした整理は、ツールごとの差を吸収しつつ、同じ資産を複数のAI開発環境で再利用したい需要に応えるものだ。特に「技能をフォルダとして配布する」発想は、個人の工夫をチームの標準手順へと変えやすい。[7]\n\n一方で、共通化が進むほど、各ツールの期待する形式差も無視できない。Ragspacesの指摘どおり、同じSKILL.mdでも読み込み方や必要なfrontmatterが違えば、そのままでは動かないことがある。[1] つまり現状は、完全な統一規格ができたというより、Claude Code、Cursor、Copilotのあいだで“通りやすい書き方”が収束し始めた段階と見るのが妥当だ。\n\n開発現場にとっての実利は大きい。LangChain系のskillsが示すように、Deep Agents、LangGraph、LangChain、LangSmithなどの周辺知識を、評価や運用まで含めた手順としてパッケージ化できれば、学習コストと実行ミスを同時に下げられる。[4] これからのAI開発では、モデルの性能だけでなく、どのツールでも使い回せるskills設計が、チームの生産性を左右する要素になっていきそうだ。",
+          "references": [
+            {
+              "id": 1,
+              "title": "GitHub Copilot vs Cursor vs Claude Code: Agent Skills (2026) - Ragspaces",
+              "url": "https://ragspaces.com/blog/agent-skills-copilot-vs-cursor-vs-claude-code",
+              "source": "Ragspaces"
+            },
+            {
+              "id": 2,
+              "title": "GitHub Copilot Skills & MCP Integrations | Agent Tool Radar",
+              "url": "https://agenttoolradar.com/agents/github-copilot",
+              "source": "Agent Tool Radar"
+            },
+            {
+              "id": 3,
+              "title": "open-steps - AI Agents on GitHub - AgentsLLM - AI Skills Marketplace",
+              "url": "https://agentsllm.dev/skill/open-steps",
+              "source": "AgentsLLM"
+            },
+            {
+              "id": 4,
+              "title": "LangChain Skills Skill for GitHub Copilot | AI for Developers",
+              "url": "https://aifordevelopers.org/skills/langchain-ai-langchain-skills",
+              "source": "AI for Developers"
+            },
+            {
+              "id": 5,
+              "title": "skills - AI Agents on GitHub | AgentsLLM",
+              "url": "https://agentsllm.dev/skill/twhsi-skills",
+              "source": "AgentsLLM"
+            },
+            {
+              "id": 6,
+              "title": "Documentation and GitHub Copilot AI Agent Skills - 6 Results",
+              "url": "https://agentskillsource.com/browse.php?category=documentation&runtime=copilot&sort=newest",
+              "source": "AgentSkillSource"
+            },
+            {
+              "id": 7,
+              "title": "Agent-Skills - AI Agents on GitHub - AgentsLLM",
+              "url": "https://agentsllm.dev/skill/microsoftdocs-agent-skills",
+              "source": "AgentsLLM"
+            }
+          ],
+          "published_date": "2026-12-02",
+          "category": "devtools",
+          "title_highlights": [
+            "AGENTS.md",
+            "SKILLS",
+            "skill.md"
+          ],
+          "three_lines_highlights": [
+            "Claude Code",
+            "Cursor",
+            "Copilot"
+          ],
+          "id": "devtools-1"
+        },
+        {
+          "title": "AIコーディングエージェントの秘密情報漏えい対策とガードレール強化が焦点に：Cursor / Claude Code / Codexの実運用リスク",
+          "summary_ja": "AIコーディングエージェントは便利さと引き換えに、許可ルールや実行ログ、周辺ファイルへ秘密情報が残るリスクを抱える。Cursor、Claude Code、Codexなどを実運用するなら、Egress制御、鍵の分離、監査を前提にガードレールを設計する必要がある。",
+          "summary_en": "AI coding agents improve developer velocity, but they can also leave sensitive commands, credentials, and audit traces in local files and logs. Real-world use of Cursor, Claude Code, and Codex requires stronger guardrails such as egress control, credential isolation, and auditing.",
+          "three_lines": [
+            "AIエージェントは許可ルールも記録する",
+            "鍵を分離しないと漏えいが起きる",
+            "実運用では監査と遮断が必須になる"
+          ],
+          "body_ja": "AIコーディングエージェントの導入が広がる一方で、いま注目されているのは「どこまで自律させるか」ではなく、「秘密情報をどう守るか」だ。Postman由来の解説では、Claude CodeやCursor、Geminiを実APIやデータベースに向けて使うと、エージェントが人間の承認に従って実行したコマンドをそのまま書き残し、そこに認証情報が含まれうると指摘している[1]。つまり、便利な自動化の裏で、許可した操作の痕跡そのものが漏えい面になる。\\n\\nこの問題は単なる「ログ管理」の話ではない。検索結果の抜粋では、git log を見ればエージェントの allow rules をコミットしていないか分かる、とまで言われている[1]。エージェントの判断材料として与えたルールや、実行時に参照したコマンドがプロジェクト履歴に残れば、あとから誰でも再現できる一方で、不要に広く秘密へ近づけてしまう。開発現場では、エージェントの賢さよりも、残した足跡の扱い方が問題になる。\\n\\n対策の方向性としては、Formal が示すように、APIキーやトークンをエージェントの手元に置かず、コネクタ側に保持してプロキシがリクエスト後に付与する設計が有効だ[2]。この考え方は、エージェントが見える範囲と、実際に外へ出る秘密を切り離すことを意味する。加えて、誰の権限でどの要求を外部へ送るかを明確にし、端末上のエージェントに万能な権限を持たせないことが重要になる[2]。\\n\\nさらに、Agensi の案内は、Claude Code、Codex、Gemini CLI、Cursor などがプロジェクトやホームフォルダに残すファイルを検査し、漏えいしたAPIキーを探すことに焦点を当てている[3]。これは、問題がクラウド側だけでなくローカル環境にも広がっていることを示す。AIエージェントはコードを書くが、その過程で設定ファイル、キャッシュ、履歴、生成物なども増えるため、機密情報の「置き忘れ」を前提に点検する運用が必要だ[3]。\\n\\n今回の論点を整理すると、AI開発ツールの競争軸は、機能追加だけでなく、秘密情報を見せない・残さない・持ち出させない設計へ移っている。CursorやClaude Code、Codexのような開発者向けエージェントを現場に入れるなら、(1) 鍵は端末に置かない、(2) ルールや実行履歴を不用意にコミットしない、(3) ローカルの残存ファイルを定期検査する、という三層の対策が要る[1][2][3]。AIコーディングの実運用では、賢い提案よりも、漏えいしない設計が先に問われる。",
+          "references": [
+            {
+              "id": 1,
+              "title": "Your coding agent leaked the key. It was only following orders. - DEV Community",
+              "url": "https://dev.to/postman/your-coding-agent-leaked-the-key-it-was-only-following-orders-4ea9",
+              "source": "DEV Community"
+            },
+            {
+              "id": 2,
+              "title": "AI Coding Agent Security: Egress, Keys, Audit - Formal",
+              "url": "https://www.formal.ai/solutions/ai-agent-security/coding-agents",
+              "source": "Formal"
+            },
+            {
+              "id": 3,
+              "title": "Find Leaked API Keys in AI Agent Files",
+              "url": "https://www.agensi.io/skills/find-leaked-api-keys-in-ai-agent-files",
+              "source": "Agensi"
+            }
+          ],
+          "published_date": "2026-12-02",
+          "category": "devtools",
+          "title_highlights": [
+            "Cursor",
+            "Claude Code",
+            "Codex"
+          ],
+          "three_lines_highlights": [
+            "許可ルール",
+            "鍵の分離",
+            "監査と遮断"
+          ],
+          "id": "devtools-2"
+        },
+        {
+          "title": "LangWatch、Claude CodeやCopilotのAI開発コストをチーム別に見える化し、予算とゲート制御へ",
+          "summary_ja": "LangWatchは、Claude Code、GitHub Copilot、Codex、Gemini CLIの利用コストをチーム・セッション・PR単位で集計し、開発部門と経理がAIコーディング費用をチームに配賦しやすくする仕組みを打ち出した。あわせて、ツール側のテレメトリを読み取りつつ、厳格な支出上限やCursor向けの制御にはAI Gatewayを使う構成も示している。[1][3]",
+          "summary_en": "LangWatch says it can track coding-agent spend for Claude Code, GitHub Copilot, Codex, and Gemini CLI by team, session, and pull request, helping engineering and finance charge AI costs back to teams. It also positions AI Gateway as the layer for hard spending limits and Cursor-related controls.[1][3]",
+          "three_lines": [
+            "LangWatchがAI開発費を可視化する",
+            "Claude Codeなどを横断集計できる",
+            "予算管理とゲート制御へつなげる"
+          ],
+          "body_ja": "AIコーディング支出の管理が、個人の「使いすぎ」問題から、チームの予算統制へと移りつつある。LangWatchは、Claude Code、GitHub Copilot、Codex、Gemini CLIの利用コストを、チーム・セッション・プルリクエスト単位で追跡できると説明しており、エンジニアリング部門と経理部門がAIコーディング費用をチームごとに按分しやすくする狙いが見える。[1]\n\nポイントは、単なる利用量の見える化ではないことだ。LangWatchは各ツールが持つテレメトリを読み取り、まずは「誰が、どの案件で、どれだけ使ったか」を把握する。さらに、厳格な支出上限やCursorに関する制御にはAI Gatewayが必要だとしており、可視化と制限を別レイヤーで扱う設計を示している。[1]\n\nこの動きは、AI開発ツールが“便利な補助機能”から“管理対象のクラウドコスト”へ変わったことを象徴している。LangWatchの企業情報を見ると、同社は2023年設立のアムステルダム拠点のB2Bソフトウェア企業で、開発者向けのAI利用を運用・統制する市場に軸足を置いていることがうかがえる。[3]\n\n背景には、AIエージェントの性能向上と導入拡大がある。別の比較では、あるブラウザタスクで「89%」の精度が報告され、対照的にClaude系やGemini系の比較対象は、より高い精度を示しつつも、実行時間やモデルコストが数倍から十数倍に達したとされる。こうした文脈では、精度だけでなく、実運用でのコスト管理が重要になる。[2]\n\nつまりLangWatchの狙いは、Claude CodeやCopilot、Codex、Gemini CLIを“個別の便利ツール”としてではなく、チームの共通予算の中で統合管理することにある。生成AIの導入が進むほど、誰がどれだけ価値を生んだかだけでなく、どれだけ費用を使ったかを同じ粒度で追う仕組みが必要になっていく。その需要に対し、LangWatchはまず可視化、必要に応じてゲート制御、という現実的な二段構えで応えようとしている。[1][3]",
+          "references": [
+            {
+              "id": 1,
+              "title": "Coding agent costs per team and pull request | LangWatch",
+              "url": "https://langwatch.ai/coding-agent-spend",
+              "source": "LangWatch"
+            },
+            {
+              "id": 2,
+              "title": "Masita Faradila Goo on Facebook: \"🔌 89% browser-task accuracy at $0.096 in estimated model cost per task, for the agent you already us…\"",
+              "url": "https://www.facebook.com/groups/aiworldopen/posts/1570052818262603",
+              "source": "Facebook"
+            },
+            {
+              "id": 3,
+              "title": "LangWatch",
+              "url": "https://tavily.com/knowledge/company/NvFagQ4hw15I",
+              "source": "Tavily"
+            }
+          ],
+          "published_date": "2026-12-02",
+          "category": "devtools",
+          "title_highlights": [
+            "LangWatch",
+            "Claude Code",
+            "Copilot",
+            "Gemini CLI"
+          ],
+          "three_lines_highlights": [
+            "LangWatch",
+            "Claude Code",
+            "コスト可視化"
+          ],
+          "id": "devtools-3"
+        }
+      ],
+      "summary": "AI開発ツールの現場では、Claude Code・Cursor・Copilotなどを横断して使える「AGENTS.md / SKILLS / skill.md」型の共通化が進み、エージェントに与える指示や手順を再利用しやすくする流れが強まっています。同時に、実運用では秘密情報の漏えい対策やEgress制御、監査などのガードレール設計が重要課題として浮上しており、さらに利用コストをチーム単位で可視化して予算管理・制御につなげる動きも広がっています。"
+    },
+    {
+      "slug": "global",
+      "name": "欧米動向",
+      "accent": "#C2871F",
+      "accent_dark": "#96690E",
+      "icon": "globe",
+      "articles": [
+        {
+          "title": "米国AIデータセンター投資で発電設備見直しが拡大、SBGの先行投資戦略に逆風",
+          "summary_ja": "米国ではAI向けデータセンターの電力需要が急増し、発電設備や送電の前提を組み直す動きが広がっている。オハイオ州の大型案件では、SB EnergyとNvidiaの保証付きスキームが注目され、先行投資で需要を取り込むSoftBank流の戦略にも資本・電力両面の逆風が強まっている。",
+          "summary_en": "In the U.S., surging AI data-center power demand is forcing a rethink of generation and grid assumptions. A major Ohio project involving SB Energy and Nvidia’s guarantee-backed structure highlights mounting capital and power-supply pressure on SoftBank-style front-loaded investment strategies.",
+          "three_lines": [
+            "米国のAI電力需要が急増し、発電計画を見直す動きが拡大している。",
+            "オハイオ案件ではSB EnergyとNvidiaの保証スキームが注目される。",
+            "先行投資で需要を囲うSoftBank流に、資本と電力の逆風が強まる。"
+          ],
+          "body_ja": "米国のAIデータセンター投資は、いまや「サーバーを置く場所」の話から「電力をどう確保するか」の話へと重心が移っている。背景にあるのは、AIの急拡大に伴う電力需要の跳ね上がりだ。ある分析では、米国のデータセンター電力需要は2030年までに約219GWから659GWへ増え、約3倍になる可能性があるとされる[3]。こうした見通しが、発電設備や送電網の前提を見直す動きを各地で加速させている。  \n\nこの流れを象徴するのが、SoftBank系のSB Energyが関わるオハイオ州の大型データセンター案件だ。報道によれば、SB Energyは施設を建設して保有し、Nvidiaが専属のチップ供給者になるほか、Nvidiaは条件付きのリースと電力義務について最大1050億ドル相当まで保証する方向だという。しかも、その上限は当初2500億ドルと伝えられていたものから引き下げられた[1]。別報道でも、このオハイオ案件は「将来の支払い約束」を土台に資金を調達し、そこへNvidiaの保証を重ねる構造だと説明されている[5]。  \n\n一方で、SB EnergyはOpenAI向けにも動いている。The Informationベースの報道では、SB EnergyはOpenAIのカスタムチップ「Jalapeno」を搭載する約300MW規模のデータセンターを貸し出す方向で協議しており、さらに数十億ドルの借り入れも lenders と交渉しているとされる[2]。つまり、SB Energyは「需要のあるAI企業に先に容量を差し出し、その後に資金を付ける」先行投資モデルを広げているわけだ。  \n\nただ、このモデルは市場環境が悪化すると一気に重くなる。AIデータセンターは、設備投資だけでなく、長期の電力契約、チップ供給保証、需要家とのリース条件が複雑に絡む。さらに、資金面でもOpenAIは年初に1220億ドルのコミット資本を調達したとされ、SoftBankも次のOpenAI投資のために110億ドル規模の社債発行を進めていると伝えられる[4]。巨大な資金循環が成立しているように見えても、実際には「将来の成長期待」を担保にした綱渡りになりやすい。  \n\nそのため、米国ではAIインフラの拡張を進めつつも、発電能力や送電制約を織り込んだ計画への修正が避けられなくなっている。Washingtonが先端技術への国際アクセスを制限しつつ、国内AIインフラの拡充を外国資本や企業提携、政府関与に頼るという矛盾も指摘されている[6]。つまり、米国のAI戦略は「規制で守り、投資で攻める」構図だが、その足元では電力と資金の制約がじわじわとボトルネックになっている。  \n\nSBGにとっての逆風は、単に株価やAIブームの勢いだけではない。むしろ、AI需要を先回りして囲い込む戦略そのものが、電力網の現実と資本市場の厳しさに試され始めている点にある。オハイオ案件のような保証付きスキームは、需要が伸びる局面では強力な武器になるが、需要の減速や調達条件の悪化が起きれば、重い固定費と債務が一気にリスクへ転じる。米国AIインフラの拡大は、SBGにとって最大の成長機会であると同時に、最大の不確実性にもなりつつある。",
+          "references": [
+            {
+              "id": 1,
+              "title": "AI Circular Financing: The Real Risk Behind the AI Sell-off",
+              "url": "https://www.linkedin.com/pulse/ai-circular-financing-real-risk-behind-sell-off-aminabank-bmclf",
+              "source": "LinkedIn"
+            },
+            {
+              "id": 2,
+              "title": "OpenAI Negotiates with SB Energy for New Data Center Hosting Jalapeno AI Chips, ETCIO",
+              "url": "https://cio.economictimes.indiatimes.com/amp/news/data-center/openai-eyes-sb-energy-data-center-for-jalapeno-ai-chips/136354776",
+              "source": "ETCIO / The Economic Times"
+            },
+            {
+              "id": 3,
+              "title": "The rapid expansion of artificial intelligence (AI) is triggering an unprecedented wave of electricity",
+              "url": "https://www.facebook.com/groups/science.tech.innovations/posts/30646474764942434",
+              "source": "Facebook"
+            },
+            {
+              "id": 4,
+              "title": "Medium",
+              "url": "https://medium.com/@machine-learning-made-simple/how-is-the-capital-risk-spread-across-the-ai-industry-3694423fb6f9",
+              "source": "Medium"
+            },
+            {
+              "id": 5,
+              "title": "PODCAST | The Spillover: Mind the Gaps: The Year Ahead in AI | Council on Foreign Relations",
+              "url": "https://www.cfr.org/podcasts/spillover/mind-the-gaps-the-year-ahead-in-ai",
+              "source": "Council on Foreign Relations"
+            },
+            {
+              "id": 6,
+              "title": "Jensen Huang’s Return Exposes The Hidden Cost Of America’s AI Strategy",
+              "url": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-return-exposes-hidden-170016042.html",
+              "source": "Yahoo Finance"
+            }
+          ],
+          "published_date": "2026-12-02",
+          "category": "global",
+          "title_highlights": [
+            "SBG",
+            "Nvidia",
+            "1050億ドル"
+          ],
+          "three_lines_highlights": [
+            "電力需要",
+            "Jalapeno",
+            "先行投資"
+          ],
+          "id": "global-1"
+        },
+        {
+          "title": "EUのAI規制見直し圧力が続く、基底モデル規制の緩和論が再燃",
+          "summary_ja": "EU AI Actはリスクベースの枠組みとして整備された一方、基底モデルや汎用AIへの監督空白、責任法制の未整備、産業競争力への配慮が重なり、規制の再調整を求める声が強まっています。",
+          "summary_en": "Pressure to revise EU AI regulation is persisting, as calls grow to soften rules for foundation models amid oversight gaps, incomplete liability rules, and competitiveness concerns.",
+          "three_lines": [
+            "基底モデルの監督空白を埋める議論が続く",
+            "AI Actと責任法制の整合性が問われる",
+            "産業競争力と規制強化の両立が焦点となる"
+          ],
+          "body_ja": "EUのAI規制は、リスクに応じてAIシステムを分類し、訓練データや技術文書、人的監督、信頼性などを求める「AI Act」を中心に組み立てられてきました。ただし、その一方で、汎用AIや基底モデルのような広範に使われる技術については、監督の空白をどう埋めるかがなお論点です。ある資料は、一般用途のAIツール、とくに基底モデルに対して、リスクに応じた登録制度で監督の抜け穴を埋める必要があると指摘しています[1][3]。\n\n見直し圧力が続く背景には、法体系の未整備もあります。コアとなるAI Actは2024年8月に発効しましたが、それ自体は賠償や責任のルールを直接つくるものではありません。別の資料は、EUのAI責任をめぐる制度が複数の柱に分かれているものの、いずれも発展途上だと説明しています。つまり、AIの危険性をどう評価するかと、事故や損害の責任を誰が負うかが、まだ完全にはつながっていないのです[2]。\n\nEU側の悩みは、規制強化だけではありません。デジタル分野ではDMA、DSA、AI Actが相次いで効力を持ち、さらにCloud and AI Development Actのような追加立法も議論されています。こうした流れは、ユーザー保護や市場公正化には資する一方で、企業側からは開発・導入の負担増として受け止められやすい。EU自身の産業政策文書でも、国外のクラウドやAIインフラはアクセス停止や値上げのリスクを伴い、供給不足では本国市場や大口顧客が優先されうるとされ、欧州内のAI基盤を強める必要性がにじみます[4][6]。\n\n規制緩和論が再燃しているのは、こうした保護と競争力の綱引きが限界に近づいているからでしょう。医療分野の評価資料は、開発者、HTA機関、規制当局の早期かつ継続的な対話や、AI Actが求めるサンドボックスが、イノベーションを止めずに安全性を確認する手段になりうると示しています。つまり、EUの焦点は「規制を弱めるか強めるか」ではなく、実装しながら調整できる制度設計に移っていると言えます[5][3]。\n\n今後の争点は、基底モデルをどの程度まで一律に扱うのか、登録や監督の対象をどう絞るのか、そして責任法制をAI Actとどう接続するかです。EUは世界でも先行するAI規制圏として存在感を示してきましたが、その強さが産業育成の足かせにならないよう、見直し圧力はしばらく続きそうです[2][4][6]。",
+          "references": [
+            {
+              "id": 1,
+              "title": "NOVEMBER 2026",
+              "url": "https://wish.org.qa?rr_download=45835",
+              "source": "search result excerpt"
+            },
+            {
+              "id": 2,
+              "title": "The liability vacuum: Why existing legal frameworks cannot govern artificial general intelligence and what must be done | Cambridge Forum on AI: Law and Governance | Cambridge Core",
+              "url": "https://www.cambridge.org/core/journals/cambridge-forum-on-ai-law-and-governance/article/liability-vacuum-why-existing-legal-frameworks-cannot-govern-artificial-general-intelligence-and-what-must-be-done/CC79043F63C8D4FEB84B69E771048369",
+              "source": "search result excerpt"
+            },
+            {
+              "id": 3,
+              "title": "Digital Fairness Act: EU rules for everyday AI - Diplo",
+              "url": "https://www.diplomacy.edu/blog/eu-digital-fairness-act-ai",
+              "source": "search result excerpt"
+            },
+            {
+              "id": 4,
+              "title": "Can a US-EU 'digital dialogue' succeed? - Atlantic Council",
+              "url": "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/can-a-us-eu-digital-dialogue-succeed",
+              "source": "search result excerpt"
+            },
+            {
+              "id": 5,
+              "title": "HEALTH SYSTEMS AND POLICY ANALYSIS",
+              "url": "https://eurohealthobservatory.who.int/docs/librariesprovider3/publicationsnew/policybrief-pb86-assessing-digital-health-technologies-web-combined.pdf?sfvrsn=3dd6f51a_1&download=true",
+              "source": "search result excerpt"
+            },
+            {
+              "id": 6,
+              "title": "Europe’s Industrial AI Opportunity",
+              "url": "https://commission.europa.eu/document/download/7a11c4a5-aaa7-43e5-a857-f38b14b0f3df_en?filename=Europe%E2%80%99s-Industrial-AI-Opportunity-Part-A-A-Human-Centric-Blueprint.pdf",
+              "source": "search result excerpt"
+            }
+          ],
+          "published_date": "2026-12-02",
+          "category": "global",
+          "title_highlights": [
+            "AI Act",
+            "基底モデル"
+          ],
+          "three_lines_highlights": [
+            "基底モデル",
+            "AI責任",
+            "サンドボックス"
+          ],
+          "id": "global-2"
+        },
+        {
+          "title": "政府、先端AI事業者に安全確保義務と罰則を検討　AI暴走リスクへ法改正",
+          "summary_ja": "日本政府が、先端AIを開発・運用する事業者に安全確保の義務や罰則を課す方向で法改正を検討している。自動運転ソフトのリコール責任拡大や、米国で進むAI自己増強研究の開示義務化、AnthropicやOpenAI幹部による規制強化要請も踏まえると、AIの「作る責任」から「動かす責任」へ議論が移ってきた。",
+          "summary_en": "Japan is considering legal revisions that would impose safety obligations and penalties on advanced AI providers. The move fits a broader global shift from debating how to build AI toward how to operate and control it, as seen in Japan’s recall liability discussion and renewed calls from Anthropic and OpenAI leaders for stronger guardrails.",
+          "three_lines": [
+            "日本政府がAI事業者の安全義務を検討する",
+            "自動運転のリコール責任も開発側へ広げる",
+            "米大手も自己増強AIの抑制を求めた"
+          ],
+          "body_ja": "日本政府が、先端AI事業者に安全確保義務や罰則を課す法改正を検討している。背景には、AIが高度化するほど事故や誤作動の責任をどこに置くかが曖昧になりやすいという問題意識がある。単に開発を促進するだけでなく、運用段階の安全性まで含めて法制度で縛る発想が強まってきた。[1][4]\n\nこの流れを最も分かりやすく示すのが、自動運転ソフトの扱いだ。日本では、車両のリコール対象を完成車メーカーや部品メーカーだけでなく、自動運転ソフトウェアの開発者にも広げる案が報じられている。運輸当局は、東京で想定されるロボタクシー展開を前に、コードを書いた側にも不具合への責任を負わせる方向だという。[1][2]\n\n米国でも規制議論は一段進んでいる。下院では、大手AI開発者に対し、研究開発でAI自動化をどのように使っているかを四半期ごとに開示させる法案が提出された。さらにAnthropicのダリオ・アモデイCEOやOpenAIの幹部は、先端AIシステムを抑制するよう改めて呼びかけ、自己増強型のAIに人間の監督を求めるべきだと訴えている。[3][4][5][6][7][8]\n\nつまり今の論点は、AIを「誰が作るか」から「誰が安全を担保するか」へ移っている。欧米の大手が自らブレーキ役を演じる一方で、日本は法改正で実効性ある義務と罰則を組み込もうとしており、規制の重心は明らかに前工程から後工程へ広がっている。AIの暴走リスクを巡る国際的な緊張感は、今後の事業モデルや研究速度にも直接影響しそうだ。[1][3][4][5][6][7][8]",
+          "references": [
+            {
+              "id": 1,
+              "title": "Japan Plans To Hold AI Developers Liable For Self-driving Car Recalls - Dataconomy",
+              "url": "https://dataconomy.com/2026/12/01/japan-plans-to-hold-ai-developers-liable-for-self-driving/",
+              "source": "Dataconomy"
+            },
+            {
+              "id": 2,
+              "title": "Japan moves to hold AI developers responsible for self-driving car recalls - Crypto Briefing",
+              "url": "https://cryptobriefing.com/japan-autonomous-vehicle-recalls-ai-developers/",
+              "source": "Crypto Briefing"
+            },
+            {
+              "id": 3,
+              "title": "House Bill Would Require AI Developers To Report Self-improving Research - Dataconomy",
+              "url": "https://dataconomy.com/2026/11/26/house-bill-would-require-ai-developers-to-report-self/",
+              "source": "Dataconomy"
+            },
+            {
+              "id": 4,
+              "title": "Anthropic, OpenAI CEOs Call for Reining in Advanced AI Systems - Insurance Journal",
+              "url": "https://www.insurancejournal.com/news/national/2026/12/01/893999.htm",
+              "source": "Insurance Journal"
+            },
+            {
+              "id": 5,
+              "title": "Anthropic delays next AI model pretraining until January, Amodei says in new safety post - CNBC",
+              "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
+              "source": "CNBC"
+            },
+            {
+              "id": 6,
+              "title": "Humans need to check self-improving AI, Dario Amodei says - Yahoo",
+              "url": "https://www.yahoo.com/news/politics/articles/humans-check-self-improving-ai-170553981.html",
+              "source": "Yahoo"
+            },
+            {
+              "id": 7,
+              "title": "Anthropic, OpenAI CEOs Call for Reining in Advanced AI Systems - Bloomberg.com",
+              "url": "https://www.bloomberg.com/news/articles/2026-11-30/anthropic-delays-new-model-urges-rules-to-slow-ai-development",
+              "source": "Bloomberg"
+            },
+            {
+              "id": 8,
+              "title": "Nvidia is hiring a top executive to be its in-house export cop - The Washington Post",
+              "url": "https://www.washingtonpost.com/technology/2026/11/30/nvidia-is-hiring-top-executive-be-its-in-house-export-cop/",
+              "source": "The Washington Post"
+            }
+          ],
+          "published_date": "2026-12-02",
+          "category": "global",
+          "title_highlights": [
+            "AI規制",
+            "安全義務",
+            "罰則"
+          ],
+          "three_lines_highlights": [
+            "安全義務",
+            "リコール責任",
+            "自己増強AI"
+          ],
+          "id": "global-3"
+        }
+      ],
+      "summary": "欧米では、AIの急拡大に伴う「計算資源・電力・安全規制」の三点が同時に主題化しており、データセンター投資は発電・送電制約で前提見直しが進む一方、規制面ではEUのAI Actに見直し圧力が強まり、基底モデルの監督強化か競争力確保かの綱引きが続いている。こうした流れを受け、日本でも先端AI事業者に対し「開発する責任」だけでなく「安全に運用する責任」を法的に明確化しようとする動きが出ており、AI産業は拡大局面から制度整備・リスク管理を伴う成熟局面へ移りつつある。"
+    }
+  ]
+}

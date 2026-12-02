@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude Code・Cursor・Copilotで広がる「AGENTS.md / SKILLS / skill.md」共通化の波 | AI・クラウド ニュースダイジェスト</title>
+<link rel="icon" href="../static/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,700;125,800&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../static/style.css">
+<script data-goatcounter="https://shinmews.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body style="--cat-light:#8A3FE0;--cat-dark:#6B2EB0;--hl:#8A3FE026">
+<header class="masthead">
+  <a class="back-link" href="../index.html">← ダイジェスト一覧へ</a>
+</header>
+
+<main class="article-container">
+  <div class="article-meta">
+    <span class="pill" style="background:#6B2EB0"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></svg>AI開発ツール</span>
+    <span class="article-date">2026-12-02</span>
+  </div>
+  <h1 class="article-title">Claude Code・Cursor・Copilotで広がる「<mark style="background:#8A3FE026">AGENTS.md</mark> / <mark style="background:#8A3FE026">SKILLS</mark> / <mark style="background:#8A3FE026">skill.md</mark>」共通化の波</h1>
+
+  <div class="three-block">
+    <div class="three-block-head">3行でわかる！今日のニュース</div>
+    <ul><li><mark style="background:#8A3FE026">Claude Code</mark>と<mark style="background:#8A3FE026">Cursor</mark>でskillsの共通化が進む</li><li><mark style="background:#8A3FE026">Copilot</mark>でも再利用前提の記述が注目される</li><li>LangChain系の実践知もskill化が広がる</li></ul>
+  </div>
+
+  <div class="summary-pair">
+    <p class="sum-ja">AI開発ツールの現場で、エージェント向けの指示や手順を「skills」として再利用する動きが強まっている。Claude Code、Cursor、GitHub Copilotをまたいで使える共通フォルダ構成や記述形式が意識され始め、LangChain系の実践知も含めて“どのツールでも通る書き方”が求められている。[1][3][4][7]</p>
+    <p class="sum-en">Agent skill packaging is converging across Claude Code, Cursor, and GitHub Copilot. The practical trend is toward reusable folder-based instructions and shared conventions that travel across runtimes, with LangChain-oriented skills showing how domain-specific workflows can be standardized.[1][3][4][7]</p>
+  </div>
+
+  <div class="article-body"><p>AI開発ツールの周辺で、エージェントに与える手順や知識を「skills」としてまとめ、複数の実行環境に持ち運ぶ流れが強まっている。Ragspacesは、GitHub Copilot、Cursor、Claude Codeのあいだで同じ「SKILL.md」フォルダを前提にした運用が意識されていると整理しており、どこに置くか、frontmatterをどう書くか、どう読み込まれるかが実務上の論点になっている。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup></p>
+<p>この変化の背景にあるのは、単なるプロンプト共有ではなく、再現性のある作業単位としてのskillsを整える発想だ。AgentsLLMでは、Claude Code、Codex、Cursor、Gemini CLIで使える「plain-language agent skills」を掲げる事例が見られ、記述をできるだけ平易にしつつ、セッション報告や判断基準、実行手順をそのまま使える形に寄せる傾向が読み取れる。<sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup> また、別の紹介では、繰り返し発生する文章作成、計画、メモ、公開といったワークフローをskillsに落とし込む動きが示されており、開発以外の定型作業まで含めた“共通化”が進んでいることがうかがえる。<sup class="cite"><a id="cite-5" href="#ref-5" style="color:#8A3FE0">[5]</a></sup></p>
+<p>GitHub Copilot側でも、skillsとMCP連携を前提にした活用例や、各skillが何をし、どのruntimeで動き、どう導入するかを整理した一覧が登場している。<sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup><sup class="cite"><a id="cite-6" href="#ref-6" style="color:#8A3FE0">[6]</a></sup> こうした整理は、ツールごとの差を吸収しつつ、同じ資産を複数のAI開発環境で再利用したい需要に応えるものだ。特に「技能をフォルダとして配布する」発想は、個人の工夫をチームの標準手順へと変えやすい。<sup class="cite"><a id="cite-7" href="#ref-7" style="color:#8A3FE0">[7]</a></sup></p>
+<p>一方で、共通化が進むほど、各ツールの期待する形式差も無視できない。Ragspacesの指摘どおり、同じSKILL.mdでも読み込み方や必要なfrontmatterが違えば、そのままでは動かないことがある。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup> つまり現状は、完全な統一規格ができたというより、Claude Code、Cursor、Copilotのあいだで“通りやすい書き方”が収束し始めた段階と見るのが妥当だ。</p>
+<p>開発現場にとっての実利は大きい。LangChain系のskillsが示すように、Deep Agents、LangGraph、LangChain、LangSmithなどの周辺知識を、評価や運用まで含めた手順としてパッケージ化できれば、学習コストと実行ミスを同時に下げられる。<sup class="cite"><a id="cite-4" href="#ref-4" style="color:#8A3FE0">[4]</a></sup> これからのAI開発では、モデルの性能だけでなく、どのツールでも使い回せるskills設計が、チームの生産性を左右する要素になっていきそうだ。</p></div>
+
+  
+  <div class="references">
+    <div class="ref-head">▼ 関連リンク / References</div>
+    <ol>
+      
+      <li id="ref-1">
+        <a href="https://ragspaces.com/blog/agent-skills-copilot-vs-cursor-vs-claude-code" target="_blank" rel="noopener noreferrer">GitHub Copilot vs Cursor vs Claude Code: Agent Skills (2026) - Ragspaces</a>
+        <span class="ref-source">— Ragspaces</span>
+      </li>
+      
+      <li id="ref-2">
+        <a href="https://agenttoolradar.com/agents/github-copilot" target="_blank" rel="noopener noreferrer">GitHub Copilot Skills &amp; MCP Integrations | Agent Tool Radar</a>
+        <span class="ref-source">— Agent Tool Radar</span>
+      </li>
+      
+      <li id="ref-3">
+        <a href="https://agentsllm.dev/skill/open-steps" target="_blank" rel="noopener noreferrer">open-steps - AI Agents on GitHub - AgentsLLM - AI Skills Marketplace</a>
+        <span class="ref-source">— AgentsLLM</span>
+      </li>
+      
+      <li id="ref-4">
+        <a href="https://aifordevelopers.org/skills/langchain-ai-langchain-skills" target="_blank" rel="noopener noreferrer">LangChain Skills Skill for GitHub Copilot | AI for Developers</a>
+        <span class="ref-source">— AI for Developers</span>
+      </li>
+      
+      <li id="ref-5">
+        <a href="https://agentsllm.dev/skill/twhsi-skills" target="_blank" rel="noopener noreferrer">skills - AI Agents on GitHub | AgentsLLM</a>
+        <span class="ref-source">— AgentsLLM</span>
+      </li>
+      
+      <li id="ref-6">
+        <a href="https://agentskillsource.com/browse.php?category=documentation&amp;runtime=copilot&amp;sort=newest" target="_blank" rel="noopener noreferrer">Documentation and GitHub Copilot AI Agent Skills - 6 Results</a>
+        <span class="ref-source">— AgentSkillSource</span>
+      </li>
+      
+      <li id="ref-7">
+        <a href="https://agentsllm.dev/skill/microsoftdocs-agent-skills" target="_blank" rel="noopener noreferrer">Agent-Skills - AI Agents on GitHub - AgentsLLM</a>
+        <span class="ref-source">— AgentsLLM</span>
+      </li>
+      
+    </ol>
+  </div>
+  
+</main>
+
+<footer class="foot">本記事は複数の公開情報を基にAIが作成したオリジナルの日本語解説です。引用元の原文は上記リンクをご参照ください。</footer>
+</body>
+</html>

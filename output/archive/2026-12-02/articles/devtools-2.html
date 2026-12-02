@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AIコーディングエージェントの秘密情報漏えい対策とガードレール強化が焦点に：Cursor / Claude Code / Codexの実運用リスク | AI・クラウド ニュースダイジェスト</title>
+<link rel="icon" href="../static/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,700;125,800&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../static/style.css">
+<script data-goatcounter="https://shinmews.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body style="--cat-light:#8A3FE0;--cat-dark:#6B2EB0;--hl:#8A3FE026">
+<header class="masthead">
+  <a class="back-link" href="../index.html">← ダイジェスト一覧へ</a>
+</header>
+
+<main class="article-container">
+  <div class="article-meta">
+    <span class="pill" style="background:#6B2EB0"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></svg>AI開発ツール</span>
+    <span class="article-date">2026-12-02</span>
+  </div>
+  <h1 class="article-title">AIコーディングエージェントの秘密情報漏えい対策とガードレール強化が焦点に：<mark style="background:#8A3FE026">Cursor</mark> / <mark style="background:#8A3FE026">Claude Code</mark> / <mark style="background:#8A3FE026">Codex</mark>の実運用リスク</h1>
+
+  <div class="three-block">
+    <div class="three-block-head">3行でわかる！今日のニュース</div>
+    <ul><li>AIエージェントは<mark style="background:#8A3FE026">許可ルール</mark>も記録する</li><li>鍵を分離しないと漏えいが起きる</li><li>実運用では<mark style="background:#8A3FE026">監査と遮断</mark>が必須になる</li></ul>
+  </div>
+
+  <div class="summary-pair">
+    <p class="sum-ja">AIコーディングエージェントは便利さと引き換えに、許可ルールや実行ログ、周辺ファイルへ秘密情報が残るリスクを抱える。Cursor、Claude Code、Codexなどを実運用するなら、Egress制御、鍵の分離、監査を前提にガードレールを設計する必要がある。</p>
+    <p class="sum-en">AI coding agents improve developer velocity, but they can also leave sensitive commands, credentials, and audit traces in local files and logs. Real-world use of Cursor, Claude Code, and Codex requires stronger guardrails such as egress control, credential isolation, and auditing.</p>
+  </div>
+
+  <div class="article-body"><p>AIコーディングエージェントの導入が広がる一方で、いま注目されているのは「どこまで自律させるか」ではなく、「秘密情報をどう守るか」だ。Postman由来の解説では、Claude CodeやCursor、Geminiを実APIやデータベースに向けて使うと、エージェントが人間の承認に従って実行したコマンドをそのまま書き残し、そこに認証情報が含まれうると指摘している<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup>。つまり、便利な自動化の裏で、許可した操作の痕跡そのものが漏えい面になる。\n\nこの問題は単なる「ログ管理」の話ではない。検索結果の抜粋では、git log を見ればエージェントの allow rules をコミットしていないか分かる、とまで言われている<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup>。エージェントの判断材料として与えたルールや、実行時に参照したコマンドがプロジェクト履歴に残れば、あとから誰でも再現できる一方で、不要に広く秘密へ近づけてしまう。開発現場では、エージェントの賢さよりも、残した足跡の扱い方が問題になる。\n\n対策の方向性としては、Formal が示すように、APIキーやトークンをエージェントの手元に置かず、コネクタ側に保持してプロキシがリクエスト後に付与する設計が有効だ<sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup>。この考え方は、エージェントが見える範囲と、実際に外へ出る秘密を切り離すことを意味する。加えて、誰の権限でどの要求を外部へ送るかを明確にし、端末上のエージェントに万能な権限を持たせないことが重要になる<sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup>。\n\nさらに、Agensi の案内は、Claude Code、Codex、Gemini CLI、Cursor などがプロジェクトやホームフォルダに残すファイルを検査し、漏えいしたAPIキーを探すことに焦点を当てている<sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup>。これは、問題がクラウド側だけでなくローカル環境にも広がっていることを示す。AIエージェントはコードを書くが、その過程で設定ファイル、キャッシュ、履歴、生成物なども増えるため、機密情報の「置き忘れ」を前提に点検する運用が必要だ<sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup>。\n\n今回の論点を整理すると、AI開発ツールの競争軸は、機能追加だけでなく、秘密情報を見せない・残さない・持ち出させない設計へ移っている。CursorやClaude Code、Codexのような開発者向けエージェントを現場に入れるなら、(1) 鍵は端末に置かない、(2) ルールや実行履歴を不用意にコミットしない、(3) ローカルの残存ファイルを定期検査する、という三層の対策が要る<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup><sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup>。AIコーディングの実運用では、賢い提案よりも、漏えいしない設計が先に問われる。</p></div>
+
+  
+  <div class="references">
+    <div class="ref-head">▼ 関連リンク / References</div>
+    <ol>
+      
+      <li id="ref-1">
+        <a href="https://dev.to/postman/your-coding-agent-leaked-the-key-it-was-only-following-orders-4ea9" target="_blank" rel="noopener noreferrer">Your coding agent leaked the key. It was only following orders. - DEV Community</a>
+        <span class="ref-source">— DEV Community</span>
+      </li>
+      
+      <li id="ref-2">
+        <a href="https://www.formal.ai/solutions/ai-agent-security/coding-agents" target="_blank" rel="noopener noreferrer">AI Coding Agent Security: Egress, Keys, Audit - Formal</a>
+        <span class="ref-source">— Formal</span>
+      </li>
+      
+      <li id="ref-3">
+        <a href="https://www.agensi.io/skills/find-leaked-api-keys-in-ai-agent-files" target="_blank" rel="noopener noreferrer">Find Leaked API Keys in AI Agent Files</a>
+        <span class="ref-source">— Agensi</span>
+      </li>
+      
+    </ol>
+  </div>
+  
+</main>
+
+<footer class="foot">本記事は複数の公開情報を基にAIが作成したオリジナルの日本語解説です。引用元の原文は上記リンクをご参照ください。</footer>
+</body>
+</html>
