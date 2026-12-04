@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AWS Cloud Practitionerの出題傾向解説、責任共有モデルやIAMなど基礎セキュリティ理解が重要に | AI・クラウド ニュースダイジェスト</title>
+<title>Databricks、Spark Declarative Pipelinesにインクリメンタルリワインドを追加　復旧と運用効率を改善 | AI・クラウド ニュースダイジェスト</title>
 <link rel="icon" href="../static/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,26 +19,23 @@
 <main class="article-container">
   <div class="article-meta">
     <span class="pill" style="background:#28409E"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18h9a4 4 0 0 0 .5-7.97A5.5 5.5 0 0 0 6 9.5 3.5 3.5 0 0 0 7 18Z"/><path d="M10 13.5h2M12 13.5v2"/></svg>クラウド</span>
-    <span class="article-date">2026-12-03</span>
+    <span class="article-date">2026-12-04</span>
   </div>
-  <h1 class="article-title"><mark style="background:#3654D626">AWS</mark> Cloud Practitionerの出題傾向解説、責任共有モデルや<mark style="background:#3654D626">IAM</mark>など基礎セキュリティ理解が重要に</h1>
+  <h1 class="article-title">Databricks、Spark Declarative Pipelinesにインクリメンタルリワインドを追加　復旧と運用効率を改善</h1>
 
   <div class="three-block">
     <div class="three-block-head">3行でわかる！今日のニュース</div>
-    <ul><li><mark style="background:#3654D626">責任共有モデル</mark>を理解し、出題の軸を押さえる</li><li><mark style="background:#3654D626">IAM</mark>と暗号化を結び付けて覚え、失点を減らす</li><li>クラウド基礎と主要サービスを横断的に整理する</li></ul>
+    <ul><li><mark style="background:#3654D626">SDP</mark>にリワインド機能を追加した</li><li>過去状態を確認して再実行できる</li><li><mark style="background:#3654D626">復旧</mark>作業と運用負荷を軽減する</li></ul>
   </div>
 
   <div class="summary-pair">
-    <p class="sum-ja">AWS認定クラウドプラクティショナーは、クラウドの基礎を広く問う入門資格だが、出題傾向を見ると“やさしい資格”では片づけられない。特にセキュリティとコンプライアンスは配点が大きく、責任共有モデル、IAM、暗号化、ガバナンスの理解が合否を左右しやすい。</p>
-    <p class="sum-en">AWS Certified Cloud Practitioner is an entry-level certification, but its exam coverage shows it is far from trivial. Security and compliance carry significant weight, making the shared responsibility model, IAM, encryption, and governance key to passing.</p>
+    <p class="sum-ja">Databricksは、Spark Declarative Pipelines（SDP）にインクリメンタルリワインド機能を追加しました。過去のデータ状態へ戻して確認し、その時点からストリーミングパイプラインを修正反映しながら再実行できるため、再構築の手間を減らし、データ基盤の復旧と運用を効率化します。</p>
+    <p class="sum-en">Databricks has added incremental rewind to Spark Declarative Pipelines (SDP), allowing teams to inspect past data states and replay streaming pipelines from a chosen point with fixes applied, improving recovery and operational efficiency.</p>
   </div>
 
-  <div class="article-body"><p>AWS認定クラウドプラクティショナーは、クラウドの基本概念を確認する入門資格として語られがちですが、出題範囲を見渡すと「広く浅く」だけでは対応しづらい試験です。学習案内では、セキュリティ分野の出題割合が30%と高く、責任共有モデルの理解が必須だとされており、AWSと利用者の役割分担を曖昧にしたままでは得点しにくい構造が見えてきます<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#3654D6">[1]</a></sup><sup class="cite"><a id="cite-2" href="#ref-2" style="color:#3654D6">[2]</a></sup>。</p>
-<p>とくに押さえるべきなのが、IAMを中心としたアクセス管理です。検索結果では、認証・アクセス管理としてIAMが明示されており、セキュリティ関連の学習項目に含まれています<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#3654D6">[1]</a></sup><sup class="cite"><a id="cite-3" href="#ref-3" style="color:#3654D6">[3]</a></sup>。単に「ID管理のサービス」と覚えるのではなく、誰にどの操作を許すかをコントロールする仕組みとして、責任共有モデルやガバナンスとセットで理解しておくことが重要です<sup class="cite"><a id="cite-2" href="#ref-2" style="color:#3654D6">[2]</a></sup><sup class="cite"><a id="cite-3" href="#ref-3" style="color:#3654D6">[3]</a></sup>。</p>
-<p>また、セキュリティはIAMだけで完結しません。抜粋にはデータの暗号化や、コンプライアンス要件を満たすための主要なセキュリティサービスの知識も求められるとあり、実務でも試験でも“守る”観点を幅広く問われることが分かります<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#3654D6">[1]</a></sup><sup class="cite"><a id="cite-2" href="#ref-2" style="color:#3654D6">[2]</a></sup>。つまり、Cloud Practitioner対策ではサービス名の暗記よりも、「何をAWS側が守り、何を利用者が守るのか」を軸に、暗号化・アクセス制御・コンプライアンスを結び付けて整理するほうが効率的です<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#3654D6">[1]</a></sup><sup class="cite"><a id="cite-2" href="#ref-2" style="color:#3654D6">[2]</a></sup>。</p>
-<p>もう一つの大きな山は、クラウドテクノロジーとサービス分野です。ここは最も出題割合が高い34%を占め、EC2、Lambda、S3といった代表的サービスの使いどころが問われると示されています<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#3654D6">[1]</a></sup><sup class="cite"><a id="cite-2" href="#ref-2" style="color:#3654D6">[2]</a></sup>。つまり、試験はセキュリティだけに偏るわけではなく、主要サービスの役割をつなげて理解しているかどうかも見ています<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#3654D6">[1]</a></sup><sup class="cite"><a id="cite-2" href="#ref-2" style="color:#3654D6">[2]</a></sup>。</p>
-<p>学習コンテンツの構成からも、試験の要求水準がうかがえます。11分野・500問超の問題集が紹介されており、クラウドの概念、Well-Architected、設計原理、AWS基礎、グローバルインフラ、IAMなどを横断して復習する必要があることが分かります<sup class="cite"><a id="cite-3" href="#ref-3" style="color:#3654D6">[3]</a></sup>。実際、受講生データをもとにした学習ガイドでは平均46時間、1回目合格率89%という数字も示されており、短時間の丸暗記より、一定量の演習と反復が前提の資格だと受け止めるのが自然です<sup class="cite"><a id="cite-4" href="#ref-4" style="color:#3654D6">[4]</a></sup>。</p>
-<p>2026年末時点で見ると、AWSはCloudWatchのプロファイル機能のように、運用や可観測性の領域でも機能追加を進めています<sup class="cite"><a id="cite-5" href="#ref-5" style="color:#3654D6">[5]</a></sup>。ただし、Cloud Practitionerの出題でまず問われるのは新機能の細部というより、クラウドの基礎、責任共有モデル、IAM、主要サービスといった変わらない土台です<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#3654D6">[1]</a></sup><sup class="cite"><a id="cite-2" href="#ref-2" style="color:#3654D6">[2]</a></sup><sup class="cite"><a id="cite-3" href="#ref-3" style="color:#3654D6">[3]</a></sup>。AI関連の新サービスや派手なアップデートが注目されやすい一方で、資格対策では基礎セキュリティの理解こそが最短ルートになります。</p></div>
+  <div class="article-body"><p>DatabricksがSpark Declarative Pipelines（SDP）に「incremental rewind」を追加した。今回の機能は、ストリーミングパイプラインの過去の状態を見返し、必要な修正や補正を入れたうえで、その時点から再び流し直せるようにするものだ <sup class="cite"><a id="cite-1" href="#ref-1" style="color:#3654D6">[1]</a></sup>。単に止まった処理を再開するのではなく、「どこまで戻すか」を扱える点が特徴で、障害対応やデータ不整合の修復をやりやすくする狙いがうかがえる <sup class="cite"><a id="cite-1" href="#ref-1" style="color:#3654D6">[1]</a></sup>。</p>
+<p>Databricksの説明では、この仕組みによって、データが以前どう見えていたかを確認しながら、過去のポイントからストリーミングパイプラインを再生できる <sup class="cite"><a id="cite-1" href="#ref-1" style="color:#3654D6">[1]</a></sup>。従来のように壊れたパイプラインを丸ごと作り直すのではなく、必要な部分だけを巻き戻して復旧できるため、復旧時間の短縮や運用コストの抑制につながりやすい <sup class="cite"><a id="cite-1" href="#ref-1" style="color:#3654D6">[1]</a></sup>。クラウド上で継続稼働するデータ処理では、障害後の再構築が重荷になりがちだが、その負担を減らす方向の機能強化といえる <sup class="cite"><a id="cite-1" href="#ref-1" style="color:#3654D6">[1]</a></sup>。</p>
+<p>外部の共有投稿でも、この動きは「undo, not rebuild」という表現で紹介されており、Databricksがパイプラインを“作り直す”より“戻して直す”方向へ進めていることが分かる <sup class="cite"><a id="cite-2" href="#ref-2" style="color:#3654D6">[2]</a></sup>。今回の発表は、AWS、Azure、GCPといった主要クラウド上でデータ基盤を運用する企業にとって、AIや分析の土台となるストリーミング処理の保守性を高める話題だ。特に、データ品質の揺れがそのまま上位の分析やAI活用に波及しやすい環境では、こうしたリカバリー機能の有無が運用設計の差になっていく <sup class="cite"><a id="cite-1" href="#ref-1" style="color:#3654D6">[1]</a></sup><sup class="cite"><a id="cite-2" href="#ref-2" style="color:#3654D6">[2]</a></sup>。</p></div>
 
   
   <div class="references">
@@ -46,28 +43,18 @@
     <ol>
       
       <li id="ref-1">
-        <a href="https://www.cloud-for-all.com/blog/aws-cloud-practitioner-guide" target="_blank" rel="noopener noreferrer">AWS Cloud Practitionerとは？取得メリットから難易度とおすすめ勉強法を解説</a>
-        <span class="ref-source">— cloud-for-all.com</span>
+        <a href="https://www.databricks.com/blog/incremental-rewind-spark-declarative-pipelines" target="_blank" rel="noopener noreferrer">Incremental rewind with Spark Declarative Pipelines | Databricks Blog</a>
+        <span class="ref-source">— Databricks Blog</span>
       </li>
       
       <li id="ref-2">
-        <a href="https://www.r-jc.jp/news-blog/6438/aws%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89%E3%83%97%E3%83%A9%E3%82%AF%E3%83%86%E3%82%A3%E3%82%B7%E3%83%A7%E3%83%8A%E3%83%BC%E3%81%A8%E3%81%AFclf-c02%E3%81%AE%E7%AF%84%E5%9B%B2%E9%85%8D%E7%82%B9%E5%AF%BE%E7%AD%96" target="_blank" rel="noopener noreferrer">AWSクラウドプラクティショナーとは｜CLF-C02の範囲・配点・対策 - 株式会社RJC</a>
-        <span class="ref-source">— r-jc.jp</span>
+        <a href="https://www.facebook.com/Startuphubai/posts/spark-declarative-pipelines-rewind-lets-you-undo-not-rebuild-databricks-has-adde/1766895312110415" target="_blank" rel="noopener noreferrer">StartupHub.ai on Facebook: &#34;Spark Declarative Pipelines rewind lets you undo, not rebuild Databricks has added pipeline-wide rew…&#34;</a>
+        <span class="ref-source">— StartupHub.ai on Facebook</span>
       </li>
       
       <li id="ref-3">
-        <a href="https://apps.apple.com/ae/app/aws%E8%AA%8D%E5%AE%9A%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89%E3%83%97%E3%83%A9%E3%82%AF%E3%83%86%E3%82%A3%E3%82%B7%E3%83%A7%E3%83%8A%E3%83%BC-%E8%A9%A6%E9%A8%93%E5%AF%BE%E7%AD%96-%E5%95%8F%E9%A1%8C%E9%9B%86/id6791185525" target="_blank" rel="noopener noreferrer">AWS認定クラウドプラクティショナー 試験対策・問題集 - App Store - Apple</a>
-        <span class="ref-source">— Apple App Store</span>
-      </li>
-      
-      <li id="ref-4">
-        <a href="https://kws-cloud-tech.com/column/aws-clf-study-guide" target="_blank" rel="noopener noreferrer">【2026年最新】AWS CLF（クラウドプラクティショナー）の勉強法｜難易度・合格率・ ...</a>
-        <span class="ref-source">— kws-cloud-tech.com</span>
-      </li>
-      
-      <li id="ref-5">
-        <a href="https://blog.serverworks.co.jp/2026/12/01/042428" target="_blank" rel="noopener noreferrer">Amazon CloudWatch にプロファイル機能（プレビュー）が登場</a>
-        <span class="ref-source">— blog.serverworks.co.jp</span>
+        <a href="https://tavily.com/knowledge/company/7LlnrDq1nEGX" target="_blank" rel="noopener noreferrer">Databricks</a>
+        <span class="ref-source">— Tavily Company Knowledge</span>
       </li>
       
     </ol>

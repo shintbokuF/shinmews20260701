@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Databricks、Spark Declarative Pipelinesにインクリメンタルリワインドを追加　復旧と運用効率を改善 | AI・クラウド ニュースダイジェスト</title>
+<link rel="icon" href="../static/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,700;125,800&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../static/style.css">
+<script data-goatcounter="https://shinmews.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body style="--cat-light:#3654D6;--cat-dark:#28409E;--hl:#3654D626">
+<header class="masthead">
+  <a class="back-link" href="../index.html">← ダイジェスト一覧へ</a>
+</header>
+
+<main class="article-container">
+  <div class="article-meta">
+    <span class="pill" style="background:#28409E"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18h9a4 4 0 0 0 .5-7.97A5.5 5.5 0 0 0 6 9.5 3.5 3.5 0 0 0 7 18Z"/><path d="M10 13.5h2M12 13.5v2"/></svg>クラウド</span>
+    <span class="article-date">2026-12-04</span>
+  </div>
+  <h1 class="article-title">Databricks、Spark Declarative Pipelinesにインクリメンタルリワインドを追加　復旧と運用効率を改善</h1>
+
+  <div class="three-block">
+    <div class="three-block-head">3行でわかる！今日のニュース</div>
+    <ul><li><mark style="background:#3654D626">SDP</mark>にリワインド機能を追加した</li><li>過去状態を確認して再実行できる</li><li><mark style="background:#3654D626">復旧</mark>作業と運用負荷を軽減する</li></ul>
+  </div>
+
+  <div class="summary-pair">
+    <p class="sum-ja">Databricksは、Spark Declarative Pipelines（SDP）にインクリメンタルリワインド機能を追加しました。過去のデータ状態へ戻して確認し、その時点からストリーミングパイプラインを修正反映しながら再実行できるため、再構築の手間を減らし、データ基盤の復旧と運用を効率化します。</p>
+    <p class="sum-en">Databricks has added incremental rewind to Spark Declarative Pipelines (SDP), allowing teams to inspect past data states and replay streaming pipelines from a chosen point with fixes applied, improving recovery and operational efficiency.</p>
+  </div>
+
+  <div class="article-body"><p>DatabricksがSpark Declarative Pipelines（SDP）に「incremental rewind」を追加した。今回の機能は、ストリーミングパイプラインの過去の状態を見返し、必要な修正や補正を入れたうえで、その時点から再び流し直せるようにするものだ <sup class="cite"><a id="cite-1" href="#ref-1" style="color:#3654D6">[1]</a></sup>。単に止まった処理を再開するのではなく、「どこまで戻すか」を扱える点が特徴で、障害対応やデータ不整合の修復をやりやすくする狙いがうかがえる <sup class="cite"><a id="cite-1" href="#ref-1" style="color:#3654D6">[1]</a></sup>。</p>
+<p>Databricksの説明では、この仕組みによって、データが以前どう見えていたかを確認しながら、過去のポイントからストリーミングパイプラインを再生できる <sup class="cite"><a id="cite-1" href="#ref-1" style="color:#3654D6">[1]</a></sup>。従来のように壊れたパイプラインを丸ごと作り直すのではなく、必要な部分だけを巻き戻して復旧できるため、復旧時間の短縮や運用コストの抑制につながりやすい <sup class="cite"><a id="cite-1" href="#ref-1" style="color:#3654D6">[1]</a></sup>。クラウド上で継続稼働するデータ処理では、障害後の再構築が重荷になりがちだが、その負担を減らす方向の機能強化といえる <sup class="cite"><a id="cite-1" href="#ref-1" style="color:#3654D6">[1]</a></sup>。</p>
+<p>外部の共有投稿でも、この動きは「undo, not rebuild」という表現で紹介されており、Databricksがパイプラインを“作り直す”より“戻して直す”方向へ進めていることが分かる <sup class="cite"><a id="cite-2" href="#ref-2" style="color:#3654D6">[2]</a></sup>。今回の発表は、AWS、Azure、GCPといった主要クラウド上でデータ基盤を運用する企業にとって、AIや分析の土台となるストリーミング処理の保守性を高める話題だ。特に、データ品質の揺れがそのまま上位の分析やAI活用に波及しやすい環境では、こうしたリカバリー機能の有無が運用設計の差になっていく <sup class="cite"><a id="cite-1" href="#ref-1" style="color:#3654D6">[1]</a></sup><sup class="cite"><a id="cite-2" href="#ref-2" style="color:#3654D6">[2]</a></sup>。</p></div>
+
+  
+  <div class="references">
+    <div class="ref-head">▼ 関連リンク / References</div>
+    <ol>
+      
+      <li id="ref-1">
+        <a href="https://www.databricks.com/blog/incremental-rewind-spark-declarative-pipelines" target="_blank" rel="noopener noreferrer">Incremental rewind with Spark Declarative Pipelines | Databricks Blog</a>
+        <span class="ref-source">— Databricks Blog</span>
+      </li>
+      
+      <li id="ref-2">
+        <a href="https://www.facebook.com/Startuphubai/posts/spark-declarative-pipelines-rewind-lets-you-undo-not-rebuild-databricks-has-adde/1766895312110415" target="_blank" rel="noopener noreferrer">StartupHub.ai on Facebook: &#34;Spark Declarative Pipelines rewind lets you undo, not rebuild Databricks has added pipeline-wide rew…&#34;</a>
+        <span class="ref-source">— StartupHub.ai on Facebook</span>
+      </li>
+      
+      <li id="ref-3">
+        <a href="https://tavily.com/knowledge/company/7LlnrDq1nEGX" target="_blank" rel="noopener noreferrer">Databricks</a>
+        <span class="ref-source">— Tavily Company Knowledge</span>
+      </li>
+      
+    </ol>
+  </div>
+  
+</main>
+
+<footer class="foot">本記事は複数の公開情報を基にAIが作成したオリジナルの日本語解説です。引用元の原文は上記リンクをご参照ください。</footer>
+</body>
+</html>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>GitHubはCopilotを“実装の相棒”から“運用できるAI基盤”へ進化させつつある | AI・クラウド ニュースダイジェスト</title>
+<title>GitHub Copilot、複数エージェント化でコードレビューを高度化　運用向けAI基盤へ広げる新機能群 | AI・クラウド ニュースダイジェスト</title>
 <link rel="icon" href="../static/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,28 +19,27 @@
 <main class="article-container">
   <div class="article-meta">
     <span class="pill" style="background:#6B2EB0"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></svg>AI開発ツール</span>
-    <span class="article-date">2026-12-03</span>
+    <span class="article-date">2026-12-04</span>
   </div>
-  <h1 class="article-title">GitHubは<mark style="background:#8A3FE026">Copilot</mark>を“実装の相棒”から“運用できるAI基盤”へ進化させつつある</h1>
+  <h1 class="article-title">GitHub <mark style="background:#8A3FE026">Copilot</mark>、複数エージェント化でコードレビューを高度化　運用向け<mark style="background:#8A3FE026">AI基盤</mark>へ広げる新機能群</h1>
 
   <div class="three-block">
     <div class="three-block-head">3行でわかる！今日のニュース</div>
-    <ul><li>GitHub <mark style="background:#8A3FE026">Copilot</mark>は再利用型スキルへ進化した</li><li><mark style="background:#8A3FE026">Claude Code</mark>や<mark style="background:#8A3FE026">Cursor</mark>との連携基盤が広がった</li><li>AI開発は単体利用から統制運用へ移った</li></ul>
+    <ul><li><mark style="background:#8A3FE026">Copilot</mark>は複数エージェントでPRを精査する</li><li><mark style="background:#8A3FE026">Lite</mark>/Balanced/Maxで精度とコストを調整する</li><li><mark style="background:#8A3FE026">Adaptive</mark>が難易度に応じて自動配分する</li></ul>
   </div>
 
   <div class="summary-pair">
-    <p class="sum-ja">GitHubの最新動向をみると、Copilot単体の機能拡張だけでなく、AgentsやActions、外部ツール連携を前提にした開発フロー全体の再設計が進んでいる。Spec Kitのように要件整理から実装までを分ける考え方、GitHub Copilotの再利用可能なagent skill、さらにClaude CodeやCursorを含む複数エージェントを束ねるオープンソース基盤まで登場し、AI開発ツールは“どれを使うか”から“どう統制して組み合わせるか”の段階に入った。</p>
-    <p class="sum-en">GitHub’s latest momentum points beyond standalone Copilot features toward an AI development stack built around agents, Actions, and external tool integration. The theme is shifting from choosing a single assistant to orchestrating, governing, and reusing multiple AI tools across the software lifecycle.</p>
+    <p class="sum-ja">GitHub Copilotは、コードレビューで単一の判定モデルに頼るのではなく、複数の独立エージェントを組み合わせる設計へ進化した。Lite/Balanced/Maxの3段階に加え、PRの複雑さやリスクに応じて自動振り分けるAdaptiveも導入され、開発支援ツールから運用品質を担うAI基盤へと役割を広げつつある。</p>
+    <p class="sum-en">GitHub Copilot is evolving from a developer-assist tool into a more operational AI foundation by using multiple independent agents for code review. With Lite, Balanced, Max, and Adaptive routing, it aims to match review depth to pull request complexity and risk.</p>
   </div>
 
-  <div class="article-body"><p>GitHubをめぐるAI開発ツールの最新動向は、単に「Copilotが賢くなった」という話にとどまらない。むしろ焦点は、Copilot、Agents、Actionsをどうつなぎ、開発の一連の流れに組み込むかへ移っている。<sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup></p>
-<p>GitHub Copilotの最新トピックでは、レガシーアプリの見直しや段階的なモダナイゼーションを、Copilotのagent skillとして再利用できることが示されている。ここで重要なのは、作業のやり方をファイルとして持ち回れる点だ。チームは個別の案件ごとに同じ手順を繰り返すのではなく、レビュー可能で再利用しやすい形にして積み上げられる。<sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup></p>
-<p>一方で、開発現場の関心はCopilot単独には収まっていない。GitHub上のOmnigentは、Claude Code、Codex、Cursor、OpenCode、Goose、GitHub Copilotなど複数のエージェントを同じセッションで扱える“meta-harness”として提示されている。しかも、ハーネスを差し替えてもコードを書き換えずに済み、ポリシーやサンドボックスを効かせた運用、リアルタイム共同作業まで視野に入れている。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup></p>
-<p>この方向性は、開発者ツールの関心が「どのAIが最も賢いか」から、「複数AIをどう安全に束ねるか」へ移ったことを示している。Omnigentのような仕組みでは、同じ場で複数のエージェントにレビューさせたり、役割を分担させたりできるため、AIを個人の補助輪ではなくチームの構成要素として扱いやすい。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup></p>
-<p>さらに、AIエージェントの実運用ではセキュリティも無視できない。GitGuardianは、資格情報に触れるポイントで決定的な制御を入れる必要があるとして、Claude Code、Cursor、GitHub Copilotといったコーディングエージェントに直接組み込む形の防御を示している。つまり、エージェント化が進むほど、認証情報や権限を前提にしたガードレールが重要になる。<sup class="cite"><a id="cite-4" href="#ref-4" style="color:#8A3FE0">[4]</a></sup></p>
-<p>加えて、Spec Kitに関する投稿では、AIがまず意図を理解し、不足点を質問し、計画を立ててから実装に入る流れが強調されている。これは、いきなりコードを書かせる“vibe coding”から、仕様化と段取りを重視する開発へと重心が移っていることを示唆する。<sup class="cite"><a id="cite-5" href="#ref-5" style="color:#8A3FE0">[5]</a></sup></p>
-<p>周辺の開発トピックでも、GitHub IssuesからPull Requestを作るために複数のAgentセッションを並列起動し、各エージェントを隔離されたサンドボックスとGit Worktreeで動かす構想が見られる。テスト実行やデバッグ、PR作成まで自動化する流れは、GitHub Actionsやワークフロー連携と相性が良い。<sup class="cite"><a id="cite-6" href="#ref-6" style="color:#8A3FE0">[6]</a></sup></p>
-<p>総じて言えば、GitHubの最新動向は、Copilotを中心にしながらも、外部の開発者ツールやagent frameworkを含めた“AI開発基盤”へ広がっている。今後の競争軸は、モデル単体の性能よりも、複数エージェントの編成、再利用可能な手順化、そして安全に回すための権限制御にあると言えそうだ。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup><sup class="cite"><a id="cite-4" href="#ref-4" style="color:#8A3FE0">[4]</a></sup><sup class="cite"><a id="cite-5" href="#ref-5" style="color:#8A3FE0">[5]</a></sup><sup class="cite"><a id="cite-6" href="#ref-6" style="color:#8A3FE0">[6]</a></sup></p></div>
+  <div class="article-body"><p>GitHubがCopilotのコードレビューを、単一のAIに任せる方式から、複数の独立したエージェントを束ねる方式へ大きく組み替えています。今回のポイントは、レビューを「どれだけ深く見るか」と「どこまで自動化するか」を、PRの性質に応じて切り替えられるようにしたことです。</p>
+<p>新しいレビューはLite、Balanced、Maxの3段階で構成されます。Liteは比較的軽量なレビューで、複数のレビュー結果を投票でまとめてノイズを抑える設計です。一方で、より重い段階では独立したレビューを集約する方式を取り、GitHubはその実験で、エージェント的な集約のほうが高品質な指摘につながったと説明しています。</p>
+<p>この設計思想は、単に「レビューを速くする」ためというより、見落としを減らし、重要な欠陥を拾う確率を上げることにあります。Facebook上の共有でも、Copilotが同じPRを複数の独立レビューアに見せ、その結果を1つのレビューに統合する仕組みとして説明されており、1つのモデルに全てを賭けない発想がうかがえます。<sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup></p>
+<p>さらにAdaptiveは、PRの複雑さやリスクを見て、Lite/Balanced/Maxのどれに流すかを自動判断する仕組みです。公開プレビューは2026年11月17日に始まり、しかもリポジトリや組織で設定した上限を超えないようにするため、品質向上とコスト統制を同時に狙えるのが特徴です。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup></p>
+<p>この点は、運用フェーズでAIを使ううえで非常に重要です。レビュー品質だけを上げても、利用量の見通しが立たなければ組織導入は進みません。GitHubコミュニティでは、Copilot code reviewの課金や利用枠を組織側でどう管理するかが議論されており、レビュー自動化が本格運用に入るほど、予算管理やガバナンスの必要性が増すことが示されています。<sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup></p>
+<p>周辺の動きも、Copilotを「開発補助」から「AI基盤」へ押し上げています。GitHub Blogでは、レビューエージェントの評価のためにReviewBenchを用意したことが案内されており、実運用に近い指標で性能を測る流れが進んでいます。これは、Claude CodeやCursor、LangChain系の開発者ツール・agentフレームワークと同じく、単機能の生成AIではなく、評価・配分・統合まで含めた“エージェント運用”が競争軸になってきたことを示します。<sup class="cite"><a id="cite-4" href="#ref-4" style="color:#8A3FE0">[4]</a></sup></p>
+<p>要するに今回のCopilotは、コードを書くだけの助手ではなく、レビューをどう割り振り、どう統合し、どこまで費用をかけるかまで面倒を見る運用レイヤーへ踏み込んだアップデートです。開発者ツールの進化が、個々のAI機能の性能競争から、複数エージェントを管理する基盤競争へ移りつつあることを象徴する動きと言えるでしょう。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-4" href="#ref-4" style="color:#8A3FE0">[4]</a></sup></p></div>
 
   
   <div class="references">
@@ -48,33 +47,23 @@
     <ol>
       
       <li id="ref-1">
-        <a href="https://github.com/omnigent-ai/omnigent" target="_blank" rel="noopener noreferrer">GitHub - omnigent-ai/omnigent: Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents</a>
-        <span class="ref-source">— GitHub</span>
+        <a href="https://windowsforum.com/news/github-copilot-code-review-uses-multiple-ai-agents-lite-balanced-and-max-compared.455108/latest" target="_blank" rel="noopener noreferrer">GitHub Copilot Code Review Uses Multiple AI Agents: Lite, Balanced and Max Compared</a>
+        <span class="ref-source">— WindowsForum</span>
       </li>
       
       <li id="ref-2">
-        <a href="https://github.com/topics/developer-tools-ai-agents" target="_blank" rel="noopener noreferrer">developer-tools-ai-agents · GitHub Topics · GitHub</a>
-        <span class="ref-source">— GitHub</span>
-      </li>
-      
-      <li id="ref-3">
-        <a href="https://blog.github.com/ai-and-ml/github-copilot" target="_blank" rel="noopener noreferrer">The latest on GitHub Copilot - The GitHub Blog</a>
-        <span class="ref-source">— GitHub Blog</span>
-      </li>
-      
-      <li id="ref-4">
-        <a href="https://blog.gitguardian.com/owasp-top-10-agentic-applications" target="_blank" rel="noopener noreferrer">OWASP Top 10 for Agentic Applications: Credential Risk</a>
-        <span class="ref-source">— GitGuardian Blog</span>
-      </li>
-      
-      <li id="ref-5">
-        <a href="https://www.facebook.com/groups/githubcopilot/posts/1788768536587311" target="_blank" rel="noopener noreferrer">John Ford Sangalang on Facebook: &#39;THIS REPO JUST SOLVED THE BIGGEST PROBLEM WITH VIBE CODING... Works with Claude Code, Cursor, Copilot&#39;</a>
+        <a href="https://www.facebook.com/groups/vibecodinglife/posts/2214334275821764" target="_blank" rel="noopener noreferrer">Christopher on Facebook: &#34;GitHub just shared how Copilot code review works under the hood, and the idea is worth stealing even…&#34;</a>
         <span class="ref-source">— Facebook</span>
       </li>
       
-      <li id="ref-6">
-        <a href="https://medium.com/@sravannerella007/mulesoft-software-factory-ai-agents-that-turn-github-issues-into-pull-requests-e851ccaded8b" target="_blank" rel="noopener noreferrer">Medium</a>
-        <span class="ref-source">— Medium</span>
+      <li id="ref-3">
+        <a href="https://github.com/orgs/community/discussions/214524" target="_blank" rel="noopener noreferrer">Allow separate budgets and a usage breakdown for Copilot code review AI credits · community · Discussion #214524 · GitHub</a>
+        <span class="ref-source">— GitHub Community</span>
+      </li>
+      
+      <li id="ref-4">
+        <a href="https://blog.github.com/ai-and-ml/github-copilot" target="_blank" rel="noopener noreferrer">The latest on GitHub Copilot - The GitHub Blog</a>
+        <span class="ref-source">— GitHub Blog</span>
       </li>
       
     </ol>
