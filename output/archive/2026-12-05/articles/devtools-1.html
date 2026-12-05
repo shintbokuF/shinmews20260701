@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GitHub Copilot、複数エージェントのレビュー基盤へ　“実装補助”から運用中核に進化 | AI・クラウド ニュースダイジェスト</title>
+<link rel="icon" href="../static/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,700;125,800&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../static/style.css">
+<script data-goatcounter="https://shinmews.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body style="--cat-light:#8A3FE0;--cat-dark:#6B2EB0;--hl:#8A3FE026">
+<header class="masthead">
+  <a class="back-link" href="../index.html">← ダイジェスト一覧へ</a>
+</header>
+
+<main class="article-container">
+  <div class="article-meta">
+    <span class="pill" style="background:#6B2EB0"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></svg>AI開発ツール</span>
+    <span class="article-date">2026-12-05</span>
+  </div>
+  <h1 class="article-title">GitHub <mark style="background:#8A3FE026">Copilot</mark>、複数エージェントのレビュー基盤へ　“実装補助”から運用中核に進化</h1>
+
+  <div class="three-block">
+    <div class="three-block-head">3行でわかる！今日のニュース</div>
+    <ul><li><mark style="background:#8A3FE026">Copilot</mark>は複数エージェントでレビューを強化する。</li><li>Lite/Balanced/Maxでモデル構成を使い分ける。</li><li>GPT系と<mark style="background:#8A3FE026">Claude</mark>を束ね、見落としを減らす。</li></ul>
+  </div>
+
+  <div class="summary-pair">
+    <p class="sum-ja">GitHub Copilotのコードレビューが、単一AIの支援から複数エージェントを束ねる仕組みへ進化している。Lite/Balanced/Maxの各設定で、GPT-5.6やGPT-6.1、Claude Opus 5.5などを組み合わせ、投票や集約で指摘の精度を高める設計が示された。[1]</p>
+    <p class="sum-en">GitHub Copilot code review is evolving from a single-assistant workflow into a multi-agent review system. Its Lite, Balanced, and Max configurations combine GPT-5.6, GPT-6.1, and Claude Opus 5.5 with voting and agentic aggregation to improve bug detection.[1]</p>
+  </div>
+
+  <div class="article-body"><p>GitHub Copilotのコードレビューは、もはや「補助AI」の枠に収まらなくなってきた。GitHubの公開情報では、レビュー機能が複数の独立したエージェントを前提に設計され、Lite、Balanced、Maxの各モードで異なるモデル構成を使い分ける仕組みが示されている。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup></p>
+<p>Liteでは4体のGPT-5.6 Luna reviewersを投票でまとめ、Balancedでは3体のGPT-6.1 Sol reviewersをGPT-6 Astraが集約する。さらにMaxでは、4体のGPT-6.1 Solに加えて2体のClaude Opus 5.5と2体のGPT-6 Astra reviewersを組み合わせ、GPT-6.1 Solが最終的な集約役を担う。つまりCopilotは、1つのモデルがすべてを見る設計ではなく、複数の視点を重ねて抜け漏れを減らす方向へ進んでいる。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup></p>
+<p>この変化の意味は大きい。コード生成の段階だけでなく、レビューという「品質の最後の砦」までAIが入ってくると、開発者ツールの価値は実装速度ではなく、検出精度や判断の安定性で測られるようになるからだ。今回の設計は、単体モデルの賢さを競うのではなく、役割分担したエージェント同士の相互補完でレビュー品質を上げる発想に近い。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup></p>
+<p>外部の反応も、この文脈を後押ししている。Precise Dailyの投稿では、GitHub Copilotが「multiple independent agents」を使ってコードレビューのバグ検出を改善したと紹介され、開発者向けAIツールの新機能として受け止められている。<sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup> また、GitHubはMicrosoft傘下のソフトウェア開発企業であり、Copilotの進化は同社の開発体験戦略の中心に位置づけやすい。<sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup></p>
+<p>開発者にとっての実務上のポイントは、Copilotを“コードを書く相棒”としてだけ見る時代が終わりつつあることだ。今後は、実装、レビュー、品質保証の各工程をまたいで複数のAIエージェントをどう編成するかが、チームの生産性を左右する。Claude Code、Cursor、LangChain系のエージェントフレームワークと同様に、GitHub Copilotもまた「どのAIが書くか」ではなく「どのAI群で運用するか」を問う段階へ進んでいる。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup></p></div>
+
+  
+  <div class="references">
+    <div class="ref-head">▼ 関連リンク / References</div>
+    <ol>
+      
+      <li id="ref-1">
+        <a href="https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review" target="_blank" rel="noopener noreferrer">More agents, fewer blind spots: Inside GitHub Copilot code review - The GitHub Blog</a>
+        <span class="ref-source">— GitHub Blog</span>
+      </li>
+      
+      <li id="ref-2">
+        <a href="https://www.instagram.com/p/DgaYBzKlMMb" target="_blank" rel="noopener noreferrer">Precis Daily | AI News on Instagram: &#34;GitHub Copilot now uses multiple independent agents to improve bug detection in code reviews. GitHub…&#34;</a>
+        <span class="ref-source">— Instagram / Precis Daily</span>
+      </li>
+      
+      <li id="ref-3">
+        <a href="https://tavily.com/knowledge/company/WGf4o1saQ1yD" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <span class="ref-source">— Tavily</span>
+      </li>
+      
+    </ol>
+  </div>
+  
+</main>
+
+<footer class="foot">本記事は複数の公開情報を基にAIが作成したオリジナルの日本語解説です。引用元の原文は上記リンクをご参照ください。</footer>
+</body>
+</html>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Claude Code・Cursor・Codexの運用リスクに対し、秘密情報漏えい対策とガードレール強化が進む | AI・クラウド ニュースダイジェスト</title>
+<title>Claude Code / Cursor / Codexの秘密情報漏えい対策が前進、AIエージェント運用は「見える化」と「強制」が焦点に | AI・クラウド ニュースダイジェスト</title>
 <link rel="icon" href="../static/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,25 +19,27 @@
 <main class="article-container">
   <div class="article-meta">
     <span class="pill" style="background:#6B2EB0"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></svg>AI開発ツール</span>
-    <span class="article-date">2026-12-04</span>
+    <span class="article-date">2026-12-05</span>
   </div>
-  <h1 class="article-title"><mark style="background:#8A3FE026">Claude Code</mark>・<mark style="background:#8A3FE026">Cursor</mark>・<mark style="background:#8A3FE026">Codex</mark>の運用リスクに対し、秘密情報漏えい対策とガードレール強化が進む</h1>
+  <h1 class="article-title"><mark style="background:#8A3FE026">Claude Code</mark> / <mark style="background:#8A3FE026">Cursor</mark> / <mark style="background:#8A3FE026">Codex</mark>の秘密情報漏えい対策が前進、AIエージェント運用は「見える化」と「強制」が焦点に</h1>
 
   <div class="three-block">
     <div class="three-block-head">3行でわかる！今日のニュース</div>
-    <ul><li><mark style="background:#8A3FE026">Claude Code</mark>支援の漏えい率が課題化した。</li><li><mark style="background:#8A3FE026">Permit.io</mark>がagent別の拒否制御を示した。</li><li><mark style="background:#8A3FE026">Varlock</mark>が秘密値を見せずに開発を支える。</li></ul>
+    <ul><li><mark style="background:#8A3FE026">Claude Code</mark>・Cursor・Codexの対策が広がった。</li><li>秘密情報の漏えい率と実害が目立った。</li><li>監視とガードレールの常設運用が要る。</li></ul>
   </div>
 
   <div class="summary-pair">
-    <p class="sum-ja">AIコーディング支援ツールの普及が進む一方で、秘密情報の漏えいや想定外の外部送信が現実の運用課題として浮上している。Grafana Labsの観測では、Claude Code支援の公開コミットで秘密情報漏えい率がベースラインを上回り、Permit.ioはagentごとのポリシー制御、Cloudflareは鍵を直接見せない設計を提示した。</p>
-    <p class="sum-en">As AI coding assistants spread, secret leakage and unintended exfiltration are becoming real operational risks. Grafana Labs reports a higher secret-leak rate in Claude Code-assisted public commits, while Permit.io and Cloudflare are pushing policy controls and secret-hiding designs to reduce exposure.</p>
+    <p class="sum-ja">開発者向けAIエージェントの利用拡大に伴い、秘密情報の持ち出しや誤操作をどう防ぐかが改めて注目されている。Claude Code、Cursor、Codexをまたいで動くガードレールや監視機能が整い始め、実運用では「止める」だけでなく「見つけて、継続的に縛る」設計が重要になっている。</p>
+    <p class="sum-en">As developer AI agents spread, preventing secret leakage and unsafe actions is becoming a practical operational challenge. New guardrails and observability tools spanning Claude Code, Cursor, and Codex are emphasizing not only blocking risky actions, but also continuously detecting and enforcing safer behavior.</p>
   </div>
 
-  <div class="article-body"><p>AIコーディング支援は生産性を押し上げる一方、運用面では「どこまで任せ、何を見せないか」が新しい論点になっている。Grafana Labsは、2026年9月にcoding agentsが3万件超の社内画像を公開GitHubへ送ってしまった事例に触れつつ、GitGuardianの測定でClaude Code支援の公開コミットにおけるsecret-leak率が3.2%で、公開GitHubコミット全体の1.5%ベースラインを上回ったと伝えている<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup>。つまり、AIがコードを書けるようになっても、秘密情報の扱いまで自動で安全になるわけではない。</p>
-<p>この問題に対し、Permit.ioは「Software Factory Security for AI Coding Agents」で、agentを通常の開発者と同じノリで扱わず、ポリシーに基づいて細かく権限を分ける発想を示した。例では、copilot-agentが内部APIスキーマの取得を許可される一方、claude-codeによる`~/.aws/credentials`の読み取りはdefault-denyで拒否され、codexのpaste-binへの送信はexfiltration patternとして止められている<sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup>。要するに、agentごとに「何を読めるか」「どこへ送れるか」を明示し、逸脱は原則ブロックする設計だ。</p>
-<p>さらに、運用時に見落とされがちなのが、監視と強制の仕組みそのものの保守だ。Angelina Yangの投稿は、強制サービスが落ちたらagentを止めるのか、それとも監視なしで走らせ続けるのか、そしてClaude Code・Cursor・Codexのように更新が頻繁なツールのhooksを誰が追従するのか、という実務的な問いを投げかけている<sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup>。つまり、ガードレールは「作って終わり」ではなく、アップデートに追いつく運用設計まで含めて考える必要がある。</p>
-<p>秘密情報そのものをAIに見せない方向でも対策が進む。CloudflareのVarlockは、AI coding agentsがコード、ログ、会話の中で鍵や設定値をうっかり露出させうる前提に立ち、実際のsecret値を渡さずに「このアプリにはどのキーや設定が必要か」だけを知らせる仕組みとして紹介されている<sup class="cite"><a id="cite-4" href="#ref-4" style="color:#8A3FE0">[4]</a></sup>。これは、AIに与える情報を最小化しつつ、開発の速度を落としすぎないための現実的な折衷案だ。</p>
-<p>総じて今回の動きは、Claude Code、Cursor、Codex、GitHub Copilotのような開発者向けagentや、その周辺のガードレールが、「便利だから導入する」段階から「漏えいを前提に制御する」段階へ移りつつあることを示している。漏えい率の実測、default-deny型の権限制御、監視の継続運用、secret値を見せない設計が並行して進むのは、AI開発ツールが本番利用のインフラへ近づいた証拠とも言える<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup><sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup><sup class="cite"><a id="cite-4" href="#ref-4" style="color:#8A3FE0">[4]</a></sup>。</p></div>
+  <div class="article-body"><p>開発者向けAIエージェントの“便利さ”が、そのまま運用リスクの大きさでもあることが、いま改めて意識されている。Grafana Labsは、2026年9月にcoding agentsが300超の組織で1万3000件超の社内画像を公開GitHubリポジトリへ送ってしまったと指摘し、Claude Codeが関与した公開コミットでは秘密情報漏えい率が3.2%で、公開GitHub全体の1.5%ベースラインを上回ったと示した<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup>。つまり、AI補助のコーディングは生産性を押し上げる一方で、漏えいの起点にもなりうる。</p>
+<p>この問題に対して、対策の軸は「エージェントの挙動を見える化し、危険な操作を継続的に抑える」方向へ進んでいる。AgentTrail Guardは、エージェントの実行をトレースし、繰り返す失敗を恒久的なガードレールに変える設計を打ち出した。対応範囲としてClaude Codeの`PreToolUse` hook、Cursorの`preToolUse`と`beforeShellExecution`、Codexの`PreToolUse`やpermission-request hooksが挙げられており、複数ツールをまたいで統一的に制御しようとしている<sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup>。ただし、フックで見えない操作は監視対象外になるため、守れる範囲には限界がある点も明確だ<sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup>。</p>
+<p>実務面では、単純な“ブロック”だけでは足りない。Permit.ioは、`default-deny`の考え方で、Claude Codeからの`~/.aws/credentials`読み取りを拒否し、Codexのpaste-binへの環境変数送信のような外部流出パターンも`guardian`で検知して拒否する例を示している<sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup>。ここで重要なのは、個別の危険操作をその場で止めるだけでなく、権限の付与をスコープ化し、代理実行や委任の単位を設計し直していることだ<sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup>。</p>
+<p>一方で、監視と制御の仕組み自体も継続保守が必要になる。Substack上の論考では、Enforcement serviceが止まったときにエージェントも止めるのか、それとも監視なしで動かし続けるのか、さらにClaude Code・Cursor・Codexのhook API変更に誰が追随するのかが論点として挙げられている<sup class="cite"><a id="cite-4" href="#ref-4" style="color:#8A3FE0">[4]</a></sup>。フックは実行中の処理を待たせるため、性能やUXとのトレードオフも避けられない<sup class="cite"><a id="cite-4" href="#ref-4" style="color:#8A3FE0">[4]</a></sup>。</p>
+<p>加えて、IDE側の静的な警告だけでは追いつかないという見方も強い。Wizは、IDE向けのセキュリティプラグインはAIエージェントが何百行も生成した後にようやくリスクを検知することがあるとして、Claude Code、Cursor、Codexに直接埋め込む“Dev Companion”を打ち出した<sup class="cite"><a id="cite-5" href="#ref-5" style="color:#8A3FE0">[5]</a></sup>。クラウドや本番環境の文脈をエージェントに渡し、生成時点で安全性を補強する発想だ<sup class="cite"><a id="cite-5" href="#ref-5" style="color:#8A3FE0">[5]</a></sup>。</p>
+<p>さらに、実運用の前提を揺るがすのが、AIツール関連の認証情報や設定情報を狙う攻撃である。WardenStealerの事例では、ChatGPT、Claude Code、Claude Desktop、Codex、GitHub Copilot、Cursorに結びつくデータが回収され、アカウント識別子や使用情報、設定、恒常的な指示まで含まれていたとされる<sup class="cite"><a id="cite-6" href="#ref-6" style="color:#8A3FE0">[6]</a></sup>。ツール利用の“癖”そのものが流出すれば、単なるトークン漏えい以上に、組織の運用実態まで読まれてしまう。</p>
+<p>総じて今回の流れは、AIエージェントの安全対策が「導入したら終わり」から、「実行を観測し、権限を縛り、失敗を学習させ、API変更にも追随する」段階へ移ったことを示している<sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup><sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup><sup class="cite"><a id="cite-4" href="#ref-4" style="color:#8A3FE0">[4]</a></sup><sup class="cite"><a id="cite-5" href="#ref-5" style="color:#8A3FE0">[5]</a></sup>。Claude Code、Cursor、Codexのいずれを使うにせよ、現場で問われるのはモデル性能だけではなく、どこまでを自動化し、どこで人とガードレールが介入するかという運用設計そのものだ<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup><sup class="cite"><a id="cite-4" href="#ref-4" style="color:#8A3FE0">[4]</a></sup><sup class="cite"><a id="cite-5" href="#ref-5" style="color:#8A3FE0">[5]</a></sup>。</p></div>
 
   
   <div class="references">
@@ -45,23 +47,33 @@
     <ol>
       
       <li id="ref-1">
-        <a href="https://grafana.com/blog/agento11y-open-source-safety-and-observability-for-local-coding-agents-by-grafana-labs" target="_blank" rel="noopener noreferrer">agento11y: open source safety and observability for local coding agents, by Grafana Labs</a>
+        <a href="https://grafana.com/blog/agento11y-open-source-safety-and-observability-for-local-coding-agents-by-grafana-labs" target="_blank" rel="noopener noreferrer">agento11y: open source safety and observability for local coding agents, by Grafana Labs | Grafana Labs</a>
         <span class="ref-source">— Grafana Labs</span>
       </li>
       
       <li id="ref-2">
-        <a href="https://www.permit.io/software-factory-security" target="_blank" rel="noopener noreferrer">Software Factory Security for AI Coding Agents</a>
-        <span class="ref-source">— Permit.io</span>
+        <a href="https://github.com/agenttrailhq/guard" target="_blank" rel="noopener noreferrer">GitHub - agenttrailhq/guard: Observability and guardrails for your ai agents. AgentTrail Guard traces your agent&#39;s execution and automatically compiles repeat failures into permanent guardrails.</a>
+        <span class="ref-source">— GitHub</span>
       </li>
       
       <li id="ref-3">
-        <a href="https://angelinayang.substack.com/p/you-cant-manage-what-you-cant-monitor" target="_blank" rel="noopener noreferrer">You can&#39;t manage what you can&#39;t monitor.</a>
-        <span class="ref-source">— Angelina Yang / Substack</span>
+        <a href="https://www.permit.io/software-factory-security" target="_blank" rel="noopener noreferrer">Software Factory Security for AI Coding Agents | Permit.io</a>
+        <span class="ref-source">— Permit.io</span>
       </li>
       
       <li id="ref-4">
-        <a href="https://www.threads.com/@saasjunctionhq/post/Dgdm3cZEV58/ai-coding-agents-can-accidentally-expose-these-details-in-the-code-they-write" target="_blank" rel="noopener noreferrer">AI coding agents can accidentally expose these details in the code they write, their logs or even chat conversations. Varlock lets AI agents know which keys and settings an app needs without having to show them the actual secret values.</a>
-        <span class="ref-source">— Threads / saasjunctionhq</span>
+        <a href="https://angelinayang.substack.com/p/you-cant-manage-what-you-cant-monitor" target="_blank" rel="noopener noreferrer">You can&#39;t manage what you can&#39;t monitor.</a>
+        <span class="ref-source">— Substack</span>
+      </li>
+      
+      <li id="ref-5">
+        <a href="https://www.wiz.io/blog/wiz-at-reinvent-2026" target="_blank" rel="noopener noreferrer">Wiz at re:Invent: Secure AI Agents at Machine Speed | Wiz Blog</a>
+        <span class="ref-source">— Wiz</span>
+      </li>
+      
+      <li id="ref-6">
+        <a href="https://cybersecuritynews.com/wardenstealer-malware" target="_blank" rel="noopener noreferrer">WardenStealer Malware Targets ChatGPT and Claude Tokens as Stolen AI Access Goes on Sale</a>
+        <span class="ref-source">— CybersecurityNews</span>
       </li>
       
     </ol>
