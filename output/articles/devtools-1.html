@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>GitHub Copilot、複数エージェントのレビュー基盤へ　“実装補助”から運用中核に進化 | AI・クラウド ニュースダイジェスト</title>
+<title>GitHub Copilotが複数エージェント前提のレビュー機能を強化し、AI開発基盤へ進化 | AI・クラウド ニュースダイジェスト</title>
 <link rel="icon" href="../static/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,25 +19,23 @@
 <main class="article-container">
   <div class="article-meta">
     <span class="pill" style="background:#6B2EB0"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></svg>AI開発ツール</span>
-    <span class="article-date">2026-12-05</span>
+    <span class="article-date">2026-12-06</span>
   </div>
-  <h1 class="article-title">GitHub <mark style="background:#8A3FE026">Copilot</mark>、複数エージェントのレビュー基盤へ　“実装補助”から運用中核に進化</h1>
+  <h1 class="article-title">GitHub <mark style="background:#8A3FE026">Copilot</mark>が複数エージェント前提のレビュー機能を強化し、AI開発基盤へ進化</h1>
 
   <div class="three-block">
     <div class="three-block-head">3行でわかる！今日のニュース</div>
-    <ul><li><mark style="background:#8A3FE026">Copilot</mark>は複数エージェントでレビューを強化する。</li><li>Lite/Balanced/Maxでモデル構成を使い分ける。</li><li>GPT系と<mark style="background:#8A3FE026">Claude</mark>を束ね、見落としを減らす。</li></ul>
+    <ul><li>GitHub <mark style="background:#8A3FE026">Copilot</mark>が多重レビューで見落としを減らす。</li><li><mark style="background:#8A3FE026">Lite/Balanced/Max</mark>で精度と速度を使い分ける。</li><li>AI開発ツールが運用基盤へ近づいている。</li></ul>
   </div>
 
   <div class="summary-pair">
-    <p class="sum-ja">GitHub Copilotのコードレビューが、単一AIの支援から複数エージェントを束ねる仕組みへ進化している。Lite/Balanced/Maxの各設定で、GPT-5.6やGPT-6.1、Claude Opus 5.5などを組み合わせ、投票や集約で指摘の精度を高める設計が示された。[1]</p>
-    <p class="sum-en">GitHub Copilot code review is evolving from a single-assistant workflow into a multi-agent review system. Its Lite, Balanced, and Max configurations combine GPT-5.6, GPT-6.1, and Claude Opus 5.5 with voting and agentic aggregation to improve bug detection.[1]</p>
+    <p class="sum-ja">GitHub Copilotのコードレビューは、複数のAIエージェントを前提にした設計へと進化しつつあります。レビュー精度を高める一方で重複指摘を抑え、Lite・Balanced・Maxというエフォート層で使い分けられる点が特徴です。開発者向けAIツールが、単体の補助機能から運用に耐える“基盤”へ移りつつある流れが見えてきます。</p>
+    <p class="sum-en">GitHub Copilot’s code review is evolving toward a multi-agent-first design. It aims to improve review quality while reducing duplicate findings, and offers Lite, Balanced, and Max effort levels. The trend suggests developer AI tools are shifting from simple assistants to production-ready platforms.</p>
   </div>
 
-  <div class="article-body"><p>GitHub Copilotのコードレビューは、もはや「補助AI」の枠に収まらなくなってきた。GitHubの公開情報では、レビュー機能が複数の独立したエージェントを前提に設計され、Lite、Balanced、Maxの各モードで異なるモデル構成を使い分ける仕組みが示されている。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup></p>
-<p>Liteでは4体のGPT-5.6 Luna reviewersを投票でまとめ、Balancedでは3体のGPT-6.1 Sol reviewersをGPT-6 Astraが集約する。さらにMaxでは、4体のGPT-6.1 Solに加えて2体のClaude Opus 5.5と2体のGPT-6 Astra reviewersを組み合わせ、GPT-6.1 Solが最終的な集約役を担う。つまりCopilotは、1つのモデルがすべてを見る設計ではなく、複数の視点を重ねて抜け漏れを減らす方向へ進んでいる。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup></p>
-<p>この変化の意味は大きい。コード生成の段階だけでなく、レビューという「品質の最後の砦」までAIが入ってくると、開発者ツールの価値は実装速度ではなく、検出精度や判断の安定性で測られるようになるからだ。今回の設計は、単体モデルの賢さを競うのではなく、役割分担したエージェント同士の相互補完でレビュー品質を上げる発想に近い。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup></p>
-<p>外部の反応も、この文脈を後押ししている。Precise Dailyの投稿では、GitHub Copilotが「multiple independent agents」を使ってコードレビューのバグ検出を改善したと紹介され、開発者向けAIツールの新機能として受け止められている。<sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup> また、GitHubはMicrosoft傘下のソフトウェア開発企業であり、Copilotの進化は同社の開発体験戦略の中心に位置づけやすい。<sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup></p>
-<p>開発者にとっての実務上のポイントは、Copilotを“コードを書く相棒”としてだけ見る時代が終わりつつあることだ。今後は、実装、レビュー、品質保証の各工程をまたいで複数のAIエージェントをどう編成するかが、チームの生産性を左右する。Claude Code、Cursor、LangChain系のエージェントフレームワークと同様に、GitHub Copilotもまた「どのAIが書くか」ではなく「どのAI群で運用するか」を問う段階へ進んでいる。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup></p></div>
+  <div class="article-body"><p>GitHub Copilotのコードレビュー機能は、単に“AIがコメントする”段階を超え、複数のAIエージェントを前提にしたレビュー運用へと寄ってきています。GitHubの説明では、独立した2つのレビューが同じコードを見ても、同じバグを拾う一方で別々の問題を見逃すことがあるため、見つかった指摘を統合して1つのレビューにまとめる設計が取られています<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup>。これは、AIを1体のアシスタントとして使うよりも、役割の異なる複数の視点を束ねて精度を上げる発想に近いものです。</p>
+<p>その方向性を支えるのが、レビューの強度を切り替えるLite、Balanced、Maxというエフォート体系です。公開情報によれば、2026年にはこの仕組みが段階的に整備され、8月7日に旧来のLow/Mediumのプレビュー表記がLite/Balancedへ一般提供とともに置き換わり、9月28日にはBalancedが既定のレビューエフォートになり、10月28日にはMaxが公開プレビューに加わりました。単なるUIの変更ではなく、レビューの深さやコスト感を開発チームが選べるようにした点が重要です。</p>
+<p>この変化は、GitHub Copilotが“コード補助ツール”から“開発運用の中核”へ近づいていることを示しています。レビューの精度向上だけでなく、重複指摘の削減や、チームごとの運用に応じた強度調整ができることで、Pull Requestの確認作業をAIに任せやすくなります<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup>。Claude CodeやCursor、LangChain系のエージェントフレームワークが開発の流れを変えているなかで、GitHubはレビューと運用の入口を押さえることで、AI開発基盤としての存在感を一段と強めていると言えます。</p></div>
 
   
   <div class="references">
@@ -46,17 +44,7 @@
       
       <li id="ref-1">
         <a href="https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review" target="_blank" rel="noopener noreferrer">More agents, fewer blind spots: Inside GitHub Copilot code review - The GitHub Blog</a>
-        <span class="ref-source">— GitHub Blog</span>
-      </li>
-      
-      <li id="ref-2">
-        <a href="https://www.instagram.com/p/DgaYBzKlMMb" target="_blank" rel="noopener noreferrer">Precis Daily | AI News on Instagram: &#34;GitHub Copilot now uses multiple independent agents to improve bug detection in code reviews. GitHub…&#34;</a>
-        <span class="ref-source">— Instagram / Precis Daily</span>
-      </li>
-      
-      <li id="ref-3">
-        <a href="https://tavily.com/knowledge/company/WGf4o1saQ1yD" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <span class="ref-source">— Tavily</span>
+        <span class="ref-source">— The GitHub Blog</span>
       </li>
       
     </ol>
