@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AWS・Azure・Google Cloudの2026年比較で、AI機能と運用差が導入判断の軸に | AI・クラウド ニュースダイジェスト</title>
+<link rel="icon" href="../static/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,700;125,800&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../static/style.css">
+<script data-goatcounter="https://shinmews.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body style="--cat-light:#3654D6;--cat-dark:#28409E;--hl:#3654D626">
+<header class="masthead">
+  <a class="back-link" href="../index.html">← ダイジェスト一覧へ</a>
+</header>
+
+<main class="article-container">
+  <div class="article-meta">
+    <span class="pill" style="background:#28409E"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18h9a4 4 0 0 0 .5-7.97A5.5 5.5 0 0 0 6 9.5 3.5 3.5 0 0 0 7 18Z"/><path d="M10 13.5h2M12 13.5v2"/></svg>クラウド</span>
+    <span class="article-date">2026-12-10</span>
+  </div>
+  <h1 class="article-title"><mark style="background:#3654D626">AWS</mark>・<mark style="background:#3654D626">Azure</mark>・Google Cloudの2026年比較で、AI機能と運用差が導入判断の軸に</h1>
+
+  <div class="three-block">
+    <div class="three-block-head">3行でわかる！今日のニュース</div>
+    <ul><li>AWSは<mark style="background:#3654D626">Bedrock</mark>軸でAI運用基盤を強化した。</li><li>Google Cloudと<mark style="background:#3654D626">Azure</mark>も防衛機能を前面に出した。</li><li>導入判断は性能より運用と統制で決まる。</li></ul>
+  </div>
+
+  <div class="summary-pair">
+    <p class="sum-ja">2026年のクラウド競争は、単なる機能数の勝負から「AIをどう安全に本番運用できるか」へと焦点が移っている。AWSはBedrock周辺を中心にエージェント基盤を磨き、Google CloudとMicrosoftも防衛・運用の自動化を前面に出している。一方で、AIユースケースの拡大に対して本番成功率が伸び悩む現実があり、導入判断はモデル性能だけでなく、認証・権限・上限制御・セキュリティ運用まで含めた総合力で決まりつつある。</p>
+    <p class="sum-en">In 2026, cloud competition is shifting from feature count to how safely AI can be operated in production. AWS is strengthening its agent stack around Bedrock, while Google Cloud and Microsoft emphasize automated defense and operations. With AI use cases growing faster than production success rates, buying decisions increasingly depend on the full operational stack, not model performance alone.</p>
+  </div>
+
+  <div class="article-body"><p>2026年のクラウド市場では、AWS・Azure・Google Cloudの比較軸が大きく変わっている。以前は「どのAIモデルを使えるか」「どの地域で使えるか」といった機能面が注目されがちだったが、いまはエージェントを本番でどう止めずに、どう守って動かすかが評価の中心になりつつある。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#3654D6">[1]</a></sup><sup class="cite"><a id="cite-3" href="#ref-3" style="color:#3654D6">[3]</a></sup></p>
+<p>AWSは、re:Invent 2026の周辺でAmazon Bedrock、Amazon Bedrock AgentCore、Agent Registry、AWS Greenlightなど、AI Agentを作るためのサービス群を打ち出した。さらに、外部のモデルプロバイダーへのアクセスをまとめて扱うAmazon Bedrock Gatewayをゲート付きプレビューとして公開し、OktaやMicrosoft Entra ID、IAMと組み合わせてユーザーやグループごとに使えるモデルや日・週・月単位の金額上限を設定できるようにしている。これは、AIを「導入したら終わり」ではなく、誰が何をどれだけ使えるかまで運用側で管理する発想が強まっていることを示す。<sup class="cite"><a id="cite-2" href="#ref-2" style="color:#3654D6">[2]</a></sup></p>
+<p>一方で、AIエージェントを実運用に乗せる難しさもはっきりしてきた。re:Invent 2026の総括では、1ステップあたり99.9%の精度でも、1,000ステップ回せば全体成功率は約35%まで下がるという指摘が紹介されている。さらに、Gartner調査ではAIのユースケースが約4倍に増えても、本番での成功率は横ばいだったという。つまり、AIの「できること」は増えても、長い業務フロー全体を安定運用する壁は依然高い。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#3654D6">[1]</a></sup></p>
+<p>この文脈で重要なのが、AWSのような基盤側の制御機能だ。モデル選択や認証連携だけでなく、利用量の上限設定、ユーザー単位の権限制御、外部モデルの集約管理を用意することは、PoCから本番へ進む際の事故を減らす現実的な手段になる。AIエージェントが「新しいスーパーユーザー」になるなら、人間向けに設計された従来の運用ルールをそのまま当てはめるだけでは足りない、という認識が3社共通の出発点になっている。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#3654D6">[1]</a></sup><sup class="cite"><a id="cite-2" href="#ref-2" style="color:#3654D6">[2]</a></sup><sup class="cite"><a id="cite-3" href="#ref-3" style="color:#3654D6">[3]</a></sup></p>
+<p>競争相手のAzureとGoogle Cloudも、AIをただ使えるようにするより、守りながら使う方向へ寄せている。TechTargetジャパンの記事では、AWS、Microsoft、Googleの3社が脅威の検知・対応を自動化するセキュリティ特化型AIエージェントや、企業が自社開発したAIエージェントを保護する新機能を相次いで発表したと伝えている。AI防御の波が広がるほど、差別化は「モデルの賢さ」よりも「統制のしやすさ」に移っていく。<sup class="cite"><a id="cite-3" href="#ref-3" style="color:#3654D6">[3]</a></sup></p>
+<p>こうした流れを踏まえると、2026年のクラウド選定は、単純な性能比較では決めにくい。AWSはエージェント基盤と利用統制の組み合わせで強みを出し、MicrosoftとGoogle Cloudも防御・監視・自動化の文脈で存在感を高めている。実務では、AI機能の豊富さに加えて、認証基盤との接続、権限分離、コスト上限、セキュリティ運用まで含めた「本番で回る設計」が導入判断の軸になるだろう。<sup class="cite"><a id="cite-2" href="#ref-2" style="color:#3654D6">[2]</a></sup><sup class="cite"><a id="cite-3" href="#ref-3" style="color:#3654D6">[3]</a></sup></p></div>
+
+  
+  <div class="references">
+    <div class="ref-head">▼ 関連リンク / References</div>
+    <ol>
+      
+      <li id="ref-1">
+        <a href="https://qiita.com/ReQ_HY/items/8246ff7f2e2388f942db" target="_blank" rel="noopener noreferrer">【AWS re:Invent 2026総括】攻撃は最短87秒、本番化は「推論の外側」で守る----現地レポート全23本で振り返る今年の核心 #Security - Qiita</a>
+        <span class="ref-source">— Qiita</span>
+      </li>
+      
+      <li id="ref-2">
+        <a href="https://aws.amazon.com/jp/blogs/news/aws-weekly-20261130-1" target="_blank" rel="noopener noreferrer">週刊生成AI with AWS – re:Invent 2026 特別号 part 1 | Amazon Web Services ブログ</a>
+        <span class="ref-source">— Amazon Web Services ブログ</span>
+      </li>
+      
+      <li id="ref-3">
+        <a href="https://techtarget.itmedia.co.jp/tt/article/2612/10/2000003882" target="_blank" rel="noopener noreferrer">AWS、Microsoft、Googleが競う「AIエージェント防衛」最前線、2027年のセキュリティ戦略：AI防御の波と、導入に慎重な企業の壁 - TechTargetジャパン</a>
+        <span class="ref-source">— TechTargetジャパン</span>
+      </li>
+      
+    </ol>
+  </div>
+  
+</main>
+
+<footer class="foot">本記事は複数の公開情報を基にAIが作成したオリジナルの日本語解説です。引用元の原文は上記リンクをご参照ください。</footer>
+</body>
+</html>
