@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AWS re:Invent 2026の発表まとめ：AIエージェントを“使う”段階から“守る”段階へ | AI・クラウド ニュースダイジェスト</title>
+<link rel="icon" href="../static/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,700;125,800&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../static/style.css">
+<script data-goatcounter="https://shinmews.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body style="--cat-light:#3654D6;--cat-dark:#28409E;--hl:#3654D626">
+<header class="masthead">
+  <a class="back-link" href="../index.html">← ダイジェスト一覧へ</a>
+</header>
+
+<main class="article-container">
+  <div class="article-meta">
+    <span class="pill" style="background:#28409E"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18h9a4 4 0 0 0 .5-7.97A5.5 5.5 0 0 0 6 9.5 3.5 3.5 0 0 0 7 18Z"/><path d="M10 13.5h2M12 13.5v2"/></svg>クラウド</span>
+    <span class="article-date">2026-12-11</span>
+  </div>
+  <h1 class="article-title"><mark style="background:#3654D626">AWS</mark> <mark style="background:#3654D626">re:Invent 2026</mark>の発表まとめ：<mark style="background:#3654D626">AIエージェント</mark>を“使う”段階から“守る”段階へ</h1>
+
+  <div class="three-block">
+    <div class="three-block-head">3行でわかる！今日のニュース</div>
+    <ul><li>AWSはAIエージェント前提の<mark style="background:#3654D626">守り</mark>を強化した。</li><li>エージェント専用IDで実行主体を識別できるようにした。</li><li><mark style="background:#3654D626">Continuum</mark>拡張で供給網・脅威・エージェントを守る。</li></ul>
+  </div>
+
+  <div class="summary-pair">
+    <p class="sum-ja">AWS re:Invent 2026では、AIエージェントを前提にしたクラウド運用へ軸足が大きく移った。注目は、エージェント専用IDや、ソフトウェア供給網・脅威・エージェント自体を守るContinuumの拡張で、AI活用の本番化に必要なガードレールが一気に揃い始めたことだ。</p>
+    <p class="sum-en">At AWS re:Invent 2026, AWS shifted its cloud strategy toward operating and securing AI agents. The key announcements included agent-specific identities and expanded Continuum protections, signaling that the guardrails needed for production AI are now becoming a core part of the platform.</p>
+  </div>
+
+  <div class="article-body"><p>AWS re:Invent 2026は、「AIをどう作るか」より「AIエージェントをどう本番で安全に動かすか」が主題だった。会場全体の空気感を振り返ると、今年はほぼ全編がAIエージェント中心だったという見立てもあり、クラウド基盤の焦点がモデル性能そのものから、運用・権限・監査へ移っていることが分かる<sup class="cite"><a id="cite-5" href="#ref-5" style="color:#3654D6">[5]</a></sup>。</p>
+<p>その背景にあるのが、AIエージェントの成功率の壁だ。1ステップごとの精度が高くても、処理が長くなれば全体成功率は急激に落ちる。つまり、PoCで見栄えがしても、本番の業務フローに入れると途端に不安定になりやすい<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#3654D6">[1]</a></sup>。この現実に対しAWSは、エージェントを“人間の代行者”として扱うのではなく、“新しいスーパーユーザー”としてインフラ側で統制する方向を明確にした<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#3654D6">[1]</a></sup><sup class="cite"><a id="cite-6" href="#ref-6" style="color:#3654D6">[6]</a></sup>。</p>
+<p>象徴的なのが、AIエージェントやワークロードごとに検証可能なIDを発行するIAMのプレビューだ。これまでは複数のエージェントが同じロールを使うと、誰が何を実行したのか切り分けづらかった。今回の機能では、権限の定義は既存のIAMロールに残しつつ、実行主体をIDで識別できるため、ポリシー条件キーやCloudTrailで追跡しやすくなる<sup class="cite"><a id="cite-3" href="#ref-3" style="color:#3654D6">[3]</a></sup><sup class="cite"><a id="cite-6" href="#ref-6" style="color:#3654D6">[6]</a></sup>。要するに、AIに“何をさせるか”だけでなく、“誰がやったことにするか”まで設計対象にしたわけだ<sup class="cite"><a id="cite-3" href="#ref-3" style="color:#3654D6">[3]</a></sup>。</p>
+<p>セキュリティ面では、AWS Continuumに3つの新機能が加わった点が大きい。software supply chain向けには悪意あるパッケージやMCPサーバーをビルド段階でブロックし、threats向けには本番環境での攻撃検知と対応を担い、agents向けには社内で動くAIエージェントそのものを見つけて保護する<sup class="cite"><a id="cite-2" href="#ref-2" style="color:#3654D6">[2]</a></sup>。従来のクラウド防御がアプリやインフラ中心だったのに対し、今回は“エージェント自体”を守るレイヤーが前面に出た格好だ<sup class="cite"><a id="cite-2" href="#ref-2" style="color:#3654D6">[2]</a></sup><sup class="cite"><a id="cite-4" href="#ref-4" style="color:#3654D6">[4]</a></sup>。</p>
+<p>この変化は、現場で語られるAI導入の実情ともつながる。華やかなAI像に対して、実運用では「人間前提のインフラ」がボトルネックになる、という指摘が現地レポートでも繰り返されている<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#3654D6">[1]</a></sup><sup class="cite"><a id="cite-4" href="#ref-4" style="color:#3654D6">[4]</a></sup>。承認を増やせば安全にはなるが、増やしすぎればエージェントを使う意味が薄れる。そこでAWSは、運用の都度人が介入するのではなく、ID、監査、脅威検知、供給網防御を組み合わせて“推論の外側”で安全性を担保する方向を選んだと読める<sup class="cite"><a id="cite-2" href="#ref-2" style="color:#3654D6">[2]</a></sup><sup class="cite"><a id="cite-3" href="#ref-3" style="color:#3654D6">[3]</a></sup><sup class="cite"><a id="cite-4" href="#ref-4" style="color:#3654D6">[4]</a></sup>。</p>
+<p>まとめると、re:Invent 2026のAWSは、AI機能を派手に増やすイベントというより、AIエージェントを企業システムに載せるための土台作りを進めたイベントだった。特に日本企業にとっては、AI活用をPoC止まりにせず本番へ進めるうえで、モデル選定以上にIAM、監査、供給網、防御の再設計が重要になることを示した点が大きい<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#3654D6">[1]</a></sup><sup class="cite"><a id="cite-3" href="#ref-3" style="color:#3654D6">[3]</a></sup><sup class="cite"><a id="cite-7" href="#ref-7" style="color:#3654D6">[7]</a></sup>。</p></div>
+
+  
+  <div class="references">
+    <div class="ref-head">▼ 関連リンク / References</div>
+    <ol>
+      
+      <li id="ref-1">
+        <a href="https://qiita.com/ReQ_HY/items/8246ff7f2e2388f942db" target="_blank" rel="noopener noreferrer">【AWS re:Invent 2026総括】攻撃は最短87秒、本番化は「推論の外側」で守る----現地レポート全23本で振り返る今年の核心 #Security - Qiita</a>
+        <span class="ref-source">— Qiita</span>
+      </li>
+      
+      <li id="ref-2">
+        <a href="https://aws.amazon.com/jp/blogs/news/aws-weekly-20261130-1" target="_blank" rel="noopener noreferrer">週刊生成AI with AWS – re:Invent 2026 特別号 part 1 | Amazon Web Services ブログ</a>
+        <span class="ref-source">— Amazon Web Services ブログ</span>
+      </li>
+      
+      <li id="ref-3">
+        <a href="https://aws.amazon.com/jp/blogs/news/aws-weekly-20261130-2" target="_blank" rel="noopener noreferrer">週刊AWS – re:Invent 2026 特別号 part 2 | Amazon Web Services ブログ</a>
+        <span class="ref-source">— Amazon Web Services ブログ</span>
+      </li>
+      
+      <li id="ref-4">
+        <a href="https://qiita.com/ReQ_HY/items/1dea47640fb15387fa50" target="_blank" rel="noopener noreferrer">【AWS re:Invent 2026参加レポート】攻撃を知って守りに活かす！AIエージェントの信頼境界をインフラとセキュリティの目線で読み解いてきた #Security - Qiita</a>
+        <span class="ref-source">— Qiita</span>
+      </li>
+      
+      <li id="ref-5">
+        <a href="https://www.watch.impress.co.jp/docs/series/nishida/2162317.html" target="_blank" rel="noopener noreferrer">AIエージェント時代もインフラの本命は「AWS」 CPU、セキュリティ、オープンモデル【西田宗千佳のイマトミライ】-Impress Watch</a>
+        <span class="ref-source">— Impress Watch</span>
+      </li>
+      
+      <li id="ref-6">
+        <a href="https://news.yahoo.co.jp/articles/f53c800febea7c3dd424c5847465827ad4ae2bac" target="_blank" rel="noopener noreferrer">AWSがAIエージェント専用のIDを発表、社員のログイン情報なしで業務を任せられる（Forbes JAPAN） - Yahoo!ニュース</a>
+        <span class="ref-source">— Yahoo!ニュース</span>
+      </li>
+      
+      <li id="ref-7">
+        <a href="https://newspicks.com/news/18085675" target="_blank" rel="noopener noreferrer">【クラウド最前線】AI活用「レベル1」からの脱出法が見えた</a>
+        <span class="ref-source">— NewsPicks</span>
+      </li>
+      
+    </ol>
+  </div>
+  
+</main>
+
+<footer class="foot">本記事は複数の公開情報を基にAIが作成したオリジナルの日本語解説です。引用元の原文は上記リンクをご参照ください。</footer>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>【AWS re:Invent 2026】実機で見えた“本当に効く”50更新と5注目機能 | AI・クラウド ニュースダイジェスト</title>
+<link rel="icon" href="../static/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,700;125,800&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../static/style.css">
+<script data-goatcounter="https://shinmews.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body style="--cat-light:#3654D6;--cat-dark:#28409E;--hl:#3654D626">
+<header class="masthead">
+  <a class="back-link" href="../index.html">← ダイジェスト一覧へ</a>
+</header>
+
+<main class="article-container">
+  <div class="article-meta">
+    <span class="pill" style="background:#28409E"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18h9a4 4 0 0 0 .5-7.97A5.5 5.5 0 0 0 6 9.5 3.5 3.5 0 0 0 7 18Z"/><path d="M10 13.5h2M12 13.5v2"/></svg>クラウド</span>
+    <span class="article-date">2026-12-11</span>
+  </div>
+  <h1 class="article-title">【AWS <mark style="background:#3654D626">re:Invent 2026</mark>】実機で見えた“本当に効く”50更新と5注目機能</h1>
+
+  <div class="three-block">
+    <div class="three-block-head">3行でわかる！今日のニュース</div>
+    <ul><li><mark style="background:#3654D626">re:Invent 2026</mark>は運用変更が先に効く。</li><li><mark style="background:#3654D626">Graviton5</mark>やS3新既定を東京で確認する。</li><li><mark style="background:#3654D626">WAF</mark>課金とLogs保持は要注意だ。</li></ul>
+  </div>
+
+  <div class="summary-pair">
+    <p class="sum-ja">re:Invent 2026では、派手な新製品だけでなく、運用・課金・表示名の変更まで含めて現場影響の大きいアップデートが目立った。とくに東京リージョンで先に効く変更として、Graviton5搭載インスタンス、S3のIntelligent-Tiering既定化、WAFの新課金、CloudWatch Logsの保持挙動などは、すぐに確認すべき論点だ。[1]</p>
+    <p class="sum-en">At re:Invent 2026, the most impactful changes were not only new products but also operational, pricing, and naming updates. In particular, Tokyo-first changes such as Graviton5 instances, S3 Intelligent-Tiering defaults, WAF pricing, and CloudWatch Logs retention behavior deserve immediate review.[1]</p>
+  </div>
+
+  <div class="article-body"><p>AWS re:Invent 2026の話題は、華やかな新機能よりも「いま使っている環境に静かに効く変更」に集約されつつある。東京現地の観点では、まず自動的に影響が出る項目を押さえるのが重要だ。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#3654D6">[1]</a></sup></p>
+<p>象徴的なのは、コンソール上のAmazon Q DeveloperがAWS assistantへ、Amazon QuickがAWS Quickへと名前を変えた点だ。機能そのものは変わらなくても、IAMや運用資料に残る“q”の痕跡はそのままという指摘からは、ブランド整理と実運用の差が見えてくる。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#3654D6">[1]</a></sup></p>
+<p>ストレージでは、S3のIntelligent-Tieringを「単一バケットの既定値」として設定できるようになった。ただし全体既定ではなく、既存オブジェクトを書き換えるものでもないため、導入効果は設定単位で管理する必要がある。見た目は小さくても、バケット設計の標準化には効きやすい変更だ。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#3654D6">[1]</a></sup></p>
+<p>計算資源では、Graviton5のT9gが東京に到着し、microとsmallが無料利用枠に入った点が注目だ。小さめの検証環境や学習用途では、まずこのサイズ帯で試す動きが増えそうだ。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#3654D6">[1]</a></sup></p>
+<p>一方で、見逃しやすいのが課金の変化だ。WAFは保護リソースなど複数の軸での課金に切り替わり、請求額の読み方が変わる可能性がある。さらにCloudWatch Logsでは、アカウントレベルの保持設定が追跡モードだとロググループ側の長い保持期間を上書きしてしまうため、監査ログの扱いには注意が必要だ。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#3654D6">[1]</a></sup></p>
+<p>今回のアップデート群をまとめると、re:Invent 2026は“AIの大見出し”だけでなく、既存インフラの課金・保管・命名を再設計するイベントでもあったと言える。実機検証の価値が出るのは、派手なデモよりも、こうした変更が本番運用にどう波及するかを確かめる場面だ。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#3654D6">[1]</a></sup></p></div>
+
+  
+  <div class="references">
+    <div class="ref-head">▼ 関連リンク / References</div>
+    <ol>
+      
+      <li id="ref-1">
+        <a href="https://xabcnews.com/reads/7f4f1db2-1276-43c6-9a44-470e4321ef17" target="_blank" rel="noopener noreferrer">re:Invent的主角是智能体，东京现场先改的却是这些 · 博文</a>
+        <span class="ref-source">— xabcnews.com</span>
+      </li>
+      
+    </ol>
+  </div>
+  
+</main>
+
+<footer class="foot">本記事は複数の公開情報を基にAIが作成したオリジナルの日本語解説です。引用元の原文は上記リンクをご参照ください。</footer>
+</body>
+</html>
