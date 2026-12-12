@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GitHub、Copilot Fusionを全プランで一般提供へ　作業ごとに最適モデルと手順を自動選択 | AI・クラウド ニュースダイジェスト</title>
+<link rel="icon" href="../static/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,700;125,800&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../static/style.css">
+<script data-goatcounter="https://shinmews.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body style="--cat-light:#8A3FE0;--cat-dark:#6B2EB0;--hl:#8A3FE026">
+<header class="masthead">
+  <a class="back-link" href="../index.html">← ダイジェスト一覧へ</a>
+</header>
+
+<main class="article-container">
+  <div class="article-meta">
+    <span class="pill" style="background:#6B2EB0"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></svg>AI開発ツール</span>
+    <span class="article-date">2026-12-12</span>
+  </div>
+  <h1 class="article-title">GitHub、<mark style="background:#8A3FE026">Copilot Fusion</mark>を<mark style="background:#8A3FE026">全プラン</mark>で一般提供へ　作業ごとに最適モデルと手順を自動選択</h1>
+
+  <div class="three-block">
+    <div class="three-block-head">3行でわかる！今日のニュース</div>
+    <ul><li><mark style="background:#8A3FE026">Copilot Fusion</mark>が全プランで一般提供に入った。</li><li>作業ごとにモデルと手順を<mark style="background:#8A3FE026">自動選択</mark>する。</li><li>ベンチマーク上位を掲げ、費用対効果も訴える。</li></ul>
+  </div>
+
+  <div class="summary-pair">
+    <p class="sum-ja">GitHubは、開発エージェント向けの新機能Copilot Fusionを一般提供に移行し、全Copilotプランで利用できるようにした。Fusionは、課題ごとにモデル、ワークフロー、推論の強さを自動で選び分けるのが特徴で、公開ベンチマークでは高い成績を主張している。競合のClaude CodeやCursor、LangChain系のエージェント設計にも影響しそうな、モデルルーティング重視の流れを強める動きだ。</p>
+    <p class="sum-en">GitHub has generally available Copilot Fusion across all Copilot plans. The tool automatically selects the model, workflow, and reasoning effort for each coding task, and GitHub says it posted strong benchmark results. The release underscores a broader shift toward model-routing and agent orchestration in developer tools.</p>
+  </div>
+
+  <div class="article-body"><p>GitHubはCopilot Fusionを一般提供へ切り替え、Copilotの全プランで使えるようにした。今回のポイントは、単なるコード生成機能の追加ではなく、タスクごとに「どのモデルを使うか」「どんな手順で進めるか」「どの程度深く考えるか」までを自動で振り分ける点にある。開発者が都度プロンプトやモデル選択を調整しなくても、エージェント側が最適化を担う設計だという<sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup><sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup>。</p>
+<p>GitHubの説明では、Copilot Fusionはエージェント型のコーディング作業において、モデル選択、ワークフロー、推論の強さを各ターンごとに決める。背景には研究プレビューとして進められていたProject HydraFusionがあり、そこで培った複数モデルのオーケストレーションと、Copilot側の自動モデル選択を組み合わせたものとされる<sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup><sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup>。開発者ツールの文脈では、これは「どのモデルが一番強いか」よりも、「状況に応じて複数モデルをどう使い分けるか」が競争軸になってきたことを示している。</p>
+<p>性能面では、GitHubはCopilot Fusion MaxがTerminal-Bench 4.1で71.2%の解決率を記録し、Claude CodeのOpus 5.5やFable 5.2を5.4ポイント上回ったと紹介している。さらに、評価にかかった費用は2,000ドルで、4,700ドルや16,500ドルと比べて低かったという<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup>。GitHub Blogでも、Copilot Fusionは「at one-third the cost」とうたわれており、性能だけでなくコスト効率も前面に出した発表になっている<sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup>。</p>
+<p>この動きは、Claude CodeやCursorのように個別の強いモデルや体験を前面に出すツール、あるいはLangChainのように複数のモデルやツールを束ねるフレームワークにとっても示唆が大きい。開発者は「どのモデルを使うか」を自分で選ぶより、目的に応じて最適経路を自動で組む製品を求め始めている。Copilot Fusionの一般提供は、その潮流をGitHubが本格的に取りに来たサインといえる<sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup><sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup>。</p></div>
+
+  
+  <div class="references">
+    <div class="ref-head">▼ 関連リンク / References</div>
+    <ol>
+      
+      <li id="ref-1">
+        <a href="https://mlq.ai/news/github-launches-copilot-fusion-topping-coding-agent-benchmarks-at-a-third-of-claude-codes-cost" target="_blank" rel="noopener noreferrer">GitHub launches Copilot Fusion, claiming top coding-agent benchmark scores</a>
+        <span class="ref-source">— mlq.ai</span>
+      </li>
+      
+      <li id="ref-2">
+        <a href="https://www.codesprintconsulting.com/blog/copilot-fusion" target="_blank" rel="noopener noreferrer">Copilot Fusion: GitHub&#39;s Model Router Tops Coding Agents</a>
+        <span class="ref-source">— CodeSprint Consulting</span>
+      </li>
+      
+      <li id="ref-3">
+        <a href="https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost" target="_blank" rel="noopener noreferrer">Copilot Fusion: #1 among coding agents, at one-third the cost - The GitHub Blog</a>
+        <span class="ref-source">— GitHub Blog</span>
+      </li>
+      
+    </ol>
+  </div>
+  
+</main>
+
+<footer class="foot">本記事は複数の公開情報を基にAIが作成したオリジナルの日本語解説です。引用元の原文は上記リンクをご参照ください。</footer>
+</body>
+</html>

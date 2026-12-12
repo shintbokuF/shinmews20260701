@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>GitHub、Copilot Fusionを一般公開　コーディングエージェントの性能とコストで攻勢 | AI・クラウド ニュースダイジェスト</title>
+<title>Claude Code・Cursor・Copilotで秘密情報漏えい対策が標準化、開発AIのガードレール競争が加速 | AI・クラウド ニュースダイジェスト</title>
 <link rel="icon" href="../static/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,25 +19,25 @@
 <main class="article-container">
   <div class="article-meta">
     <span class="pill" style="background:#6B2EB0"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></svg>AI開発ツール</span>
-    <span class="article-date">2026-12-11</span>
+    <span class="article-date">2026-12-12</span>
   </div>
-  <h1 class="article-title">GitHub、<mark style="background:#8A3FE026">Copilot Fusion</mark>を一般公開　コーディングエージェントの性能とコストで攻勢</h1>
+  <h1 class="article-title"><mark style="background:#8A3FE026">Claude Code</mark>・<mark style="background:#8A3FE026">Cursor</mark>・<mark style="background:#8A3FE026">Copilot</mark>で秘密情報漏えい対策が標準化、開発AIのガードレール競争が加速</h1>
 
   <div class="three-block">
     <div class="three-block-head">3行でわかる！今日のニュース</div>
-    <ul><li>Copilot <mark style="background:#8A3FE026">Fusion</mark>が一般公開され、使い勝手を広げた。</li><li>AIエージェントの順位で上位を獲得した。</li><li>競合比で約3分の1のコストを掲げた。</li></ul>
+    <ul><li>PR前検査で秘密情報の漏えいを防ぐ動きが広がった。</li><li><mark style="background:#8A3FE026">Claude Code</mark>級の開発AI運用でガードレールが標準化した。</li><li><mark style="background:#8A3FE026">Copilot</mark>やCursorでも安全設計が競争軸になった。</li></ul>
   </div>
 
   <div class="summary-pair">
-    <p class="sum-ja">GitHubはCopilot Fusionを一般公開し、複数モデルを使い分けるエージェント型の開発体験を前面に押し出した。公開情報では、Artificial AnalysisのCoding Agent Indexで上位に立ち、競合比で約3分の1、最大67%低いタスク単価をうたっている。[1][2][4]</p>
-    <p class="sum-en">GitHub made Copilot Fusion generally available and positioned it as a multi-model agentic coding tool. Public claims say it ranks highly on the Artificial Analysis Coding Agent Index while cutting per-task cost to about one-third, or up to 67% less than competitors.[1][2][4]</p>
+    <p class="sum-ja">AIコーディング支援の現場で、秘密情報の漏えいを防ぐ仕組みが“後付け”から“標準機能化”へ移りつつあります。PR送信前に漏えいしたシークレットや危険な変更を検査する新機能や、開発者向けAIツールを安全に回すための実運用パターンが相次ぎ、Claude Code、Cursor、GitHub Copilot、LangChain系のエージェント運用でもガードレール整備が競争軸になっています。</p>
+    <p class="sum-en">Secret-leak prevention is shifting from an afterthought to a standard part of AI-assisted coding workflows. New pre-PR scanning and safer production patterns show that guardrails are becoming a key competitive axis for tools like Claude Code, Cursor, GitHub Copilot, and LangChain-based agent stacks.</p>
   </div>
 
-  <div class="article-body"><p>GitHubがCopilot Fusionを一般公開し、AI開発ツール競争の次の焦点を「単体モデルの賢さ」から「どのモデルを、どの流れで、どれだけ深く使うか」へと押し広げました。GitHubの説明では、Copilot Fusionはエージェント型のコード作業において、モデル選択、ワークフロー、推論の強さを各ターンで切り替える設計で、これを通じて高い評価を得たとしています<sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup>。</p>
-<p>注目点は、単なる新機能追加ではなく、開発者向けエージェントの「運用最適化」を製品の中心に置いたことです。公開情報によると、Copilot Fusionは2026年12月7日に全Copilotプラン向けへ一般提供され、GitHub内ではProject HydraFusionとして育てられてきたマルチモデル構成が本番投入された形です<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup>。GitHub側は、タスクごとのコストを競合より抑えながら高い品質を出せると訴求しています<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-5" href="#ref-5" style="color:#8A3FE0">[5]</a></sup>。</p>
-<p>性能面では、Copilot Fusion MaxがArtificial AnalysisのCoding Agent Indexで首位を獲得したという主張が複数ソースで確認できます。<sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup><sup class="cite"><a id="cite-5" href="#ref-5" style="color:#8A3FE0">[5]</a></sup> さらにGitHubの発信や関連報道では、Terminal-Bench 4.1でも1位を取ったとされ、エージェント用途のベンチマークで存在感を示しました<sup class="cite"><a id="cite-4" href="#ref-4" style="color:#8A3FE0">[4]</a></sup>。こうした結果は、Claude CodeやCursorのように「どのAIを使うか」だけでなく、「推論量とモデル選択をどう最適化するか」が差別化要因になっていることを示しています<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup><sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup>。</p>
-<p>コスト訴求も強烈です。公開情報の抜粋では、Copilot Fusion Maxは1タスクあたり4.13ドルで、Claude側の12.61ドルと比べて安いとされ、別の表現では競合比で約67%のコスト削減、あるいは約3分の1のコストだと説明されています<sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup><sup class="cite"><a id="cite-5" href="#ref-5" style="color:#8A3FE0">[5]</a></sup>。もちろん、こうした数値はGitHub自身の評価軸とベンチマーク条件に依存するため、そのまま全用途へ一般化はできません。それでも、開発者向けAIの比較軸が「最高性能」だけではなく「性能あたりの原価」へ移ってきたことは明確です<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup><sup class="cite"><a id="cite-5" href="#ref-5" style="color:#8A3FE0">[5]</a></sup>。</p>
-<p>総じてCopilot Fusionは、GitHub Copilotを単なる補完AIから、複数モデルを束ねる開発エージェント基盤へ引き上げる一手と言えます。Claude Code、Cursor、LangChain系の開発者ツールやagentフレームワークとの競争は、モデルの優劣だけでなく、コスト制御、推論の自動配分、ワークフロー制御まで含めた総合戦になってきました。今回の発表は、その競争軸をGitHubが自分たちの土俵に引き寄せようとする動きとして読むのが自然です。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup><sup class="cite"><a id="cite-4" href="#ref-4" style="color:#8A3FE0">[4]</a></sup></p></div>
+  <div class="article-body"><p>AIコーディング支援の競争は、単なる“書ける速さ”から、“どれだけ安全に使えるか”へ明確に重心が移っています。今回のニュースで象徴的なのは、PRを開く前に変更内容をスキャンし、漏えいした秘密情報やリスクの高いコードを検査する「PR Gatekeeper」のような仕組みが登場したことです。リリース説明では、秘密情報を見つけた場合にそれを隠す趣旨が示されており、開発AIの出力をそのまま流し込むのではなく、最後に安全確認を挟む流れが定着しつつあることが分かります<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup>。</p>
+<p>この流れは、Claude CodeのようなCLI型の開発AIや、Cursorのようなエディタ統合型の支援、GitHub Copilotのような大規模利用が進むツール群に共通しています。どれもコード生成や修正提案の速度を上げられる一方で、開発者が気づかないまま認証情報や機密断片を含めてしまうリスクを抱えます。そのため、エージェントがコードを書く段階だけでなく、PR作成前・レビュー前・実行前にチェックポイントを置く設計が、実務上の必須条件になってきました<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup>。</p>
+<p>さらに、開発者向けツールをDockerのような隔離環境で動かし、コンテナをサンドボックスとして使う運用パターンも見えてきます。検索結果には、Claude Code、Codex、Gemini、Grok、KimiといったCLIをDocker内で高速に動かし、コンテナをサンドボックス、マウントを契約、アイデンティティを起動フラグとして扱うという考え方が示されていました<sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup>。これは、AIエージェントに何を見せ、何を触らせるかを明文化しないと、便利さの裏で情報漏えいが起きやすいことの裏返しです。LangChainのようなエージェントフレームワークでも、ツール呼び出しや外部接続を伴う以上、同じく境界設計が重要になります。</p>
+<p>加えて、GitHub自身が大規模な開発プラットフォームとして位置づけられていることを踏まえると、Copilotを含む開発AIの安全機能は、個別機能の追加ではなく“プラットフォーム標準”へと向かうのが自然です<sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup>。つまり、秘密情報検出、危険コードの判定、サンドボックス実行、権限制御といった要素が、もはやオプションではなく基本装備になりつつあるということです。</p>
+<p>今回のポイントは、AIがコードを書く能力そのものではなく、その周辺に置かれるガードレールが差別化要因になっていることです。今後は、Claude CodeやCursor、GitHub Copilotの比較でも、生成品質だけでなく、PR前スキャンや隔離実行、情報マスキングの標準搭載度が評価軸になっていくでしょう。開発AIは“速い助手”から“安全に使える共同作業者”へ、段階を上げています。</p></div>
 
   
   <div class="references">
@@ -45,28 +45,18 @@
     <ol>
       
       <li id="ref-1">
-        <a href="https://mlq.ai/news/github-launches-copilot-fusion-topping-coding-agent-benchmarks-at-a-third-of-claude-codes-cost" target="_blank" rel="noopener noreferrer">GitHub launches Copilot Fusion, claiming top coding-agent benchmark scores</a>
-        <span class="ref-source">— mlq.ai</span>
+        <a href="https://www.facebook.com/groups/100597437169/posts/10165053658777170" target="_blank" rel="noopener noreferrer">Zaheer Babar on Facebook: New release: PR Gatekeeper, a free skill for AI coding agents.</a>
+        <span class="ref-source">— Facebook</span>
       </li>
       
       <li id="ref-2">
-        <a href="https://www.unite.ai/githubs-copilot-fusion-max-leads-coding-agent-index-at-lower-cost" target="_blank" rel="noopener noreferrer">GitHub’s Copilot Fusion Max Leads Coding Agent Index at Lower Cost – Unite.AI</a>
-        <span class="ref-source">— Unite.AI</span>
+        <a href="https://github.com/topics/kimi-code?l=shell" target="_blank" rel="noopener noreferrer">kimi-code · GitHub Topics · GitHub</a>
+        <span class="ref-source">— GitHub</span>
       </li>
       
       <li id="ref-3">
-        <a href="https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost" target="_blank" rel="noopener noreferrer">Copilot Fusion: #1 among coding agents, at one-third the cost - The GitHub Blog</a>
-        <span class="ref-source">— GitHub Blog</span>
-      </li>
-      
-      <li id="ref-4">
-        <a href="https://x.com/github/status/2128918241187934511" target="_blank" rel="noopener noreferrer">GitHub on X: &#34;ICYMI: Copilot Fusion #1 on Terminal-Bench 4.1, Azure DevOps integration in the Copilot app, new mod…&#34;</a>
-        <span class="ref-source">— X (GitHub)</span>
-      </li>
-      
-      <li id="ref-5">
-        <a href="https://www.linkedin.com/posts/satyanadella_copilot-fusion-is-now-1-on-the-artificial-activity-7534681371081027584-Hnrc" target="_blank" rel="noopener noreferrer">Copilot Fusion is now #1 on the Artificial Analysis Agent Index, delivering the highest quality of any coding agent tested, at up to 67% lower cost per task. | Satya Nadella | 121 comments</a>
-        <span class="ref-source">— LinkedIn</span>
+        <a href="https://tavily.com/knowledge/company/WGf4o1saQ1yD" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <span class="ref-source">— Tavily</span>
       </li>
       
     </ol>
