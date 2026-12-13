@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AWS re:Invent 2026の発表まとめ：AIエージェントを“使う”段階から“守る”段階へ | AI・クラウド ニュースダイジェスト</title>
+<link rel="icon" href="../static/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,700;125,800&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../static/style.css">
+<script data-goatcounter="https://shinmews.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body style="--cat-light:#3654D6;--cat-dark:#28409E;--hl:#3654D626">
+<header class="masthead">
+  <a class="back-link" href="../index.html">← ダイジェスト一覧へ</a>
+</header>
+
+<main class="article-container">
+  <div class="article-meta">
+    <span class="pill" style="background:#28409E"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18h9a4 4 0 0 0 .5-7.97A5.5 5.5 0 0 0 6 9.5 3.5 3.5 0 0 0 7 18Z"/><path d="M10 13.5h2M12 13.5v2"/></svg>クラウド</span>
+    <span class="article-date">2026-12-13</span>
+  </div>
+  <h1 class="article-title">AWS re:Invent 2026の発表まとめ：AIエージェントを“使う”段階から“守る”段階へ</h1>
+
+  <div class="three-block">
+    <div class="three-block-head">3行でわかる！今日のニュース</div>
+    <ul><li>AWSは<mark style="background:#3654D626">AIエージェント</mark>の統制を前面に出した。</li><li><mark style="background:#3654D626">Bedrock Gateway</mark>で利用と支出を可視化する。</li><li><mark style="background:#3654D626">AgentCore</mark>とStrands Boxで実運用の守りを固める。</li></ul>
+  </div>
+
+  <div class="summary-pair">
+    <p class="sum-ja">AWS re:Invent 2026では、AIエージェントの開発機能だけでなく、ガバナンス、セキュリティ、コスト統制までを一体で整える流れが鮮明になった。Bedrock GatewayやSmart Routing、AgentCore、Strands Boxなどは、エージェント活用を“本番運用”に持ち込むための土台として位置づけられる。</p>
+    <p class="sum-en">At AWS re:Invent 2026, AWS made it clear that the focus has shifted from building AI agents to governing, securing, and operating them at scale. Announcements such as Bedrock Gateway, Smart Routing, AgentCore, and Strands Box point to a production-ready foundation for enterprise agentic AI.</p>
+  </div>
+
+  <div class="article-body"><p>AWS re:Invent 2026の中心テーマは、AIエージェントを「作る」ことから「安全に使い続ける」ことへと明確に移っていた。InfoQは、Matt Garman CEOの基調講演がAIエージェントと、それを動かすためのインフラに焦点を当てたと伝えている<sup class="cite"><a id="cite-2" href="#ref-2" style="color:#3654D6">[2]</a></sup>。Svitla Systemsも、今年は企業が“可能性を探る”段階よりも、“安全に使う”段階を重視していたと要約しており、会場全体の空気感を裏づける<sup class="cite"><a id="cite-3" href="#ref-3" style="color:#3654D6">[3]</a></sup>。</p>
+<p>その象徴が、Amazon Bedrock GatewayとSmart Routingだ。LinkedIn上のまとめによれば、Bedrock Gatewayは管理されたモデルゲートウェイとして、各リクエストをIDプロバイダー経由のユーザーやアプリケーションにひもづけ、AI利用を統制しやすくする<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#3654D6">[1]</a></sup>。同じくSmart Routingは、単にモデルを選ぶ話ではなく、どのリクエストをどこへ流すかを制御しながら、コストや運用負荷を見据えるための仕組みとして読める<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#3654D6">[1]</a></sup>。要するに、AWSは「AIを使える」だけでなく、「誰が、何を、いくらで使ったか」を追える世界を前面に出してきた。</p>
+<p>この流れは、エージェントの実行基盤にも及ぶ。InfoQは、AWSがアクセスする業務データ、モデル選択、そしてエージェントの開発・運用の各段階を支えるサービスを発表したと報じている<sup class="cite"><a id="cite-2" href="#ref-2" style="color:#3654D6">[2]</a></sup>。さらにAWS公式ブログでは、Strands BoxがLinux向けに提供され、Amazon Bedrock AgentCore runtimeやAmazon EKSなどで、レイヤー化されたポリシー管理付きの分離実行を実現する方向性が示されている<sup class="cite"><a id="cite-6" href="#ref-6" style="color:#3654D6">[6]</a></sup>。これは、エージェントに広い権限を与えすぎないための“隔離”を、設計の初期段階から組み込む発想だ。</p>
+<p>実装事例としては、JamfがAmazon Bedrock AgentCoreでエージェント型AIアシスタントを構築した事例が紹介されている。AWSブログでは、ツールが顧客のJamf APIにユーザー自身のセッションと権限で読み取り専用アクセスを行う流れが示され、権限の最小化が運用設計の要であることが分かる<sup class="cite"><a id="cite-7" href="#ref-7" style="color:#3654D6">[7]</a></sup>。エージェントは強力だが、だからこそ「何でもできる」より「必要なことだけできる」が重要になる。</p>
+<p>一方で、守るべき対象が増えれば、脅威も増える。Avasantは、AWSのMadPot脅威情報をもとに、AIシステムの既知脆弱性を狙う試みが2026年Q1からQ3にかけて約800%増えたと指摘している<sup class="cite"><a id="cite-4" href="#ref-4" style="color:#3654D6">[4]</a></sup>。他の技術領域の80%増と比べても突出しており、AIの攻撃面が急拡大していることを示す。Coresight Researchも、今回のre:Inventがエージェント・ガバナンスやサイバーセキュリティを中心論点の一つに据えたと整理しており、業界全体が“守りの整備”を急いでいることがうかがえる<sup class="cite"><a id="cite-5" href="#ref-5" style="color:#3654D6">[5]</a></sup>。</p>
+<p>総じてAWS re:Invent 2026は、AIエージェントをプロダクションで回すための条件が、モデル性能だけではなく、ID連携、支出管理、隔離実行、権限制御、脅威対策にあることを示した年だった<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#3654D6">[1]</a></sup><sup class="cite"><a id="cite-2" href="#ref-2" style="color:#3654D6">[2]</a></sup><sup class="cite"><a id="cite-4" href="#ref-4" style="color:#3654D6">[4]</a></sup><sup class="cite"><a id="cite-5" href="#ref-5" style="color:#3654D6">[5]</a></sup><sup class="cite"><a id="cite-6" href="#ref-6" style="color:#3654D6">[6]</a></sup><sup class="cite"><a id="cite-7" href="#ref-7" style="color:#3654D6">[7]</a></sup>。エージェント活用の競争は、もはや「賢さ」だけでは決まらない。どれだけ安全に、どれだけ統制して、どれだけ継続運用できるかが、次の差になる。</p></div>
+
+  
+  <div class="references">
+    <div class="ref-head">▼ 関連リンク / References</div>
+    <ol>
+      
+      <li id="ref-1">
+        <a href="https://www.linkedin.com/pulse/aws-reinvent-2026-top-announcements-takeaways-ran-isenberg-psvmf" target="_blank" rel="noopener noreferrer">AWS re:Invent 2026: Top Announcements and Takeaways</a>
+        <span class="ref-source">— LinkedIn</span>
+      </li>
+      
+      <li id="ref-2">
+        <a href="https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights" target="_blank" rel="noopener noreferrer">AWS re:Invent 2026: AI Agents, Infrastructure and Databases Among the Highlights - InfoQ</a>
+        <span class="ref-source">— InfoQ</span>
+      </li>
+      
+      <li id="ref-3">
+        <a href="https://www.facebook.com/SvitlaSystems/posts/ai-agents-led-the-agenda-at-aws-reinvent-2026-but-this-year-businesses-focused-e/1798210472305933" target="_blank" rel="noopener noreferrer">Svitla Systems on Facebook</a>
+        <span class="ref-source">— Facebook</span>
+      </li>
+      
+      <li id="ref-4">
+        <a href="https://avasant.com/report/aws-reinvent-2026-building-ai-stack-and-rewiring-for-the-agent-economy" target="_blank" rel="noopener noreferrer">AWS re:Invent 2026: Building AI Stack and Rewiring for the Agent Economy - Avasant</a>
+        <span class="ref-source">— Avasant</span>
+      </li>
+      
+      <li id="ref-5">
+        <a href="https://coresight.com/research/takeaways-from-the-2026-aws-reinvent-conference-guardrails-for-putting-ai-agents-to-work-and-tools-for-keeping-them-secure" target="_blank" rel="noopener noreferrer">AWS re:Invent 2026 Research Report: Governing AI Agents | Coresight Research</a>
+        <span class="ref-source">— Coresight Research</span>
+      </li>
+      
+      <li id="ref-6">
+        <a href="https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime" target="_blank" rel="noopener noreferrer">Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime | Artificial Intelligence</a>
+        <span class="ref-source">— AWS</span>
+      </li>
+      
+      <li id="ref-7">
+        <a href="https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore" target="_blank" rel="noopener noreferrer">How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore | Artificial Intelligence</a>
+        <span class="ref-source">— AWS</span>
+      </li>
+      
+    </ol>
+  </div>
+  
+</main>
+
+<footer class="foot">本記事は複数の公開情報を基にAIが作成したオリジナルの日本語解説です。引用元の原文は上記リンクをご参照ください。</footer>
+</body>
+</html>
