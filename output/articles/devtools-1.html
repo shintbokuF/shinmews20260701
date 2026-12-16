@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>GitHub Copilot FusionがGA、Claude Codeに迫る“モデル自動選択”時代 | AI・クラウド ニュースダイジェスト</title>
+<title>GitHub Copilot Fusionの活用事例と制御機能の拡張が進む開発AI競争 | AI・クラウド ニュースダイジェスト</title>
 <link rel="icon" href="../static/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,24 +19,27 @@
 <main class="article-container">
   <div class="article-meta">
     <span class="pill" style="background:#6B2EB0"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></svg>AI開発ツール</span>
-    <span class="article-date">2026-12-14</span>
+    <span class="article-date">2026-12-16</span>
   </div>
-  <h1 class="article-title">GitHub <mark style="background:#8A3FE026">Copilot Fusion</mark>がGA、<mark style="background:#8A3FE026">Claude Code</mark>に迫る“モデル自動選択”時代</h1>
+  <h1 class="article-title">GitHub <mark style="background:#8A3FE026">Copilot Fusion</mark>の活用事例と制御機能の拡張が進む開発AI競争</h1>
 
   <div class="three-block">
     <div class="three-block-head">3行でわかる！今日のニュース</div>
-    <ul><li>Copilot FusionがGAし、モデル選択が自動化した。</li><li>Fusion Maxは<mark style="background:#8A3FE026">Claude Code</mark>超えの成績を示した。</li><li><mark style="background:#8A3FE026">長期メモリ</mark>共有はまだ開発者ツールの課題だ。</li></ul>
+    <ul><li><mark style="background:#8A3FE026">Copilot Fusion</mark>が実行経路を自動選択する</li><li><mark style="background:#8A3FE026">Decision Models</mark>がCLI自動化へ広がる</li><li>権限制御が厳格化し安全性を高める</li></ul>
   </div>
 
   <div class="summary-pair">
-    <p class="sum-ja">GitHub Copilotの新機能「Fusion」が一般提供となり、開発者ツールは“単一モデルを固定して使う”時代から、タスクごとに最適なモデルを選ぶ時代へ移りつつあります。公開情報では、Fusion Maxがコーディングエージェントのベンチマークで首位に立ち、Claude Codeより低コストで高い実力を示したとされています[1][3][5]。一方で、長期メモリの共有やエージェント間の引き継ぎはなお課題で、周辺エコシステムの整備余地も見えます[6]。</p>
-    <p class="sum-en">GitHub Copilot Fusion has gone GA, signaling a shift from single-model coding assistants to systems that choose the best model per turn. Reported benchmark claims suggest Fusion Max tops coding-agent rankings at lower cost than Claude Code, while long-term memory and cross-tool handoff remain open problems.</p>
+    <p class="sum-ja">GitHub Copilotは、単一モデルを選ぶ時代から、用途ごとに最適な実行経路を自動で切り替える「Copilot Fusion」へと進化しつつある。公開プレビューでは、SDKやヘッドレスCLI向けのDecision Modelsも前面に出てきた。一方で、CLIの権限モデルは「より厳しく、より賢く」なり、開発AI競争の焦点が性能だけでなく制御性と安全性に移っている。</p>
+    <p class="sum-en">GitHub Copilot is moving from manual model selection to Copilot Fusion, which routes each prompt through the best execution pattern. Public preview also brings Decision Models for SDK and headless CLI automation. At the same time, CLI permissions are becoming stricter and smarter, shifting the competition in developer AI toward control and safety as well as raw capability.</p>
   </div>
 
-  <div class="article-body"><p>GitHubのCopilotが、開発者向けAIツールの競争軸をひとつずらしました。今回の焦点は、特定の単一モデルを固定で使うのではなく、実行のたびに最適なモデルを選ぶという発想です。検索結果では、Copilot Fusionが全Copilotプランで一般提供になったとされ、Three effort levels を持つことも示されています<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup>。これは、速度・品質・コストのバランスをタスクごとに切り替える方向へ、製品設計が進んでいることを意味します。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup></p>
-<p>注目すべきは、性能だけでなく費用対効果です。複数の投稿や記事では、Fusion MaxがArtificial Analysisのコーディングエージェント指標で1位になったとされ、Claude CodeのOpus 5.5運用よりもタスクあたりのコストが大幅に低いとまとめられています<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup><sup class="cite"><a id="cite-5" href="#ref-5" style="color:#8A3FE0">[5]</a></sup>。別の解説では、Fusion Maxが順位1位・スコア60で、過去にはClaude Codeに数ポイント差で迫っていた経緯も語られています<sup class="cite"><a id="cite-4" href="#ref-4" style="color:#8A3FE0">[4]</a></sup>。つまり、今回の話題は「最強モデルを積んだか」ではなく、「十分に強いモデルを、より安く、より柔軟に使えるか」に移っているわけです。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup><sup class="cite"><a id="cite-4" href="#ref-4" style="color:#8A3FE0">[4]</a></sup><sup class="cite"><a id="cite-5" href="#ref-5" style="color:#8A3FE0">[5]</a></sup></p>
-<p>この変化は、Claude CodeやCursor、LangChainのような開発者ツール全般にも波及します。ユーザーが気にするのは、単純なベンチマーク順位だけではありません。実際の作業では、編集、テスト、修正、レビューをまたいで文脈を保てるか、どのモデルに切り替わっても安定して使えるかが重要です。関連するGitHubリポジトリの説明でも、Claude Codeは自身のメモを取り、Cursorも何かしら覚えるが、その情報は一台の端末や一つのエージェントに閉じやすいと指摘されており、ツールをまたぐ引き継ぎの難しさが浮かび上がります<sup class="cite"><a id="cite-6" href="#ref-6" style="color:#8A3FE0">[6]</a></sup>。</p>
-<p>今回のCopilot Fusion GAは、単なる機能追加というより、AI開発ツールの設計思想の転換点として見るべきです。エージェントはもはや「ひとつの賢いモデル」ではなく、複数モデルを束ね、努力レベルを切り替え、コストを最適化するオーケストレーターへ近づいています。その一方で、長期メモリやツール間の継続性はまだ断片的で、ここをどう埋めるかが次の競争領域になりそうです<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-6" href="#ref-6" style="color:#8A3FE0">[6]</a></sup>。</p></div>
+  <div class="article-body"><p>GitHub Copilotをめぐる開発AI競争は、単に「どのモデルが賢いか」を比べる段階から、「どの工程をどのモデルに任せ、どう安全に制御するか」を競う段階へ移っている。Microsoft 365 Developer Blogは、Copilot Fusionを単一モデルではなく、プロンプトごとに実行パターンを選ぶランタイムのルーター兼オーケストレーターと説明している。つまり、ユーザーが毎回モデル名を指定するのではなく、処理内容に応じて単一モデル、強いモデルへのエスカレーション、複数モデルでのレビューといった経路を自動で切り替える発想だ <sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup>。</p>
+<p>この動きは、従来の「モデル選択」から「作業選択」への転換とみるとわかりやすい。Facebook上の投稿抜粋でも、Copilot Fusionは2026年10月28日にGAとなり、利用者はモデルではなく「effort level」を選ぶ形に変わったとされている <sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup>。一般利用の観点では、モデル差分を細かく意識せずとも、標準的な作業は軽い経路で、難しい作業はより強い経路で処理する設計が前面に出たことになる <sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup>。</p>
+<p>さらに、公開プレビューに入ったDecision Modelsは、SDKやヘッドレスCLIの自動化を見据えた拡張として位置づけられている。WindowsForumのまとめでは、`microsoft-decision-1-1` と `gpt-6-luna-decisions` という名前付き候補が紹介されており、少なくともGitHub Copilotの周辺では、用途別・実行形態別に制御を細分化する方向が進んでいることがうかがえる <sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup>。ここで重要なのは、AIの出力品質だけでなく、どのツールから、どの権限で、どの自動化レベルで動かすかが製品差になっている点だ <sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup>。</p>
+<p>その一方で、AIエージェントが実際にコードやCLIを触るほど、権限管理は避けて通れない。DEV CommunityのCopilot CLI週次まとめは、ここ数リリースで「エージェントができること」と「何度も確認せずに安全にできること」の差を埋めてきたとし、権限が「より厳しく、より賢く」なっていると述べている <sup class="cite"><a id="cite-4" href="#ref-4" style="color:#8A3FE0">[4]</a></sup>。これは、開発AIが“強い”だけでは不十分で、誤操作や暴走を防ぎながら自律度を上げる設計が求められていることを示す <sup class="cite"><a id="cite-4" href="#ref-4" style="color:#8A3FE0">[4]</a></sup>。</p>
+<p>また、Instagramの抜粋では、CopilotがChat、Cowork、Code、Autopilotを含む「one workspace」とされ、Model Auto-Routingによってタスクごとに最適なモデルを選びつつ、エージェントはローカルで動き続けると紹介されている <sup class="cite"><a id="cite-5" href="#ref-5" style="color:#8A3FE0">[5]</a></sup>。細部はソースごとに表現が異なるが、共通するのは、開発AIが単体のチャット機能から、ワークスペース全体をまたぐ実行基盤へ広がっているという点だ <sup class="cite"><a id="cite-5" href="#ref-5" style="color:#8A3FE0">[5]</a></sup>。</p>
+<p>総合すると、GitHub Copilotの新しい競争軸は三つある。第一に、Copilot Fusionのようなルーティングで、要求に応じてモデルや処理経路を自動最適化すること <sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup>。第二に、Decision Modelsのように、SDKやヘッドレスCLIまで含めた自動化の制御を広げること <sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup>。第三に、Copilot CLIで進む権限モデルの強化のように、AIがより自律的に動いても事故を起こしにくい安全設計を積み上げることだ <sup class="cite"><a id="cite-4" href="#ref-4" style="color:#8A3FE0">[4]</a></sup>。</p>
+<p>Claude CodeやCursor、LangChainのような開発者向けAIツールやエージェントフレームワークも、今後はモデル性能の比較だけでは差別化しにくくなる。実運用では、どの場面で判断を委ね、どの場面で人間が止めるか、どこまでローカルで閉じるか、どこで外部の強いモデルに逃がすかといった制御の精密さが評価軸になる。GitHub Copilotの動きは、開発AI市場全体が「賢さの競争」から「賢さを安全に配る競争」へ移っていることを示している <sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup><sup class="cite"><a id="cite-4" href="#ref-4" style="color:#8A3FE0">[4]</a></sup><sup class="cite"><a id="cite-5" href="#ref-5" style="color:#8A3FE0">[5]</a></sup>。</p></div>
 
   
   <div class="references">
@@ -44,33 +47,28 @@
     <ol>
       
       <li id="ref-1">
-        <a href="https://www.facebook.com/HamezaAi/posts/-github-just-ended-the-one-model-era-copilot-now-picks-the-best-model-for-every-/2327113354520238" target="_blank" rel="noopener noreferrer">Hameza Ai on Facebook: &#34;🚨 GitHub just ended the one-model era — Copilot now picks the best model for every turn 👇 ✅ Copilot …&#34;</a>
+        <a href="https://www.facebook.com/Myaitrained/posts/a-lead-lands-at-9-pm-and-nobody-is-in-the-office-to-sort-iturgent-job-or-tire-ki/122119026057534506" target="_blank" rel="noopener noreferrer">Github decision models in copilot public preview</a>
         <span class="ref-source">— Facebook</span>
       </li>
       
       <li id="ref-2">
-        <a href="https://www.facebook.com/HamezaAi/videos/github-just-ended-the-one-model-era-copilot-now-picks-the-best-model-for-every-t/4142818839359653" target="_blank" rel="noopener noreferrer">Hameza Ai on Facebook: &#34;🚨 GitHub just ended the one-model era — Copilot now picks the best model for every turn 👇 ✅ Copilot …&#34;</a>
-        <span class="ref-source">— Facebook</span>
+        <a href="https://devblogs.microsoft.com/microsoft365dev/github-copilot-meets-microsoft-iq" target="_blank" rel="noopener noreferrer">GitHub Copilot meets Microsoft IQ! - Microsoft 365 Developer Blog</a>
+        <span class="ref-source">— Microsoft 365 Developer Blog</span>
       </li>
       
       <li id="ref-3">
-        <a href="https://www.linkedin.com/pulse/one-third-cost-zero-extra-memory-why-github-copilot-fusion-pegwar-akhaf" target="_blank" rel="noopener noreferrer">One-Third the Cost, Zero Extra Memory: Why GitHub Copilot Fusion, Muse Ember 1.1, and DejaVuBench Just Broke the Monolithic Agent Playbook</a>
-        <span class="ref-source">— LinkedIn</span>
+        <a href="https://windowsforum.com/news/github-copilot-decision-models-enter-public-preview-for-sdk-and-headless-cli-automation.456663/latest" target="_blank" rel="noopener noreferrer">GitHub Copilot Decision Models Enter Public Preview for SDK and Headless CLI Automation</a>
+        <span class="ref-source">— WindowsForum</span>
       </li>
       
       <li id="ref-4">
-        <a href="https://dev.to/gabrielanhaia/copilot-fusion-now-ranks-1-at-60-in-october-60-put-it-2-points-behind-claude-code-16lj" target="_blank" rel="noopener noreferrer">Copilot Fusion Now Ranks #1 at 60. In October, 60 Put It 2 Points Behind Claude Code - DEV Community</a>
+        <a href="https://dev.to/htekdev/copilot-cli-weekly-the-permission-model-grows-up-45fb" target="_blank" rel="noopener noreferrer">Copilot CLI Weekly: The Permission Model Grows Up - DEV Community</a>
         <span class="ref-source">— DEV Community</span>
       </li>
       
       <li id="ref-5">
-        <a href="https://www.instagram.com/p/DgsLIlFjoSU" target="_blank" rel="noopener noreferrer">X Updates on Instagram: &#34;GitHub just beat Claude Code — and it did it for a third of the price. 🏆 On Monday 7 Dec, GitHub ann…&#34;</a>
+        <a href="https://www.instagram.com/reel/Dg8NDoFtb4S" target="_blank" rel="noopener noreferrer">Run local agents like GitHub Copilot inside Microsoft Execution ...</a>
         <span class="ref-source">— Instagram</span>
-      </li>
-      
-      <li id="ref-6">
-        <a href="https://github.com/akitaonrails/ai-memory" target="_blank" rel="noopener noreferrer">GitHub - akitaonrails/ai-memory: Solution for long term memory for agent coding CLIs and to facilitate handoff between different agent vendors</a>
-        <span class="ref-source">— GitHub</span>
       </li>
       
     </ol>
