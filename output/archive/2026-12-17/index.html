@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI・クラウド ニュースダイジェスト</title>
+<link rel="icon" href="static/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,700;125,800&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="static/style.css">
+<script data-goatcounter="https://shinmews.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<div class="ticker" aria-label="本日のニュース速報">
+  <div class="ticker-live"><span class="live-dot" aria-hidden="true"></span><span>LIVE</span></div>
+  <div class="ticker-track">
+    <span class="ticker-item"><b style="background:#0E8A87"></b>生成AIモデル // GoogleがGemini Agentを無料開放、Gemini Liveにも“行動するAI”を拡張</span><span class="ticker-item"><b style="background:#0E8A87"></b>生成AIモデル // OpenAI、GPT-6.3 Astraを公開　音声・動画理解とコスト効率を前面に</span><span class="ticker-item"><b style="background:#0E8A87"></b>生成AIモデル // Google、サイバー防衛専用AI「Gemini Titanium」を発表　汎用モデルと特化モデルの二層体制へ</span><span class="ticker-item"><b style="background:#8A3FE0"></b>AI開発ツール // GitHub Copilotが“モデル選択”から“運用”へ進化、FusionとAstraで開発者体験を再設計</span><span class="ticker-item"><b style="background:#8A3FE0"></b>AI開発ツール // Claude Code / Cursor / Copilotの開発者向け機能比較と最新動向</span><span class="ticker-item"><b style="background:#8A3FE0"></b>AI開発ツール // LangChain系agentの運用可視化と予算ゲートが前進</span><span class="ticker-item"><b style="background:#C2871F"></b>欧米動向 // OpenAI、米連邦AI規制機関と国際枠組みを提案　「専任官庁」構想で監督強化へ</span><span class="ticker-item"><b style="background:#C2871F"></b>欧米動向 // 欧州、AIハードウエアの対中輸出規制に待った　米国の「世界規模管理」に反発</span><span class="ticker-item"><b style="background:#0E8A87"></b>生成AIモデル // GoogleがGemini Agentを無料開放、Gemini Liveにも“行動するAI”を拡張</span><span class="ticker-item"><b style="background:#0E8A87"></b>生成AIモデル // OpenAI、GPT-6.3 Astraを公開　音声・動画理解とコスト効率を前面に</span><span class="ticker-item"><b style="background:#0E8A87"></b>生成AIモデル // Google、サイバー防衛専用AI「Gemini Titanium」を発表　汎用モデルと特化モデルの二層体制へ</span><span class="ticker-item"><b style="background:#8A3FE0"></b>AI開発ツール // GitHub Copilotが“モデル選択”から“運用”へ進化、FusionとAstraで開発者体験を再設計</span><span class="ticker-item"><b style="background:#8A3FE0"></b>AI開発ツール // Claude Code / Cursor / Copilotの開発者向け機能比較と最新動向</span><span class="ticker-item"><b style="background:#8A3FE0"></b>AI開発ツール // LangChain系agentの運用可視化と予算ゲートが前進</span><span class="ticker-item"><b style="background:#C2871F"></b>欧米動向 // OpenAI、米連邦AI規制機関と国際枠組みを提案　「専任官庁」構想で監督強化へ</span><span class="ticker-item"><b style="background:#C2871F"></b>欧米動向 // 欧州、AIハードウエアの対中輸出規制に待った　米国の「世界規模管理」に反発</span>
+  </div>
+</div>
+
+<header class="masthead">
+  <div class="mast-left">
+    <div>
+      <h1 class="mast-title">AI・クラウド<br>ニュースダイジェスト</h1>
+      <div class="mast-sub">DAILY INTELLIGENCE DISPATCH</div>
+    </div>
+    <div class="stamp" aria-hidden="true">
+      <div class="arc">◦ RECEIVED ◦</div>
+      <div class="d">2026.12.17</div>
+      <div class="t">TRANSMISSION<br>RECEIVED</div>
+    </div>
+  </div>
+  <nav class="mast-nav">
+    <a class="ghost-btn" href="https://shintbokuf.github.io/" target="_blank" rel="noopener" data-gc="nav/profile">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 4-6 8-6s8 2 8 6"/></svg>
+      創作者プロフィール
+    </a>
+    <a class="ghost-btn" href="../index.html" data-gc="nav/archive">過去のダイジェスト
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    </a>
+  </nav>
+</header>
+
+<nav class="chipbar" aria-label="分類">
+  <a class="chip" href="#sec-models"><span class="side-dot" style="background:#0E8A87"></span>生成AIモデル<span class="signal" style="height:16px"><i style="height:10px;background:#0E8A87"></i><i style="height:7px;background:#0E8A87"></i><i style="height:14px;background:#0E8A87"></i></span></a><a class="chip" href="#sec-devtools"><span class="side-dot" style="background:#8A3FE0"></span>AI開発ツール<span class="signal" style="height:16px"><i style="height:10px;background:#8A3FE0"></i><i style="height:7px;background:#8A3FE0"></i><i style="height:14px;background:#8A3FE0"></i></span></a><a class="chip" href="#sec-global"><span class="side-dot" style="background:#C2871F"></span>欧米動向<span class="signal" style="height:16px"><i style="height:10px;background:#C2871F"></i><i style="height:7px;background:#C2871F"></i></span></a>
+</nav>
+
+<div class="layout">
+  <nav class="sidebar" aria-label="分類インデックス">
+    <div class="side-head">SIGNAL INDEX</div>
+    
+    <a class="side-row" href="#sec-models">
+      <span class="side-dot" style="background:#0E8A87"></span>
+      <span class="side-name">生成AIモデル</span>
+      <span class="signal" style="height:22px"><i style="height:14px;background:#0E8A87"></i><i style="height:10px;background:#0E8A87"></i><i style="height:20px;background:#0E8A87"></i></span>
+    </a>
+    
+    <a class="side-row" href="#sec-devtools">
+      <span class="side-dot" style="background:#8A3FE0"></span>
+      <span class="side-name">AI開発ツール</span>
+      <span class="signal" style="height:22px"><i style="height:14px;background:#8A3FE0"></i><i style="height:10px;background:#8A3FE0"></i><i style="height:20px;background:#8A3FE0"></i></span>
+    </a>
+    
+    <a class="side-row" href="#sec-global">
+      <span class="side-dot" style="background:#C2871F"></span>
+      <span class="side-name">欧米動向</span>
+      <span class="signal" style="height:22px"><i style="height:14px;background:#C2871F"></i><i style="height:10px;background:#C2871F"></i></span>
+    </a>
+    
+  </nav>
+
+  <main class="main">
+  
+    <section class="board" id="sec-models" style="--cat-light:#0E8A87;--cat-dark:#0B6B69;--hl:#0E8A8726">
+      <div class="board-head">
+        <span class="board-bar" style="background:#0E8A87"></span>
+        <span class="board-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0E8A87" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3v3M12 3v3M16 3v3M8 18v3M12 18v3M16 18v3M3 8h3M3 12h3M3 16h3M18 8h3M18 12h3M18 16h3"/><rect x="6" y="6" width="12" height="12" rx="1.5"/><rect x="9.5" y="9.5" width="5" height="5" rx=".8"/></svg></span>
+        <span class="board-name">生成AIモデル</span>
+        <span class="board-tag">03 SIGNALS</span>
+      </div>
+      <p class="board-intro">今日の生成AI分野は、汎用チャットモデルの競争から一歩進み、実際に複数のアプリやWebを横断して作業を進める「エージェント化」と、用途別に最適化された「特化モデル化」が同時に加速している流れが目立ちました。GoogleはGeminiを行動するAIへ広げる一方、サイバー防衛専用のTitaniumを投入し、OpenAIも音声・動画理解と運用効率を重視した新フラッグシップを打ち出しており、各社が汎用性能だけでなく実務適性とコスト効率で差別化を競っています。</p>
+      <div class="grid">
+      
+        <article class="card">
+          <span class="pill" style="background:#0B6B69"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3v3M12 3v3M16 3v3M8 18v3M12 18v3M16 18v3M3 8h3M3 12h3M3 16h3M18 8h3M18 12h3M18 16h3"/><rect x="6" y="6" width="12" height="12" rx="1.5"/><rect x="9.5" y="9.5" width="5" height="5" rx=".8"/></svg>生成AIモデル</span>
+          <h3><a href="articles/models-1.html">Googleが<mark style="background:#0E8A8726">Gemini</mark> <mark style="background:#0E8A8726">Agent</mark>を<mark style="background:#0E8A8726">無料</mark>開放、Gemini Liveにも“行動するAI”を拡張</a></h3>
+          <ul class="lines"><li>Gemini agentを無料提供し始めた。</li><li>Gemini Liveにも実行機能を広げた。</li><li>対象は4カ国の利用者に限られる。</li></ul>
+          <a class="readmore" href="articles/models-1.html" data-gc="click/models-1">詳しく読む →</a>
+        </article>
+      
+        <article class="card">
+          <span class="pill" style="background:#0B6B69"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3v3M12 3v3M16 3v3M8 18v3M12 18v3M16 18v3M3 8h3M3 12h3M3 16h3M18 8h3M18 12h3M18 16h3"/><rect x="6" y="6" width="12" height="12" rx="1.5"/><rect x="9.5" y="9.5" width="5" height="5" rx=".8"/></svg>生成AIモデル</span>
+          <h3><a href="articles/models-2.html">OpenAI、<mark style="background:#0E8A8726">GPT-6.3</mark> <mark style="background:#0E8A8726">Astra</mark>を公開　音声・動画理解とコスト効率を前面に</a></h3>
+          <ul class="lines"><li>OpenAIがGPT-6.3 Astraを公開した。</li><li>音声と動画を直接理解し、動画解析を効率化した。</li><li>ベンチマークとコスト効率で競争力を示した。</li></ul>
+          <a class="readmore" href="articles/models-2.html" data-gc="click/models-2">詳しく読む →</a>
+        </article>
+      
+        <article class="card">
+          <span class="pill" style="background:#0B6B69"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3v3M12 3v3M16 3v3M8 18v3M12 18v3M16 18v3M3 8h3M3 12h3M3 16h3M18 8h3M18 12h3M18 16h3"/><rect x="6" y="6" width="12" height="12" rx="1.5"/><rect x="9.5" y="9.5" width="5" height="5" rx=".8"/></svg>生成AIモデル</span>
+          <h3><a href="articles/models-3.html">Google、サイバー防衛専用AI「<mark style="background:#0E8A8726">Gemini Titanium</mark>」を発表　汎用モデルと特化モデルの二層体制へ</a></h3>
+          <ul class="lines"><li>GoogleがGemini Titaniumを発表した。</li><li>限定階層Fairwind Beaconで提供する。</li><li>脆弱性発見やパッチ作成を担う。</li></ul>
+          <a class="readmore" href="articles/models-3.html" data-gc="click/models-3">詳しく読む →</a>
+        </article>
+      
+      </div>
+    </section>
+  
+    <section class="board" id="sec-devtools" style="--cat-light:#8A3FE0;--cat-dark:#6B2EB0;--hl:#8A3FE026">
+      <div class="board-head">
+        <span class="board-bar" style="background:#8A3FE0"></span>
+        <span class="board-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#8A3FE0" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></svg></span>
+        <span class="board-name">AI開発ツール</span>
+        <span class="board-tag">03 SIGNALS</span>
+      </div>
+      <p class="board-intro">AI開発ツールは、単なる「コード補完」から、モデル選択や実行環境を意識せずに使える“運用型の開発基盤”へと進化しつつあります。GitHub Copilotの自動ルーティングやCLI/デスクトップ体験の強化、Claude Code・Cursorとの機能差の明確化からは、開発者は「どのAIを使うか」より「どこまで自律的に、どう安全に動かすか」を見極める段階に入っています。あわせてLangChain系では、エージェントの可視化・予算ゲート・深い実行基盤が整い、実務導入を前提にした制御と運用の成熟が進んでいます。</p>
+      <div class="grid">
+      
+        <article class="card">
+          <span class="pill" style="background:#6B2EB0"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></svg>AI開発ツール</span>
+          <h3><a href="articles/devtools-1.html">GitHub Copilotが“モデル選択”から“運用”へ進化、FusionとAstraで開発者体験を再設計</a></h3>
+          <ul class="lines"><li>Copilot Fusionがモデル選択を自動化した。</li><li>GPT-6.3 AstraがCopilotでGAになった。</li><li>CLIとDesktopも実用機能を強化した。</li></ul>
+          <a class="readmore" href="articles/devtools-1.html" data-gc="click/devtools-1">詳しく読む →</a>
+        </article>
+      
+        <article class="card">
+          <span class="pill" style="background:#6B2EB0"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></svg>AI開発ツール</span>
+          <h3><a href="articles/devtools-2.html"><mark style="background:#8A3FE026">Claude Code</mark> / <mark style="background:#8A3FE026">Cursor</mark> / <mark style="background:#8A3FE026">Copilot</mark>の開発者向け機能比較と最新動向</a></h3>
+          <ul class="lines"><li>Copilot、Cursor、Claude Codeの差が明確化した。</li><li>Claude Codeは更新継続で実用性を磨いた。</li><li>開発者AIツールは価格と自律性で選ぶ。</li></ul>
+          <a class="readmore" href="articles/devtools-2.html" data-gc="click/devtools-2">詳しく読む →</a>
+        </article>
+      
+        <article class="card">
+          <span class="pill" style="background:#6B2EB0"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></svg>AI開発ツール</span>
+          <h3><a href="articles/devtools-3.html"><mark style="background:#8A3FE026">LangChain</mark>系agentの運用可視化と予算ゲートが前進</a></h3>
+          <ul class="lines"><li>ArcjetがLangChain向けの呼び出し全体ゲートを出した。</li><li>Deep Agentsが計画と分離コンテキストを備えて見えた。</li><li>agent運用は可視化と停止制御を重視する流れだ。</li></ul>
+          <a class="readmore" href="articles/devtools-3.html" data-gc="click/devtools-3">詳しく読む →</a>
+        </article>
+      
+      </div>
+    </section>
+  
+    <section class="board" id="sec-global" style="--cat-light:#C2871F;--cat-dark:#96690E;--hl:#C2871F26">
+      <div class="board-head">
+        <span class="board-bar" style="background:#C2871F"></span>
+        <span class="board-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#C2871F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3v18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18M4.5 7.5c4.5 2.5 10.5 2.5 15 0M4.5 16.5c4.5-2.5 10.5-2.5 15 0"/></svg></span>
+        <span class="board-name">欧米動向</span>
+        <span class="board-tag">02 SIGNALS</span>
+      </div>
+      <p class="board-intro">米国では、最先端AIの開発を監督するための連邦レベルの専任機関や国際的な安全基準づくりを進める構想が浮上し、AIを「民間任せ」にしない規制強化の方向が鮮明になっています。これに対し欧州では、米国主導でAI半導体や製造装置の対中規制を世界規模に広げる動きへの反発が強く、自国産業や対中ビジネスの余地を守りながら、規制の域外適用をどこまで受け入れるかが焦点になっています。</p>
+      <div class="grid">
+      
+        <article class="card">
+          <span class="pill" style="background:#96690E"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3v18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18M4.5 7.5c4.5 2.5 10.5 2.5 15 0M4.5 16.5c4.5-2.5 10.5-2.5 15 0"/></svg>欧米動向</span>
+          <h3><a href="articles/global-1.html"><mark style="background:#C2871F26">OpenAI</mark>、米連邦AI規制機関と<mark style="background:#C2871F26">国際枠組み</mark>を提案　「専任官庁」構想で監督強化へ</a></h3>
+          <ul class="lines"><li>OpenAIが米連邦AI機関の新設を提案した。</li><li>最先端AIの上限設定と検査権限を求めた。</li><li>国際枠組みで安全基準の調和も狙う。</li></ul>
+          <a class="readmore" href="articles/global-1.html" data-gc="click/global-1">詳しく読む →</a>
+        </article>
+      
+        <article class="card">
+          <span class="pill" style="background:#96690E"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3v18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18M4.5 7.5c4.5 2.5 10.5 2.5 15 0M4.5 16.5c4.5-2.5 10.5-2.5 15 0"/></svg>欧米動向</span>
+          <h3><a href="articles/global-2.html">欧州、<mark style="background:#C2871F26">AI</mark>ハードウエアの対中輸出規制に待った　米国の「世界規模管理」に反発</a></h3>
+          <ul class="lines"><li>米国の域外規制に欧州が待ったをかける。</li><li>ASMLなど中核装置企業への影響が焦点だ。</li><li>AI半導体の供給網は地政学で再編が進む。</li></ul>
+          <a class="readmore" href="articles/global-2.html" data-gc="click/global-2">詳しく読む →</a>
+        </article>
+      
+      </div>
+    </section>
+  
+  </main>
+</div>
+
+<section class="contact">
+  <div class="dispatch">
+    <div class="dispatch-head"><span class="d-dot"></span>TRANSMIT · 作者へのシグナル</div>
+    <div class="dispatch-body">
+      <h2>あなたが最も知りたいテーマは？</h2>
+      <p>取り上げてほしいトピック・業界・企業のご要望、記事へのご相談など、お気軽にどうぞ。</p>
+      <form class="contact-form" action="https://formsubmit.co/shintboku@gmail.com" method="POST" data-gc="click/formsubmit">
+        <input type="hidden" name="_subject" value="[News Digest] お問い合わせ・ご要望">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_autoresponse" value="お問い合わせありがとうございます。内容を確認のうえ追ってご連絡します。（AI・クラウド ニュースダイジェスト）">
+        <input type="hidden" name="_next" value="https://shintbokuf.github.io/shinmews20260701/">
+        <div class="fields">
+          <label class="field"><span>Name</span><input type="text" name="name" placeholder="お名前（任意）" autocomplete="name"></label>
+          <label class="field"><span>Email</span><input type="email" name="email" placeholder="返信希望の方（任意）" autocomplete="email"></label>
+        </div>
+        <label class="field"><span>Message</span><textarea name="message" placeholder="知りたいテーマ・ご相談内容をご記入ください" required></textarea></label>
+        <button type="submit" class="contact-btn">送信する&nbsp;→</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">本ダイジェストは各社の公開情報を基にAIが生成した「解説・導読」です。詳細は各記事末尾の関連リンク（原文）をご確認ください。</footer>
+
+<script>
+document.addEventListener('click',function(e){
+  var a=e.target.closest('[data-gc]'); if(!a) return;
+  if(window.goatcounter&&window.goatcounter.count){
+    window.goatcounter.count({path:a.getAttribute('data-gc'),title:'click:'+a.getAttribute('data-gc'),event:true});
+  }
+});
+</script>
+</body>
+</html>
