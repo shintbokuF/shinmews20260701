@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>GitHub Copilotが“モデル選択”から“運用”へ進化、FusionとAstraで開発者体験を再設計 | AI・クラウド ニュースダイジェスト</title>
+<title>GitHub Copilot、クラウド上で実行・テスト・デバッグまで依頼可能に　ローカル環境なしで開発を進める新機能 | AI・クラウド ニュースダイジェスト</title>
 <link rel="icon" href="../static/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,26 +19,25 @@
 <main class="article-container">
   <div class="article-meta">
     <span class="pill" style="background:#6B2EB0"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></svg>AI開発ツール</span>
-    <span class="article-date">2026-12-17</span>
+    <span class="article-date">2026-12-18</span>
   </div>
-  <h1 class="article-title">GitHub Copilotが“モデル選択”から“運用”へ進化、FusionとAstraで開発者体験を再設計</h1>
+  <h1 class="article-title"><mark style="background:#8A3FE026">GitHub Copilot</mark>、<mark style="background:#8A3FE026">クラウド</mark>上で実行・テスト・デバッグまで依頼可能に　ローカル環境なしで開発を進める新機能</h1>
 
   <div class="three-block">
     <div class="three-block-head">3行でわかる！今日のニュース</div>
-    <ul><li>Copilot <mark style="background:#8A3FE026">Fusion</mark>がモデル選択を自動化した。</li><li>GPT-6.3 <mark style="background:#8A3FE026">Astra</mark>がCopilotでGAになった。</li><li>CLIとDesktopも実用機能を強化した。</li></ul>
+    <ul><li><mark style="background:#8A3FE026">Copilot</mark>が<mark style="background:#8A3FE026">クラウド</mark>で実行・テストを代行する</li><li>ローカル環境なしで開発を進められる</li><li>同じ<mark style="background:#8A3FE026">サンドボックス</mark>を確認して検証できる</li></ul>
   </div>
 
   <div class="summary-pair">
-    <p class="sum-ja">GitHub Copilotは、Copilot Fusionによるモデルルーティングの自動化と、GPT-6.3 Astraの一般提供によって、エージェント型開発の実用性を一段引き上げた。あわせてCopilot CLIやGitHub Desktopも更新され、ブラウザ操作、サインイン再利用、コミット体験まで含めた“開発の流れ”全体を磨き込んでいる。</p>
-    <p class="sum-en">GitHub Copilot is moving from model selection to operational orchestration, with Copilot Fusion automating routing and GPT-6.3 Astra becoming generally available. Recent updates to Copilot CLI and GitHub Desktop also refine browser tasks, sign-in reuse, and commit workflows across the developer journey.</p>
+    <p class="sum-ja">GitHub Copilotが、クラウド上のLinuxサンドボックス内でアプリの実行・テスト・デバッグをこなせるようになりました。ローカルに開発環境を用意せず、Copilotに作業を任せつつ、必要なら自分でも同じサンドボックスを確認して検証できます。</p>
+    <p class="sum-en">GitHub Copilot can now run, test, and debug apps inside a GitHub-hosted Linux sandbox, reducing the need to set up a local development environment. Users can inspect and test Copilot’s work in the same cloud sandbox and keep control through terminal access and port forwarding.</p>
   </div>
 
-  <div class="article-body"><p>GitHubのAI開発者プラットフォームは、単に「賢いモデルを使える」段階から、作業内容に応じて適切なモデルや操作を自動でつなぐ段階へ進みつつある。今回の動きの中心はCopilot Fusionで、手動のモデル切り替えをやめ、実行時ルーターとして用途ごとに振る舞いを変える点が特徴だ。利用者はエフォートレベルを選ぶだけでよく、日常的な編集から重いタスクまでを一つの流れで扱いやすくなる。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup></p>
-<p>この方向性を裏づけるのが、GitHub Copilot CLIの更新だ。1.0.126では、Copilot Fusionのフォールバック警告がプロンプトの直下に表示されるようになり、どの入力にどの挙動が適用されたかが見えやすくなった。また、Sandboxのエラー表示も改善され、ホスト側ルールが宛先をIP解決ベースでブロックした場合に、より正確に原因を伝えるようになった。エージェント的な作業では「何が起きたか」を把握できることが重要で、こうした地味な改善が実運用の安定性を支える。<sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup><sup class="cite"><a id="cite-5" href="#ref-5" style="color:#8A3FE0">[5]</a></sup></p>
-<p>モデル側でも動きがある。GPT-6.3 Astraは、エージェント型コーディングや長時間タスク、ターミナル作業向けに設計され、GitHub Copilotで一般提供になった。初期テストでは、ターミナル作業でGPT-6.2並みかそれ以上の成果を示したとされており、Copilotが“コード補完ツール”よりも“作業を任せる相手”に近づいていることがうかがえる。<sup class="cite"><a id="cite-4" href="#ref-4" style="color:#8A3FE0">[4]</a></sup></p>
-<p>一方で、Copilotの活用範囲はIDEやターミナルにとどまらない。Microsoft 365 Developer Blogのデモでは、TeamsチャットからReactとTypeScriptのアプリを組み上げ、在庫、セラー、写真、フードペアリング、テイスティング履歴、統計、バックアップ、オフライン対応まで実装し、途中でブラウザ検証も行っていた。ここではCopilot Fusionが「各ステップに適したモデル」を選ぶ役割を担っており、会話から実装、検証までをつなぐ流れが見える。<sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup></p>
-<p>さらにGitHub Desktop 4.0では、アカウントごとのコミットID管理と、Copilotによる変更のまとめ上げが導入された。開発者が普段行うコミット作業にもAIが入り込み、プラットフォーム全体で“書く・試す・直す・残す”の体験を整える方向が明確になっている。Claude CodeやCursorのような専用エージェント／開発支援ツールが存在感を増すなか、GitHubはCopilot Fusion、Astra、CLI、Desktopを束ねて、開発の中心に居続ける構えを強めている。<sup class="cite"><a id="cite-6" href="#ref-6" style="color:#8A3FE0">[6]</a></sup><sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup></p>
-<p>今回の一連の更新をまとめると、GitHub Copilotは「どのモデルを使うか」を利用者が都度考える時代から、「どの作業にどう適用するか」をプラットフォーム側が吸収する時代へ入ったといえる。開発者にとっては、モデル名よりも、タスクの流れが途切れず、失敗時の挙動が読め、IDE・CLI・ブラウザ・コミットまで一貫して使えることの価値が増している。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup><sup class="cite"><a id="cite-4" href="#ref-4" style="color:#8A3FE0">[4]</a></sup><sup class="cite"><a id="cite-6" href="#ref-6" style="color:#8A3FE0">[6]</a></sup></p></div>
+  <div class="article-body"><p>GitHub Copilotの新機能は、開発者が手元のPCにアプリを入れたり、実行環境を整えたりしなくても、クラウド上で動作確認まで進められる点が大きい。GitHubは12月15日に、Copilotがクラウドセッション内のデスクトップアプリや事前導入済みブラウザとやり取りし、アプリの実行・テスト・デバッグを行えるようになったと案内した。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup></p>
+<p>この仕組みは、GitHubホストのLinuxサンドボックスで動くとされる。つまり、Copilotに「この画面遷移を試して」「この不具合を追って」と頼むと、環境構築の手間を飛ばして検証に入れる。UI変更の確認も、ローカルのラップトップにアプリを入れず、クラウドセッションで特定のフローを一度実行させる形で進められる。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup></p>
+<p>注目したいのは、AIに作業を任せる一方で、人間が途中で中身を確認しやすい設計になっていることだ。GitHubのドキュメントでは、Copilotがクラウドサンドボックスで作業している間、そのサンドボックス自体にアクセスして、普段の自分の環境と同じようにデバッグやテストができると説明している。<sup class="cite"><a id="cite-5" href="#ref-5" style="color:#8A3FE0">[5]</a></sup> さらに、ターミナルで自分のコマンドを実行でき、ポートフォワーディングで稼働中のWebアプリやAPIへ私的に接続できるため、完全にブラックボックス化するわけではない。<sup class="cite"><a id="cite-4" href="#ref-4" style="color:#8A3FE0">[4]</a></sup></p>
+<p>この新機能は、AI開発ツールの競争が「コードを書く」から「環境ごと動かす」方向へ進んでいる流れを象徴している。Claude CodeやCursor、LangChain系の開発支援でも自動化は進んでいるが、GitHub Copilotは今回、クラウド上の実行・検証まで踏み込み、ローカル構築の負担を減らすことで、実装から確認までの往復をさらに短くしようとしている。加えて、GitHubの設定画面ではワークフロー実行の承認ポリシーを調整して自動テストを始められる案内もあり、開発者がどこまでAIに任せるかを制御する余地も残されている。<sup class="cite"><a id="cite-6" href="#ref-6" style="color:#8A3FE0">[6]</a></sup></p>
+<p>要するに今回のアップデートは、Copilotを「コード補助」から「クラウド上の実働開発パートナー」へ近づけるものだ。ローカル環境を作る前に、まずクラウドで試す。そんな開発スタイルが、現実的な選択肢として一段と使いやすくなった。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-5" href="#ref-5" style="color:#8A3FE0">[5]</a></sup></p></div>
 
   
   <div class="references">
@@ -46,33 +45,33 @@
     <ol>
       
       <li id="ref-1">
-        <a href="https://www.facebook.com/groups/1499287105397231/posts/1522158799776728" target="_blank" rel="noopener noreferrer">Lucius Vom Dschungel on Facebook: &#34;GitHub Copilot Fusion ranks number one in coding agents Stop burning frontier-model tokens on file r…&#34;</a>
-        <span class="ref-source">— Facebook</span>
+        <a href="https://www.neoteo.com/en/what-github-copilot-computer-use-does-in-the-cloud" target="_blank" rel="noopener noreferrer">GitHub Copilot cloud computer use: how it works | NeoTeo</a>
+        <span class="ref-source">— NeoTeo</span>
       </li>
       
       <li id="ref-2">
-        <a href="https://devblogs.microsoft.com/microsoft365dev/github-copilot-meets-microsoft-iq" target="_blank" rel="noopener noreferrer">GitHub Copilot meets Microsoft IQ! - Microsoft 365 Developer Blog</a>
-        <span class="ref-source">— Microsoft 365 Developer Blog</span>
+        <a href="https://decidenavigator.com/news/github-copilot-computer-use-cloud-sessions" target="_blank" rel="noopener noreferrer">GitHub Copilot Computer Use in Cloud Sessions, Explained</a>
+        <span class="ref-source">— Decide Navigator</span>
       </li>
       
       <li id="ref-3">
-        <a href="https://github.com/github/copilot-cli/releases" target="_blank" rel="noopener noreferrer">Releases · github/copilot-cli · GitHub</a>
-        <span class="ref-source">— GitHub</span>
+        <a href="https://www.parasmadan.in/blog/github-copilot-cloud-computer-use-test-ui" target="_blank" rel="noopener noreferrer">How to Test a UI Change With GitHub Copilot Cloud Computer Use</a>
+        <span class="ref-source">— Parasmadan.in</span>
       </li>
       
       <li id="ref-4">
-        <a href="https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot" target="_blank" rel="noopener noreferrer">GPT-6.3 Astra in GitHub Copilot - GitHub Changelog</a>
-        <span class="ref-source">— GitHub Changelog</span>
+        <a href="https://www.burdee.com/en/news/copilot-cloud-inspect-test-and-debug-without-giving-up-control-20261216" target="_blank" rel="noopener noreferrer">Copilot Cloud: Inspect, Test and Debug Without Giving Up Control</a>
+        <span class="ref-source">— Burdee</span>
       </li>
       
       <li id="ref-5">
-        <a href="https://visualstudiomagazine.com/articles/2026/12/14/copilot-cli-prerelease-speeds-browser-use-and-fixes-sign-in-reuse.aspx" target="_blank" rel="noopener noreferrer">Copilot CLI Prerelease Speeds Browser Use, Fixes Sign-In Reuse -- Visual Studio Magazine</a>
-        <span class="ref-source">— Visual Studio Magazine</span>
+        <a href="https://docs.github.com/en/copilot/how-tos/cloud-and-local-sandboxes/inspecting-and-testing-copilots-work-in-a-cloud-sandbox" target="_blank" rel="noopener noreferrer">Inspecting and testing Copilot&#39;s work in a cloud sandbox</a>
+        <span class="ref-source">— GitHub Docs</span>
       </li>
       
       <li id="ref-6">
-        <a href="https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga" target="_blank" rel="noopener noreferrer">GitHub Desktop 4.0: Copilot-assisted and per-account commits</a>
-        <span class="ref-source">— GitHub Changelog</span>
+        <a href="https://docs.github.com/ja/copilot/tutorials/automate-workflows/test-and-fix-your-app" target="_blank" rel="noopener noreferrer">Let AI test your web app and fix what it finds</a>
+        <span class="ref-source">— GitHub Docs</span>
       </li>
       
     </ol>

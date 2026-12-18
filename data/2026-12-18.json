@@ -1,0 +1,384 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T01:58:14.703442+00:00",
+  "sections": [
+    {
+      "slug": "japan",
+      "name": "日本国内",
+      "accent": "#D6314B",
+      "accent_dark": "#AA2439",
+      "icon": "torii",
+      "articles": [
+        {
+          "title": "政府データをAI学習に開放へ　国産LLM強化と利用率底上げ狙う",
+          "summary_ja": "日本政府が、生成AIの学習に使える政府データの提供や連携を進め、国産AI開発を後押しする方向に動いている。国内の生成AI利用率は増えているものの、米中との差は依然大きく、政策面から底上げを図る構図だ。",
+          "summary_en": "The Japanese government is moving to provide and connect government data for generative AI training, aiming to support domestic AI development. Although usage in Japan is rising, it still lags far behind the U.S. and China, prompting policy support to accelerate adoption.",
+          "three_lines": [
+            "政府データをAI学習へ回し、国産開発を後押しする",
+            "生成AIの国内利用率は増えても、米中との差は大きい",
+            "総務省は基盤整備も進め、AI普及の下支えを狙う"
+          ],
+          "body_ja": "政府が生成AIの学習に使えるデータ整備を進める背景には、日本のAI活用がまだ伸び切っていない現実がある。総務省の2025年情報通信白書では、生成AIを使う個人は26.7%にとどまり、前回調査から約3倍に増えた一方で、中国81.2%、米国68.8%、ドイツ59.2%との差は大きい [1]。\\n\\nこうした利用環境の弱さを補うため、デジタル改革の取りまとめでは、AIの学習データについて収集や連携を促す方向が示された [2]。単にデータ量を増やすだけでなく、政府が持つ情報を学習や利活用につなげやすくすることで、国内企業や研究機関が自前のモデルを育てやすくする狙いが透ける。\\n\\n国産LLMの開発では、海外の巨大モデルに依存しすぎないことが重要になる。日本語や国内業務に適したAIを育てるには、質の高い学習データの確保が不可欠であり、政府データの活用はそのボトルネックを緩める手段になりうる [2]。あわせて、総務省は生成AI向けデータセンターの火災対策や、AIでサイバー攻撃の脅威を把握する仕組みづくりも進めており [3][4]、AIを広げるためのインフラと安全対策を同時に整える姿勢が見える。\\n\\n今回の流れは、単なる「AI推進策」というより、経済安全保障の観点も含めた国内基盤づくりといえる。AIを使う人を増やすだけでなく、学習データ、計算資源、安全対策まで含めて国内で回る仕組みを作れるかが、国産AIの競争力を左右する。日本での生成AI利用率はまだ低いが、政策が実装段階に進めば、官民の導入と開発が同時に加速する可能性がある [1][2]。",
+          "references": [
+            {
+              "id": 1,
+              "title": "生成AI利用、26%どまり 日本、前年比3倍も米中と差 - 日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGKKZO89910430Z00C25A7PD0000",
+              "source": "日本経済新聞"
+            },
+            {
+              "id": 2,
+              "title": "AIの学習データ、収集や連携促進 デジタル改革取りまとめ",
+              "url": "https://www.nikkei.com/article/DGKKZO89363490T10C25A6EA3000",
+              "source": "日本経済新聞"
+            },
+            {
+              "id": 3,
+              "title": "AIデータセンター、水で消火可能に 総務省が検討",
+              "url": "https://www.nikkei.com/article/DGXZQOUA2913D0Z21C26A0000000",
+              "source": "日本経済新聞"
+            },
+            {
+              "id": 4,
+              "title": "AIでサイバー攻撃の脅威把握 総務省、26年度にデータベース構築",
+              "url": "https://www.nikkei.com/article/DGXZQOUA16B2S0W5A710C2000000",
+              "source": "日本経済新聞"
+            }
+          ],
+          "published_date": "2026-12-18",
+          "category": "japan",
+          "title_highlights": [
+            "政府データ",
+            "国産LLM",
+            "26.7%"
+          ],
+          "three_lines_highlights": [
+            "政府データ",
+            "26.7%",
+            "総務省"
+          ],
+          "id": "japan-1"
+        },
+        {
+          "title": "政府、AI関連の重要システムを総点検へ　予備費100億円でサイバー対策を前倒し",
+          "summary_ja": "政府がAI関連の重要システムを総点検し、サイバー対策を前倒しする動きが焦点になっています。安全保障環境の変化を受けて国家戦略の見直しが進む中、AIや重要インフラを守るための実務対応を急ぐ構図です。",
+          "summary_en": "The Japanese government is moving to inspect critical AI-related systems and accelerate cybersecurity measures using a 10 billion yen reserve budget. The step reflects growing attention to security, economic resilience, and national strategy amid a changing security environment.",
+          "three_lines": [
+            "政府はAI重要システムの点検を急ぐ。",
+            "予備費100億円で対策を前倒しする。",
+            "安保見直しの流れが政策対応を促す。"
+          ],
+          "body_ja": "政府がAI関連の重要システムを総点検し、サイバー対策を前倒しする方向に動いています。背景には、2022年策定の安全保障関連3文書から4年近くが経ち、安全保障環境の急速な変化に対応するため、政府が三文書の改定を進めているという大きな政策文脈があります [3]。AIそのものの振興だけでなく、重要システムを守る側の整備を先に進めることで、経済安全保障と国の継続性を同時に確保しようとする狙いがうかがえます [3]。\n\n今回のポイントは、単なる注意喚起ではなく、予備費100億円という実行予算を使って、対策を「前倒し」する点にあります。AI活用が広がるほど、行政や重要インフラの基盤がサイバー攻撃や障害の影響を受けた際の波及も大きくなるため、点検対象をあらかじめ洗い出し、脆弱性や運用上の穴を早めにふさぐことが重要になります。今回の動きは、AI導入を進める企業や省庁に対しても、便利さだけでなく保全設計を最優先に組み込むべきだというメッセージとして読めます [3]。\n\n一方で、国内の実装現場ではAIの導入が着実に進んでいます。ASCII.jpの11月アーカイブには、大規模オフィスビルへのAI警備システム正式導入や、能登復旧工事での無人建機とドローンポート連携による常時監視の実証など、AIが実務に入り込む事例が並びます [1]。こうした流れが加速するほど、AIを使うこと自体よりも、そのAIを支えるネットワーク、認証、監視、復旧体制をどう守るかが重要になります。政府の総点検は、まさにその土台を国家レベルで見直す動きと言えます [1][3]。\n\nまた、ITmediaの関連連載ページには、2026年3月に始まったNIS2や2026年4月の新たな対策強化の話題が含まれており、セキュリティ規制や実務対応の重みが増していることを示しています [2]。日本でも、AI政策や補助金と同じくらい、調達・運用・監査のルール整備が重要になっていくはずです。AI関連投資を増やすだけでは不十分で、重要システムの棚卸しと継続点検を制度として回せるかどうかが、今後の競争力と安全保障を左右します [2][3]。\n\n要するに今回のニュースは、AIをどう育てるかではなく、AI時代の国家基盤をどう守るかに政府が本腰を入れ始めたサインです。予備費100億円という数字は、サイバー対策を後回しにしないという意思表示でもあります。今後は、政府の点検対象や対策範囲、そして民間への波及策がどこまで具体化するかが注目点になります [3]。",
+          "references": [
+            {
+              "id": 1,
+              "title": "ASCII.jp記事アーカイブ ― 2026年11月",
+              "url": "https://ascii.jp/archive/top/202611",
+              "source": "ASCII.jp"
+            },
+            {
+              "id": 2,
+              "title": "a300[gIT - ITmedia G^[vCY",
+              "url": "https://www.itmedia.co.jp/enterprise/series/1129",
+              "source": "ITmedia Enterprise"
+            },
+            {
+              "id": 3,
+              "title": "原子力潜水艦、総合的に是非判断を 安保3文書有識者会議の提言全文",
+              "url": "https://www.nikkei.com/article/DGXZQOUA089400Y6A201C2000000",
+              "source": "日本経済新聞"
+            },
+            {
+              "id": 4,
+              "title": "電子行政ニュース（2025年11月29日～2025年12月5日）",
+              "url": "https://project.nikkeibp.co.jp/jpgciof/atcl/19/00006/00315",
+              "source": "日経BP"
+            }
+          ],
+          "published_date": "2026-12-18",
+          "category": "japan",
+          "title_highlights": [
+            "100億円",
+            "AI"
+          ],
+          "three_lines_highlights": [
+            "AI",
+            "100億円",
+            "安保3文書"
+          ],
+          "id": "japan-2"
+        }
+      ],
+      "summary": "政府は、生成AIの国内競争力を高めるために、政府データの活用拡大や国産LLMの育成を進める一方、AI関連の重要システムについては総点検とサイバー対策の前倒しで安全保障面の備えを強化している。つまり本日は、AIの「活用促進」と「防御強化」を同時に進める政策姿勢が鮮明になった日だといえる。"
+    },
+    {
+      "slug": "models",
+      "name": "生成AIモデル",
+      "accent": "#0E8A87",
+      "accent_dark": "#0B6B69",
+      "icon": "chip",
+      "articles": [
+        {
+          "title": "note生成AI基盤モデルランキング2026、総合1位はGPT・急上昇1位はMuse",
+          "summary_ja": "noteが投稿記事をもとに集計した「生成AI基盤モデルランキング2026」で、総合1位はOpenAIのGPT、急上昇1位は今年登場したMetaのMuseとなった。総合ではClaudeが昨年4位から2位へ伸び、Geminiが3位。ランキングは性能や利用者数ではなく、「思わず語りたくなった」モデルを可視化するのが特徴だ。",
+          "summary_en": "note’s 2026 generative AI foundation model ranking puts OpenAI’s GPT at No. 1 overall, while Meta’s newly launched Muse tops the breakout category. Claude climbed from fourth to second, and Gemini placed third. The ranking emphasizes talkability and sharing, not raw performance or user counts.",
+          "three_lines": [
+            "GPTが総合1位を2年連続で守った。",
+            "Claudeは4位から2位へ大きく伸びた。",
+            "急上昇1位は今年登場のMuseだった。"
+          ],
+          "body_ja": "noteが発表した「生成AI基盤モデルランキング2026」は、note上の記事を手がかりに、どのモデルが“よく使われたか”ではなく、“語られたか”を可視化したランキングだ。総合部門ではOpenAIのGPTが1位となり、2年連続の首位を維持した[1][3]。2位はAnthropicのClaude、3位はGoogleのGeminiで、生成AIの主戦場が引き続きこの3社を中心に回っている構図が見える[1][2][3]。\n\n注目すべきは、GPTの強さだけではない。noteによると、1位のGPTについて記事を書いた人の数は、2位のClaudeの約1.9倍だった[1][4]。一方のClaudeは、昨年の4位から2位へ上昇し、記事を書いた人の数も前年の約11倍に増えたという[2][3]。つまり、順位表は“王者の安定”と“挑戦者の急伸”の両方を示しており、Claudeが実務や発信の現場で存在感を増していることがうかがえる[2][3]。\n\nさらにインパクトが大きいのが急上昇部門だ。1位はMetaが今年4月に発表したMuseで、総合部門でも6位に入った[2][3]。Museは新顔ながら、使った人が思わず他人に話したくなる、あるいは使い方を広めたくなるモデルとして強く印象づけた格好だ[2][3]。今回のランキングが面白いのは、性能や利用者数の単純比較ではなく、実際に話題化したモデルを拾い上げている点にある[2][3]。その意味で、GPTの定番感、Claudeの伸長、Museの新鮮さは、2026年の生成AI市場の温度感をかなり素直に映していると言える。\n\n総合上位には、GPT、Claude、Geminiに加えて、音楽生成のSuno、SpaceXSI（旧xAI）のGrok、MetaのMuseなども並んだ[1]。noteの説明では、TOP30の半分は画像・動画・音声など、文章以外を生成するモデルが占めていたという[1]。つまり、生成AIの関心はテキスト中心から、マルチモーダルや創作系へと着実に広がっている[1]。今回のランキングは、主要プレイヤーの勢力図を示すだけでなく、2026年の生成AIが“書くAI”から“作るAI”へと拡張している流れを読み取れる材料にもなっている。",
+          "references": [
+            {
+              "id": 1,
+              "title": "生成AI基盤モデルランキング2026を発表。総合はGPT、急上昇は今年登場したMetaのMuseが1位｜note株式会社",
+              "url": "https://note.jp/n/ne6123e31af99",
+              "source": "note株式会社"
+            },
+            {
+              "id": 2,
+              "title": "noteの「生成AI基盤モデルランキング2026」、総合1位はGPT 急上昇1位はMuse | ニュース | IT×エンタメの最前線を届ける | MEDIAMIXI",
+              "url": "https://mediamixi.jp/news/21566",
+              "source": "MEDIAMIXI"
+            },
+            {
+              "id": 3,
+              "title": "生成AI基盤モデルランキング2026を発表！総合はGPT、急上昇は今年登場したMetaのMuseが1位 | note株式会社のプレスリリース",
+              "url": "https://prtimes.jp/main/html/rd/p/000000463.000017890.html",
+              "source": "PR TIMES"
+            },
+            {
+              "id": 4,
+              "title": "Announcing the 2026 Generative AI Foundation Model Ranking. GPT takes the top spot overall, while Meta's Muse, released this year, ranks first in the breakout category.｜note株式会社",
+              "url": "https://note.jp/n/ne6123e31af99?hl=en",
+              "source": "note株式会社"
+            }
+          ],
+          "published_date": "2026-12-18",
+          "category": "models",
+          "title_highlights": [
+            "GPT",
+            "Muse",
+            "Claude"
+          ],
+          "three_lines_highlights": [
+            "GPT",
+            "Claude",
+            "Muse"
+          ],
+          "id": "models-1"
+        }
+      ],
+      "summary": "本日の「生成AIモデル」分野では、実用性能の競争に加えて、ユーザーが“語りたくなる”存在感や話題性がモデル評価の軸として強まっている流れが見えます。noteの独自ランキングではGPTが総合1位を維持しつつ、Claudeが存在感を高め、今年登場したMetaのMuseが急上昇1位となり、新興モデルの注目度も高まりました。"
+    },
+    {
+      "slug": "cloud",
+      "name": "クラウド",
+      "accent": "#3654D6",
+      "accent_dark": "#28409E",
+      "icon": "cloud",
+      "articles": [],
+      "summary": ""
+    },
+    {
+      "slug": "devtools",
+      "name": "AI開発ツール",
+      "accent": "#8A3FE0",
+      "accent_dark": "#6B2EB0",
+      "icon": "terminal",
+      "articles": [
+        {
+          "title": "GitHub Copilot、クラウド上で実行・テスト・デバッグまで依頼可能に　ローカル環境なしで開発を進める新機能",
+          "summary_ja": "GitHub Copilotが、クラウド上のLinuxサンドボックス内でアプリの実行・テスト・デバッグをこなせるようになりました。ローカルに開発環境を用意せず、Copilotに作業を任せつつ、必要なら自分でも同じサンドボックスを確認して検証できます。",
+          "summary_en": "GitHub Copilot can now run, test, and debug apps inside a GitHub-hosted Linux sandbox, reducing the need to set up a local development environment. Users can inspect and test Copilot’s work in the same cloud sandbox and keep control through terminal access and port forwarding.",
+          "three_lines": [
+            "Copilotがクラウドで実行・テストを代行する",
+            "ローカル環境なしで開発を進められる",
+            "同じサンドボックスを確認して検証できる"
+          ],
+          "body_ja": "GitHub Copilotの新機能は、開発者が手元のPCにアプリを入れたり、実行環境を整えたりしなくても、クラウド上で動作確認まで進められる点が大きい。GitHubは12月15日に、Copilotがクラウドセッション内のデスクトップアプリや事前導入済みブラウザとやり取りし、アプリの実行・テスト・デバッグを行えるようになったと案内した。[1][2]\n\nこの仕組みは、GitHubホストのLinuxサンドボックスで動くとされる。つまり、Copilotに「この画面遷移を試して」「この不具合を追って」と頼むと、環境構築の手間を飛ばして検証に入れる。UI変更の確認も、ローカルのラップトップにアプリを入れず、クラウドセッションで特定のフローを一度実行させる形で進められる。[1][3]\n\n注目したいのは、AIに作業を任せる一方で、人間が途中で中身を確認しやすい設計になっていることだ。GitHubのドキュメントでは、Copilotがクラウドサンドボックスで作業している間、そのサンドボックス自体にアクセスして、普段の自分の環境と同じようにデバッグやテストができると説明している。[5] さらに、ターミナルで自分のコマンドを実行でき、ポートフォワーディングで稼働中のWebアプリやAPIへ私的に接続できるため、完全にブラックボックス化するわけではない。[4]\n\nこの新機能は、AI開発ツールの競争が「コードを書く」から「環境ごと動かす」方向へ進んでいる流れを象徴している。Claude CodeやCursor、LangChain系の開発支援でも自動化は進んでいるが、GitHub Copilotは今回、クラウド上の実行・検証まで踏み込み、ローカル構築の負担を減らすことで、実装から確認までの往復をさらに短くしようとしている。加えて、GitHubの設定画面ではワークフロー実行の承認ポリシーを調整して自動テストを始められる案内もあり、開発者がどこまでAIに任せるかを制御する余地も残されている。[6]\n\n要するに今回のアップデートは、Copilotを「コード補助」から「クラウド上の実働開発パートナー」へ近づけるものだ。ローカル環境を作る前に、まずクラウドで試す。そんな開発スタイルが、現実的な選択肢として一段と使いやすくなった。[1][5]",
+          "references": [
+            {
+              "id": 1,
+              "title": "GitHub Copilot cloud computer use: how it works | NeoTeo",
+              "url": "https://www.neoteo.com/en/what-github-copilot-computer-use-does-in-the-cloud",
+              "source": "NeoTeo"
+            },
+            {
+              "id": 2,
+              "title": "GitHub Copilot Computer Use in Cloud Sessions, Explained",
+              "url": "https://decidenavigator.com/news/github-copilot-computer-use-cloud-sessions",
+              "source": "Decide Navigator"
+            },
+            {
+              "id": 3,
+              "title": "How to Test a UI Change With GitHub Copilot Cloud Computer Use",
+              "url": "https://www.parasmadan.in/blog/github-copilot-cloud-computer-use-test-ui",
+              "source": "Parasmadan.in"
+            },
+            {
+              "id": 4,
+              "title": "Copilot Cloud: Inspect, Test and Debug Without Giving Up Control",
+              "url": "https://www.burdee.com/en/news/copilot-cloud-inspect-test-and-debug-without-giving-up-control-20261216",
+              "source": "Burdee"
+            },
+            {
+              "id": 5,
+              "title": "Inspecting and testing Copilot's work in a cloud sandbox",
+              "url": "https://docs.github.com/en/copilot/how-tos/cloud-and-local-sandboxes/inspecting-and-testing-copilots-work-in-a-cloud-sandbox",
+              "source": "GitHub Docs"
+            },
+            {
+              "id": 6,
+              "title": "Let AI test your web app and fix what it finds",
+              "url": "https://docs.github.com/ja/copilot/tutorials/automate-workflows/test-and-fix-your-app",
+              "source": "GitHub Docs"
+            }
+          ],
+          "published_date": "2026-12-18",
+          "category": "devtools",
+          "title_highlights": [
+            "GitHub Copilot",
+            "クラウド",
+            "Linux"
+          ],
+          "three_lines_highlights": [
+            "Copilot",
+            "クラウド",
+            "サンドボックス"
+          ],
+          "id": "devtools-1"
+        },
+        {
+          "title": "Cursor と GitHub Copilot の違いが再注目　IDE統合型とVS Code派生AIエディタの機能差を比較",
+          "summary_ja": "CursorとGitHub Copilotは、どちらも開発者向けAI支援ツールだが、位置づけはかなり違う。複数ソースを突き合わせると、CopilotはVS Codeなど既存IDEに深く統合される一方、Cursorは「別のエディタ体験」を前面に出し、価格設計や利用モデルの柔軟性でも差がある。さらに、開発者コミュニティでの利用実態やチーム単位の使い分けも見えてきた。",
+          "summary_en": "Cursor and GitHub Copilot are both AI developer tools, but they occupy different product layers. Cross-source comparisons show Copilot as a deeply integrated assistant for existing IDEs such as VS Code, while Cursor emphasizes a separate editor experience, different pricing logic, and more flexible model usage. Community usage and team-level overlap also highlight how developers choose between them.",
+          "three_lines": [
+            "CopilotはIDE統合型として広がる。",
+            "Cursorは別体験のAIエディタを狙う。",
+            "料金とモデル選択が選び分けを左右する。"
+          ],
+          "body_ja": "CursorとGitHub Copilotの比較は、単なる「どちらが高機能か」ではなく、開発体験の設計思想の違いを見ると分かりやすい。検索結果では、CopilotはVS Code側の文脈に強く結びついた存在として扱われている一方、Cursorは独立したデスクトップ型エディタとして位置づけられている[1][4]。\n\nまず製品の立ち位置が異なる。比較表では、VS CodeはMicrosoftのVisual Studio Codeであり、Copilot CLIを共有するランタイムの存在が示されている。これに対しCursorは、2026年11月30日に「Grok Build desktop app」へ改称されたとされ、単なる拡張機能ではなく、エディタそのものをAI作業の中心に置く方向が読み取れる[1]。つまり、Copilotが“今あるIDEを賢くする”タイプなら、Cursorは“AI前提の作業場を作る”タイプだ。\n\n利用実態の差も注目点だ。Stack Overflowの2026年開発者調査では、過去1年にGitHub Copilotを使った人が58.7%、Cursorが25.5%とされる[2]。一方で、別の比較記事は「自分たちのチーム調査」を重視すべきだとし、GitHubが2026年9月に公表したデータとして、手動でモデルを選ぶCopilotユーザーの61%が複数モデルを使っていると紹介している[3]。これは、Copilotユーザーの中にも単一ツールで完結しない使い方が広がっていることを示唆する[3]。\n\n価格設計にも違いがある。CopilotはEnterpriseとBusinessで座席単価の差があり、比較記事では39ドルと19ドルが並べて語られている[4]。対してCursor Teamsは、1人あたり30ドルから200ドルまで、必要な階層に応じて課金されるとされる[4]。さらに同じ記事では、Claude Codeのチーム向けプランは「座席料金＋使用量」で、モデルや作業内容に応じて費用が変わると説明されている[4]。このため、導入判断では機能差だけでなく、どの程度まで利用量が伸びるかが重要になる[4]。\n\n開発者コミュニティの比較でも、単純な人気投票では見えない差がある。Hacker News上の議論を追う別記事は、12ステップ・75分の比較手順を通じて、利用のされ方そのものを検討している[2]。ここでの論点は、どちらが“勝つ”かではなく、どの場面でどのツールを使うと開発フローが速くなるか、という実務寄りの見方だ[2]。\n\n安全面の観点も無視できない。OpenToolsの関連記事では、AI Hulud wormがClaude Code、Cursor、Gemini CLIを標的にしたとされ、agent系ツールや設定ファイル管理の重要性が浮き彫りになった[6]。AIエディタやCLIが開発現場に浸透するほど、利便性と同時に設定・権限・リポジトリ保護の運用が問われる[6]。\n\n総合すると、CursorとGitHub Copilotの違いは「どちらが賢いか」よりも、「既存IDEに統合して補助するのか」「AI中心の編集環境を提供するのか」という設計の違いにある[1][4]。加えて、チーム規模、モデル選択の自由度、料金の伸び方、そして安全運用のしやすさまで含めて比較する時代に入っている[3][4][6]。",
+          "references": [
+            {
+              "id": 1,
+              "title": "VS Code vs Cursor: 75.9% vs 17.9%, Now Grok Build",
+              "url": "https://shattered.io/vs-code-vs-cursor-grok-build-75-9-vs-17-9-usage-8-plus-plan-dec-14",
+              "source": "shattered.io"
+            },
+            {
+              "id": 2,
+              "title": "Cursor vs Copilot on Hacker News: 12 Steps, 75 Min",
+              "url": "https://shattered.io/cursor-vs-copilot-hacker-news-share-of-voice-algolia-12-steps",
+              "source": "shattered.io"
+            },
+            {
+              "id": 3,
+              "title": "Cursor vs Copilot Team Poll: Size It in 12 Steps",
+              "url": "https://shattered.io/cursor-vs-copilot-team-poll-sample-size-power-12-steps",
+              "source": "shattered.io"
+            },
+            {
+              "id": 4,
+              "title": "Copilot Enterprise vs Business: $39 vs $19 a Seat",
+              "url": "https://shattered.io/github-copilot-enterprise-vs-business-39-vs-19-seat-cursor-claude-code-dec-12",
+              "source": "shattered.io"
+            },
+            {
+              "id": 5,
+              "title": "Cursor Alternatives: 5 Picks, $0 to $200 After Grok Build",
+              "url": "https://shattered.io/cursor-alternatives-grok-build-5-picks-0-to-200-dec-13",
+              "source": "shattered.io"
+            },
+            {
+              "id": 6,
+              "title": "AI Hulud worm targets Claude Code, Cursor and Gemini CLI: how to check your repos | OpenTools",
+              "url": "https://opentools.ai/news/ai-hulud-worm-claude-code-cursor-gemini-cli-agent-config-files-how-to-check-guide",
+              "source": "OpenTools"
+            }
+          ],
+          "published_date": "2026-12-18",
+          "category": "devtools",
+          "title_highlights": [
+            "Cursor",
+            "Copilot",
+            "VS Code"
+          ],
+          "three_lines_highlights": [
+            "Copilot",
+            "Cursor",
+            "Claude Code"
+          ],
+          "id": "devtools-2"
+        }
+      ],
+      "summary": "AI開発ツールは、単なるコード補完から一歩進み、実行・テスト・デバッグまで含めて開発作業を“任せられる”方向に進化しています。特にGitHub Copilotはクラウド上のサンドボックス活用でローカル環境に依存しない開発体験を広げており、Cursorとの比較でも「既存IDEに深く統合するか」「新しいエディタ体験を提供するか」という使い分けの軸が鮮明になっています。"
+    },
+    {
+      "slug": "global",
+      "name": "欧米動向",
+      "accent": "#C2871F",
+      "accent_dark": "#96690E",
+      "icon": "globe",
+      "articles": [
+        {
+          "title": "『法律・法務AI／法律特化AIプラットフォーム白書2027』発刊、EU AI Act高リスク義務で変わる法務実務",
+          "summary_ja": "INGSが『法律・法務AI／法律特化AIプラットフォーム白書2027』を発刊した。注目点は、2026年8月施行のEU AI Act高リスク義務、米国の州法パッチワーク、主要訴訟やISO/IEC標準を含む、法務AIの実務規律を横断的に整理していることだ。",
+          "summary_en": "INGS has released the 2027 white paper on legal and legal-tech AI platforms. Its focus is the practical compliance regime around the EU AI Act high-risk obligations from August 2026, fragmented U.S. state laws, major lawsuits, and ISO/IEC standards.",
+          "three_lines": [
+            "EU AI Act高リスク義務が実務を左右する",
+            "米国州法パッチワークが対応負荷を増す",
+            "訴訟と標準化が法務AI戦略を再設計する"
+          ],
+          "body_ja": "INGSが発刊した『法律・法務AI／法律特化AIプラットフォーム白書2027』は、法務部門やリーガルテック企業が2027年に向けて直面する規制・訴訟・標準化の論点を、実務目線で整理した資料として位置づけられる。[2][4] 同白書の要点は、AIそのものの性能競争よりも、どの制度にどう適合させるかが競争力を左右する段階に入った、という整理にある。[2]\n\n最大の焦点はEU AI Actだ。検索結果によれば、2026年8月には高リスクAIに関する義務と、GPAI義務が節目を迎えるとされており、法務AIも例外ではない。[1][3][5] ここで重要なのは、モデルの導入可否だけでなく、用途分類、監督体制、記録管理、説明可能性、社内統制といった運用面まで問われることだ。[2][5] 法務分野のAIは、契約審査、調査、文書生成のような高頻度業務に深く入り込むため、規制への適合は単なる「ガードレール」ではなく、製品設計の前提条件になりつつある。[2][4]\n\n一方で、米国は州法のパッチワークが続き、連邦レベルの単一ルールで整理しにくい状況が示されている。[2][4] そのため、リーガルAIベンダーや企業法務は、米国向けとEU向けで異なるコンプライアンス設計を並走させる必要がある。[2] さらに、NYT対OpenAIやGetty対Stability AIといった訴訟、No FAKES Actのような法案動向も並べて示されており、生成AIの学習データや出力責任をめぐる争点が、法務AIの信頼性評価に直結していることがうかがえる。[2][4]\n\n白書の解説で示されるもう一つの重要な視点は、AIエージェント時代の責任構造だ。[1][3] 検索結果には、Garcia判決やThaler判決の「法的遺産」、さらにAIエージェントのDIDと不法行為責任への言及がある。[1][3] これは、誰がAIの判断主体なのか、事故や誤出力が起きたときに誰が責任を負うのかという、従来のソフトウェアでは薄かった論点が、法務AIでは前面に出てきたことを意味する。[1][3] 法務実務にとっては、AIの利用規程、監査ログ、最終確認責任の所在を、契約や社内規程で明確化する必要があることを示唆する。[1][2]\n\n標準化も無視できない。検索結果ではISO/IEC 42001や42005が、実装条件や認証競争に関わるものとして挙げられている。[2][5] これは、法務AIが「便利なツール」から「統制可能な業務基盤」へ移るにつれ、第三者認証や内部統制の整備が調達・導入の前提になりつつあることを示す。[2][5] 企業側から見れば、規制対応、訴訟リスク、標準準拠をひとつの運用フレームに落とし込めるかが、今後の導入速度を左右するだろう。[2][5]\n\n総じて、『法律・法務AI／法律特化AIプラットフォーム白書2027』は、法務AIの競争軸が「機能の多さ」から「規制適合性、責任分界、標準準拠」へ移ったことを示す白書と言える。[2][4] EU AI Actの高リスク義務を起点に、米国の州法対応、主要訴訟、標準化までを一体で捉える視点は、欧米動向を追う日本企業の法務・コンプライアンス設計にもそのまま参考になる。[1][2][4]",
+          "references": [
+            {
+              "id": 1,
+              "title": "『汎用人工知能（AGI）／スーパーインテリジェンス（超知能）：現在地・近未来シナリオ白書2027』 発刊のお知らせ",
+              "url": "https://news.infoseek.co.jp/article/prtimes_000000135_000115680",
+              "source": "news.infoseek.co.jp"
+            },
+            {
+              "id": 2,
+              "title": "『法律・法務AI／法律特化AIプラットフォーム白書2027』 発刊のご案内",
+              "url": "https://prtimes.jp/main/html/rd/p/000000139.000115680.html",
+              "source": "PR TIMES"
+            },
+            {
+              "id": 3,
+              "title": "スーパーインテリジェンス（超知能）：現在地・近未来シナリオ白書2027』 発刊のお知らせ",
+              "url": "https://www.sankei.com/pressrelease/prtimes/HPKUX2M6ARNLDJX4TVH3TFRFE4",
+              "source": "産経ニュース"
+            },
+            {
+              "id": 4,
+              "title": "『法律・法務AI／法律特化AIプラットフォーム白書2027』 発刊のお知らせ",
+              "url": "https://www.jiji.com/jc/article?k=000000139.000115680&g=prt",
+              "source": "時事通信"
+            },
+            {
+              "id": 5,
+              "title": "『企業におけるディジタル主権／企業ソブリンAI／オンプレミスAI白書2027』 発刊のお知らせ",
+              "url": "https://www.rbbtoday.com/release/prtimes2-today/20261216/1427499.html",
+              "source": "RBB TODAY"
+            }
+          ],
+          "published_date": "2026-12-18",
+          "category": "global",
+          "title_highlights": [
+            "EU AI Act",
+            "高リスク",
+            "法務AI"
+          ],
+          "three_lines_highlights": [
+            "高リスク",
+            "州法",
+            "標準化"
+          ],
+          "id": "global-1"
+        }
+      ],
+      "summary": "本日の欧米動向では、法務分野におけるAI活用が「導入」から「規制対応・実務運用」へ移る局面が強く意識されています。特にEU AI Actの高リスク義務や米国の州法の分散的規制、関連訴訟やISO/IEC標準まで含めた整理が進み、法務AIは技術選定だけでなくコンプライアンス設計が競争力を左右する段階に入っています。"
+    }
+  ]
+}

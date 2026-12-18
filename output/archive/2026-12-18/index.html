@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI・クラウド ニュースダイジェスト</title>
+<link rel="icon" href="static/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,700;125,800&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="static/style.css">
+<script data-goatcounter="https://shinmews.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<div class="ticker" aria-label="本日のニュース速報">
+  <div class="ticker-live"><span class="live-dot" aria-hidden="true"></span><span>LIVE</span></div>
+  <div class="ticker-track">
+    <span class="ticker-item"><b style="background:#D6314B"></b>日本国内 // 政府データをAI学習に開放へ　国産LLM強化と利用率底上げ狙う</span><span class="ticker-item"><b style="background:#D6314B"></b>日本国内 // 政府、AI関連の重要システムを総点検へ　予備費100億円でサイバー対策を前倒し</span><span class="ticker-item"><b style="background:#0E8A87"></b>生成AIモデル // note生成AI基盤モデルランキング2026、総合1位はGPT・急上昇1位はMuse</span><span class="ticker-item"><b style="background:#8A3FE0"></b>AI開発ツール // GitHub Copilot、クラウド上で実行・テスト・デバッグまで依頼可能に　ローカル環境なしで開発を進める新機能</span><span class="ticker-item"><b style="background:#8A3FE0"></b>AI開発ツール // Cursor と GitHub Copilot の違いが再注目　IDE統合型とVS Code派生AIエディタの機能差を比較</span><span class="ticker-item"><b style="background:#C2871F"></b>欧米動向 // 『法律・法務AI／法律特化AIプラットフォーム白書2027』発刊、EU AI Act高リスク義務で変わる法務実務</span><span class="ticker-item"><b style="background:#D6314B"></b>日本国内 // 政府データをAI学習に開放へ　国産LLM強化と利用率底上げ狙う</span><span class="ticker-item"><b style="background:#D6314B"></b>日本国内 // 政府、AI関連の重要システムを総点検へ　予備費100億円でサイバー対策を前倒し</span><span class="ticker-item"><b style="background:#0E8A87"></b>生成AIモデル // note生成AI基盤モデルランキング2026、総合1位はGPT・急上昇1位はMuse</span><span class="ticker-item"><b style="background:#8A3FE0"></b>AI開発ツール // GitHub Copilot、クラウド上で実行・テスト・デバッグまで依頼可能に　ローカル環境なしで開発を進める新機能</span><span class="ticker-item"><b style="background:#8A3FE0"></b>AI開発ツール // Cursor と GitHub Copilot の違いが再注目　IDE統合型とVS Code派生AIエディタの機能差を比較</span><span class="ticker-item"><b style="background:#C2871F"></b>欧米動向 // 『法律・法務AI／法律特化AIプラットフォーム白書2027』発刊、EU AI Act高リスク義務で変わる法務実務</span>
+  </div>
+</div>
+
+<header class="masthead">
+  <div class="mast-left">
+    <div>
+      <h1 class="mast-title">AI・クラウド<br>ニュースダイジェスト</h1>
+      <div class="mast-sub">DAILY INTELLIGENCE DISPATCH</div>
+    </div>
+    <div class="stamp" aria-hidden="true">
+      <div class="arc">◦ RECEIVED ◦</div>
+      <div class="d">2026.12.18</div>
+      <div class="t">TRANSMISSION<br>RECEIVED</div>
+    </div>
+  </div>
+  <nav class="mast-nav">
+    <a class="ghost-btn" href="https://shintbokuf.github.io/" target="_blank" rel="noopener" data-gc="nav/profile">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 4-6 8-6s8 2 8 6"/></svg>
+      創作者プロフィール
+    </a>
+    <a class="ghost-btn" href="../index.html" data-gc="nav/archive">過去のダイジェスト
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    </a>
+  </nav>
+</header>
+
+<nav class="chipbar" aria-label="分類">
+  <a class="chip" href="#sec-japan"><span class="side-dot" style="background:#D6314B"></span>日本国内<span class="signal" style="height:16px"><i style="height:10px;background:#D6314B"></i><i style="height:7px;background:#D6314B"></i></span></a><a class="chip" href="#sec-models"><span class="side-dot" style="background:#0E8A87"></span>生成AIモデル<span class="signal" style="height:16px"><i style="height:10px;background:#0E8A87"></i></span></a><a class="chip" href="#sec-devtools"><span class="side-dot" style="background:#8A3FE0"></span>AI開発ツール<span class="signal" style="height:16px"><i style="height:10px;background:#8A3FE0"></i><i style="height:7px;background:#8A3FE0"></i></span></a><a class="chip" href="#sec-global"><span class="side-dot" style="background:#C2871F"></span>欧米動向<span class="signal" style="height:16px"><i style="height:10px;background:#C2871F"></i></span></a>
+</nav>
+
+<div class="layout">
+  <nav class="sidebar" aria-label="分類インデックス">
+    <div class="side-head">SIGNAL INDEX</div>
+    
+    <a class="side-row" href="#sec-japan">
+      <span class="side-dot" style="background:#D6314B"></span>
+      <span class="side-name">日本国内</span>
+      <span class="signal" style="height:22px"><i style="height:14px;background:#D6314B"></i><i style="height:10px;background:#D6314B"></i></span>
+    </a>
+    
+    <a class="side-row" href="#sec-models">
+      <span class="side-dot" style="background:#0E8A87"></span>
+      <span class="side-name">生成AIモデル</span>
+      <span class="signal" style="height:22px"><i style="height:14px;background:#0E8A87"></i></span>
+    </a>
+    
+    <a class="side-row" href="#sec-devtools">
+      <span class="side-dot" style="background:#8A3FE0"></span>
+      <span class="side-name">AI開発ツール</span>
+      <span class="signal" style="height:22px"><i style="height:14px;background:#8A3FE0"></i><i style="height:10px;background:#8A3FE0"></i></span>
+    </a>
+    
+    <a class="side-row" href="#sec-global">
+      <span class="side-dot" style="background:#C2871F"></span>
+      <span class="side-name">欧米動向</span>
+      <span class="signal" style="height:22px"><i style="height:14px;background:#C2871F"></i></span>
+    </a>
+    
+  </nav>
+
+  <main class="main">
+  
+    <section class="board" id="sec-japan" style="--cat-light:#D6314B;--cat-dark:#AA2439;--hl:#D6314B26">
+      <div class="board-head">
+        <span class="board-bar" style="background:#D6314B"></span>
+        <span class="board-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#D6314B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h18M4.5 10h15M7 7v12M17 7v12M6 7c1.5-2.5 10.5-2.5 12 0"/></svg></span>
+        <span class="board-name">日本国内</span>
+        <span class="board-tag">02 SIGNALS</span>
+      </div>
+      <p class="board-intro">政府は、生成AIの国内競争力を高めるために、政府データの活用拡大や国産LLMの育成を進める一方、AI関連の重要システムについては総点検とサイバー対策の前倒しで安全保障面の備えを強化している。つまり本日は、AIの「活用促進」と「防御強化」を同時に進める政策姿勢が鮮明になった日だといえる。</p>
+      <div class="grid">
+      
+        <article class="card">
+          <span class="pill" style="background:#AA2439"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h18M4.5 10h15M7 7v12M17 7v12M6 7c1.5-2.5 10.5-2.5 12 0"/></svg>日本国内</span>
+          <h3><a href="articles/japan-1.html"><mark style="background:#D6314B26">政府データ</mark>をAI学習に開放へ　<mark style="background:#D6314B26">国産LLM</mark>強化と利用率底上げ狙う</a></h3>
+          <ul class="lines"><li>政府データをAI学習へ回し、国産開発を後押しする</li><li>生成AIの国内利用率は増えても、米中との差は大きい</li><li>総務省は基盤整備も進め、AI普及の下支えを狙う</li></ul>
+          <a class="readmore" href="articles/japan-1.html" data-gc="click/japan-1">詳しく読む →</a>
+        </article>
+      
+        <article class="card">
+          <span class="pill" style="background:#AA2439"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h18M4.5 10h15M7 7v12M17 7v12M6 7c1.5-2.5 10.5-2.5 12 0"/></svg>日本国内</span>
+          <h3><a href="articles/japan-2.html">政府、<mark style="background:#D6314B26">AI</mark>関連の重要システムを総点検へ　予備費<mark style="background:#D6314B26">100億円</mark>でサイバー対策を前倒し</a></h3>
+          <ul class="lines"><li>政府はAI重要システムの点検を急ぐ。</li><li>予備費100億円で対策を前倒しする。</li><li>安保見直しの流れが政策対応を促す。</li></ul>
+          <a class="readmore" href="articles/japan-2.html" data-gc="click/japan-2">詳しく読む →</a>
+        </article>
+      
+      </div>
+    </section>
+  
+    <section class="board" id="sec-models" style="--cat-light:#0E8A87;--cat-dark:#0B6B69;--hl:#0E8A8726">
+      <div class="board-head">
+        <span class="board-bar" style="background:#0E8A87"></span>
+        <span class="board-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0E8A87" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3v3M12 3v3M16 3v3M8 18v3M12 18v3M16 18v3M3 8h3M3 12h3M3 16h3M18 8h3M18 12h3M18 16h3"/><rect x="6" y="6" width="12" height="12" rx="1.5"/><rect x="9.5" y="9.5" width="5" height="5" rx=".8"/></svg></span>
+        <span class="board-name">生成AIモデル</span>
+        <span class="board-tag">01 SIGNALS</span>
+      </div>
+      <p class="board-intro">本日の「生成AIモデル」分野では、実用性能の競争に加えて、ユーザーが“語りたくなる”存在感や話題性がモデル評価の軸として強まっている流れが見えます。noteの独自ランキングではGPTが総合1位を維持しつつ、Claudeが存在感を高め、今年登場したMetaのMuseが急上昇1位となり、新興モデルの注目度も高まりました。</p>
+      <div class="grid">
+      
+        <article class="card">
+          <span class="pill" style="background:#0B6B69"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3v3M12 3v3M16 3v3M8 18v3M12 18v3M16 18v3M3 8h3M3 12h3M3 16h3M18 8h3M18 12h3M18 16h3"/><rect x="6" y="6" width="12" height="12" rx="1.5"/><rect x="9.5" y="9.5" width="5" height="5" rx=".8"/></svg>生成AIモデル</span>
+          <h3><a href="articles/models-1.html">note生成AI基盤モデルランキング2026、総合1位は<mark style="background:#0E8A8726">GPT</mark>・急上昇1位は<mark style="background:#0E8A8726">Muse</mark></a></h3>
+          <ul class="lines"><li>GPTが総合1位を2年連続で守った。</li><li>Claudeは4位から2位へ大きく伸びた。</li><li>急上昇1位は今年登場のMuseだった。</li></ul>
+          <a class="readmore" href="articles/models-1.html" data-gc="click/models-1">詳しく読む →</a>
+        </article>
+      
+      </div>
+    </section>
+  
+    <section class="board" id="sec-devtools" style="--cat-light:#8A3FE0;--cat-dark:#6B2EB0;--hl:#8A3FE026">
+      <div class="board-head">
+        <span class="board-bar" style="background:#8A3FE0"></span>
+        <span class="board-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#8A3FE0" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></svg></span>
+        <span class="board-name">AI開発ツール</span>
+        <span class="board-tag">02 SIGNALS</span>
+      </div>
+      <p class="board-intro">AI開発ツールは、単なるコード補完から一歩進み、実行・テスト・デバッグまで含めて開発作業を“任せられる”方向に進化しています。特にGitHub Copilotはクラウド上のサンドボックス活用でローカル環境に依存しない開発体験を広げており、Cursorとの比較でも「既存IDEに深く統合するか」「新しいエディタ体験を提供するか」という使い分けの軸が鮮明になっています。</p>
+      <div class="grid">
+      
+        <article class="card">
+          <span class="pill" style="background:#6B2EB0"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></svg>AI開発ツール</span>
+          <h3><a href="articles/devtools-1.html"><mark style="background:#8A3FE026">GitHub Copilot</mark>、<mark style="background:#8A3FE026">クラウド</mark>上で実行・テスト・デバッグまで依頼可能に　ローカル環境なしで開発を進める新機能</a></h3>
+          <ul class="lines"><li>Copilotがクラウドで実行・テストを代行する</li><li>ローカル環境なしで開発を進められる</li><li>同じサンドボックスを確認して検証できる</li></ul>
+          <a class="readmore" href="articles/devtools-1.html" data-gc="click/devtools-1">詳しく読む →</a>
+        </article>
+      
+        <article class="card">
+          <span class="pill" style="background:#6B2EB0"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></svg>AI開発ツール</span>
+          <h3><a href="articles/devtools-2.html"><mark style="background:#8A3FE026">Cursor</mark> と GitHub <mark style="background:#8A3FE026">Copilot</mark> の違いが再注目　IDE統合型と<mark style="background:#8A3FE026">VS Code</mark>派生AIエディタの機能差を比較</a></h3>
+          <ul class="lines"><li>CopilotはIDE統合型として広がる。</li><li>Cursorは別体験のAIエディタを狙う。</li><li>料金とモデル選択が選び分けを左右する。</li></ul>
+          <a class="readmore" href="articles/devtools-2.html" data-gc="click/devtools-2">詳しく読む →</a>
+        </article>
+      
+      </div>
+    </section>
+  
+    <section class="board" id="sec-global" style="--cat-light:#C2871F;--cat-dark:#96690E;--hl:#C2871F26">
+      <div class="board-head">
+        <span class="board-bar" style="background:#C2871F"></span>
+        <span class="board-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#C2871F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3v18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18M4.5 7.5c4.5 2.5 10.5 2.5 15 0M4.5 16.5c4.5-2.5 10.5-2.5 15 0"/></svg></span>
+        <span class="board-name">欧米動向</span>
+        <span class="board-tag">01 SIGNALS</span>
+      </div>
+      <p class="board-intro">本日の欧米動向では、法務分野におけるAI活用が「導入」から「規制対応・実務運用」へ移る局面が強く意識されています。特にEU AI Actの高リスク義務や米国の州法の分散的規制、関連訴訟やISO/IEC標準まで含めた整理が進み、法務AIは技術選定だけでなくコンプライアンス設計が競争力を左右する段階に入っています。</p>
+      <div class="grid">
+      
+        <article class="card">
+          <span class="pill" style="background:#96690E"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3v18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18M4.5 7.5c4.5 2.5 10.5 2.5 15 0M4.5 16.5c4.5-2.5 10.5-2.5 15 0"/></svg>欧米動向</span>
+          <h3><a href="articles/global-1.html">『法律・<mark style="background:#C2871F26">法務AI</mark>／法律特化AIプラットフォーム白書2027』発刊、<mark style="background:#C2871F26">EU AI Act</mark><mark style="background:#C2871F26">高リスク</mark>義務で変わる法務実務</a></h3>
+          <ul class="lines"><li>EU AI Act高リスク義務が実務を左右する</li><li>米国州法パッチワークが対応負荷を増す</li><li>訴訟と標準化が法務AI戦略を再設計する</li></ul>
+          <a class="readmore" href="articles/global-1.html" data-gc="click/global-1">詳しく読む →</a>
+        </article>
+      
+      </div>
+    </section>
+  
+  </main>
+</div>
+
+<section class="contact">
+  <div class="dispatch">
+    <div class="dispatch-head"><span class="d-dot"></span>TRANSMIT · 作者へのシグナル</div>
+    <div class="dispatch-body">
+      <h2>あなたが最も知りたいテーマは？</h2>
+      <p>取り上げてほしいトピック・業界・企業のご要望、記事へのご相談など、お気軽にどうぞ。</p>
+      <form class="contact-form" action="https://formsubmit.co/shintboku@gmail.com" method="POST" data-gc="click/formsubmit">
+        <input type="hidden" name="_subject" value="[News Digest] お問い合わせ・ご要望">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_autoresponse" value="お問い合わせありがとうございます。内容を確認のうえ追ってご連絡します。（AI・クラウド ニュースダイジェスト）">
+        <input type="hidden" name="_next" value="https://shintbokuf.github.io/shinmews20260701/">
+        <div class="fields">
+          <label class="field"><span>Name</span><input type="text" name="name" placeholder="お名前（任意）" autocomplete="name"></label>
+          <label class="field"><span>Email</span><input type="email" name="email" placeholder="返信希望の方（任意）" autocomplete="email"></label>
+        </div>
+        <label class="field"><span>Message</span><textarea name="message" placeholder="知りたいテーマ・ご相談内容をご記入ください" required></textarea></label>
+        <button type="submit" class="contact-btn">送信する&nbsp;→</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">本ダイジェストは各社の公開情報を基にAIが生成した「解説・導読」です。詳細は各記事末尾の関連リンク（原文）をご確認ください。</footer>
+
+<script>
+document.addEventListener('click',function(e){
+  var a=e.target.closest('[data-gc]'); if(!a) return;
+  if(window.goatcounter&&window.goatcounter.count){
+    window.goatcounter.count({path:a.getAttribute('data-gc'),title:'click:'+a.getAttribute('data-gc'),event:true});
+  }
+});
+</script>
+</body>
+</html>
