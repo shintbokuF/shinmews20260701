@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>GitHubのAI開発プラットフォーム戦略が拡大、Copilotとクラウド実行の統合が進む | AI・クラウド ニュースダイジェスト</title>
+<title>GitHub Copilotのクラウド実行が“操作代行”へ進化、保存ディレクトリ管理も追加 | AI・クラウド ニュースダイジェスト</title>
 <link rel="icon" href="../static/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,24 +19,23 @@
 <main class="article-container">
   <div class="article-meta">
     <span class="pill" style="background:#6B2EB0"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></svg>AI開発ツール</span>
-    <span class="article-date">2026-12-20</span>
+    <span class="article-date">2026-12-21</span>
   </div>
-  <h1 class="article-title"><mark style="background:#8A3FE026">GitHub</mark>のAI開発プラットフォーム戦略が拡大、<mark style="background:#8A3FE026">Copilot</mark>とクラウド実行の統合が進む</h1>
+  <h1 class="article-title">GitHub <mark style="background:#8A3FE026">Copilot</mark>のクラウド実行が“操作代行”へ進化、保存ディレクトリ管理も追加</h1>
 
   <div class="three-block">
     <div class="three-block-head">3行でわかる！今日のニュース</div>
-    <ul><li><mark style="background:#8A3FE026">Copilot</mark>がクラウド内で実行操作を担う。</li><li><mark style="background:#8A3FE026">VS Code</mark>がテストとデバッグを統合する。</li><li><mark style="background:#8A3FE026">GitHub</mark>は開発基盤として役割を広げる。</li></ul>
+    <ul><li><mark style="background:#8A3FE026">Copilot CLI</mark>が保存権限で再利用性を高めた。</li><li>同一リポジトリで<mark style="background:#8A3FE026">フォルダアクセス</mark>を継続できる。</li><li>開発支援は一時補助から<mark style="background:#8A3FE026">操作代行</mark>へ進む。</li></ul>
   </div>
 
   <div class="summary-pair">
-    <p class="sum-ja">GitHubは、Copilotを中核に据えたAI開発基盤の拡張を進めている。VS Code 1.151ではクラウド上のセッションでデスクトップアプリやブラウザを操作できる実行機能が追加され、開発・テスト・デバッグを同じ流れで回しやすくなった。開発者ツールやagentフレームワーク競争が続くなか、GitHubは「コードを書く場所」から「実行して確かめる場所」へと役割を広げている。</p>
-    <p class="sum-en">GitHub is expanding its AI development platform strategy around Copilot. VS Code 1.151 adds cloud-session computer use for operating desktop apps and browsers, making it easier to run, test, and debug in one flow. As developer-tool and agent-framework competition intensifies, GitHub is extending its role from code editing into cloud execution and validation.</p>
+    <p class="sum-ja">GitHub CopilotのCLI系機能で、同一リポジトリ内のフォルダアクセスを次回以降に保存できるようになり、開発支援が単なる補助から継続的な操作代行へ近づいています。現時点で確認できる検索結果では、少なくともリポジトリ単位での権限・アクセスの扱いを持続化する方向が示されています。</p>
+    <p class="sum-en">GitHub Copilot&#39;s CLI-related capability now preserves folder access across sessions within the same repository, signaling a shift from assistance to more persistent operation delegation. The available search results indicate repository-scoped access handling is becoming stateful.</p>
   </div>
 
-  <div class="article-body"><p>GitHubをめぐるAI開発ツール競争は、単なるコード補完の段階を越えつつある。今回のポイントは、VS Code 1.151で「Computer use in cloud sessions」がpreviewとして追加され、Copilotがクラウドのサンドボックス内でデスクトップアプリやブラウザを操作できるようになったことだ。これにより、アプリの実行、検証、デバッグを同じ作業導線で回しやすくなる <sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup>。</p>
-<p>重要なのは、この変化が「書く」機能の強化ではなく、「動かして確かめる」工程までAIに寄せている点だ。Open Desktop in the Agents windowで作業の進行を追える設計は、開発者がAIの作業を監督しながら進める前提を示している。つまりGitHubは、Copilotを編集補助の枠に閉じ込めず、クラウド実行と観測を含む実務レベルの開発環境へと引き上げている <sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup>。</p>
-<p>この方向性は、Claude CodeやCursor、LangChain系のagentフレームワークが伸ばしてきた「人に代わって手を動かす」価値とも重なる。検索結果で確認できる範囲では、GitHub自身が「complete AI-powered developer platform」と位置づけられており、開発者向けのAI基盤としての自己定義を強めている <sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup>。今回のVS Code更新は、その看板を具体的な実装へ落とし込む動きと読める。</p>
-<p>実務面では、クラウド上での実行と検証が近づくほど、ローカル環境差分や手作業の切り替えコストを抑えやすい。一方で、AIがデスクトップアプリやブラウザを操作する以上、何を任せ、どこを人が確認するかという運用設計の重要性は増す。GitHubの戦略は、開発者体験を磨くだけでなく、AIエージェント時代の標準的な作業環境を自社プロダクト群の中で整えようとする流れとして捉えるのが自然だ <sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup>。</p></div>
+  <div class="article-body"><p>GitHub Copilotのクラウド実行まわりで、開発者が一度許可したフォルダアクセスを同じリポジトリの次回セッションでも使えるようにする変更が入った。リリースノートでは「Save folder access for future sessions in the same repository」と明記され、`/add-dir --save` で保存でき、`/list-dirs` で確認し、アクセスを取り消せることが示されている<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup>。この動きは、Copilotがその場限りの補助ではなく、作業文脈をまたいで“任せられる範囲”を広げていることを意味する。</p>
+<p>今回のポイントは、単に機能が増えたという話ではない。保存されたフォルダアクセスをもとに、次のセッションでも同じ前提で作業を続けられるため、ユーザーが毎回同じ許可を与え直す摩擦が減る<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup>。つまり、開発者はプロンプトを打って答えを受け取るだけでなく、Copilotに対して実際の作業対象を継続的に預けやすくなる。これは、AI開発ツールが“提案する助手”から“操作を肩代わりするエージェント”へ移る流れの一例といえる<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup>。</p>
+<p>検索結果として確認できるGitHubの会社情報では、GitHubは開発者向けプラットフォームとコードコラボレーションを事業の中心に置く企業として示されている<sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup>。その文脈で見ると、Copilotの機能拡張は、単なるコード補完の枠を超え、開発の実行面まで支える方向にある。Claude Code、Cursor、LangChain系のエージェントフレームワークが注目されるなかで、GitHub Copilotもまた、開発者の操作をどこまで安全に、どこまで継続的に代行できるかという競争軸に入ってきたとみてよい<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup>。</p></div>
 
   
   <div class="references">
@@ -44,13 +43,13 @@
     <ol>
       
       <li id="ref-1">
-        <a href="https://visualstudiomagazine.com/blogs/release-radar/2026/12/vs-code-1-151-adds-background-automations-and-expands-remote-agent-work.aspx" target="_blank" rel="noopener noreferrer">VS Code 1.151 Adds Background Automations and Expands Remote Agent Work</a>
-        <span class="ref-source">— Visual Studio Magazine</span>
+        <a href="https://github.com/github/copilot-cli/releases" target="_blank" rel="noopener noreferrer">Releases · github/copilot-cli · GitHub</a>
+        <span class="ref-source">— GitHub</span>
       </li>
       
       <li id="ref-2">
         <a href="https://tavily.com/knowledge/company/WGf4o1saQ1yD" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <span class="ref-source">— Tavily</span>
+        <span class="ref-source">— GitHub</span>
       </li>
       
     </ol>
