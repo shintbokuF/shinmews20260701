@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude Code・Codex・Copilotが週次で進化、AI開発ツールは“レビュー自動化”へ加速 | AI・クラウド ニュースダイジェスト</title>
+<link rel="icon" href="../static/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,700;125,800&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../static/style.css">
+<script data-goatcounter="https://shinmews.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body style="--cat-light:#8A3FE0;--cat-dark:#6B2EB0;--hl:#8A3FE026">
+<header class="masthead">
+  <a class="back-link" href="../index.html">← ダイジェスト一覧へ</a>
+</header>
+
+<main class="article-container">
+  <div class="article-meta">
+    <span class="pill" style="background:#6B2EB0"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></svg>AI開発ツール</span>
+    <span class="article-date">2026-12-24</span>
+  </div>
+  <h1 class="article-title"><mark style="background:#8A3FE026">Claude Code</mark>・<mark style="background:#8A3FE026">Codex</mark>・<mark style="background:#8A3FE026">Copilot</mark>が週次で進化、AI開発ツールは“レビュー自動化”へ加速</h1>
+
+  <div class="three-block">
+    <div class="three-block-head">3行でわかる！今日のニュース</div>
+    <ul><li><mark style="background:#8A3FE026">Claude Code</mark>が、積み上げブランチのレビューを強化した。</li><li><mark style="background:#8A3FE026">Codex</mark>と<mark style="background:#8A3FE026">Copilot</mark>が、開発支援の実用機能を拡充した。</li><li>MCP周辺が、正式提供で運用段階に近づいた。</li></ul>
+  </div>
+
+  <div class="summary-pair">
+    <p class="sum-ja">今週のAIコーディング関連アップデートでは、Claude Codeの2.1.352系更新、Codex CLIの0.178.0、GitHub Copilotのコードレビュー正式提供が並びました。Claude Codeはスタックされたブランチをまとめてレビューできるようになり、MCPのパラメータ単位で制御する仕組みも加わっています。さらに、ClaudeのMCPトンネル正式提供も話題で、開発者向けエージェント基盤の実用化が一段と進んだ週でした。[1][3][5]</p>
+    <p class="sum-en">This week brought a rapid round of updates across AI coding tools: Claude Code 2.1.352, Codex CLI 0.178.0, and GitHub Copilot’s GA code review. Claude Code expanded stacked-branch review and parameter-level MCP controls, while Claude’s MCP tunnel also moved to formal availability, signaling faster maturation of developer agents.[1][3][5]</p>
+  </div>
+
+  <div class="article-body"><p>今週のAI開発ツールは、派手な単発新機能よりも「レビュー」と「運用制御」を厚くする更新が目立った。中心にあるのはClaude Code、Codex CLI、GitHub Copilotで、いずれも開発者が日常的に触る面を着実に磨いている。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup><sup class="cite"><a id="cite-4" href="#ref-4" style="color:#8A3FE0">[4]</a></sup></p>
+<p>まずClaude Codeは2.1.352で、積み上げ型のブランチをまとめて扱う `/code-review --stack` を追加した。レビュー対象のブランチを一段ずつ追うのではなく、関連するブランチ群をひとまとめに見られるため、スタック運用をしているチームほど効果が大きい。さらに、MCPツールの単一パラメータに対して deny / ask ルールを設定できるようになり、たとえば pull request 作成時の repo パラメータを細かく制御する使い方が示されている。<sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup><sup class="cite"><a id="cite-4" href="#ref-4" style="color:#8A3FE0">[4]</a></sup><sup class="cite"><a id="cite-5" href="#ref-5" style="color:#8A3FE0">[5]</a></sup><sup class="cite"><a id="cite-6" href="#ref-6" style="color:#8A3FE0">[6]</a></sup></p>
+<p>この流れは、Claude Codeが単なる対話型アシスタントから、権限とレビューを意識した開発オペレーションの補助役へ移っていることを示している。特にMCPのパラメータ単位での制御は、外部ツール連携を広げながらも、誤操作や過剰なアクセスを抑えたい現場にとって実務的な改善だ。<sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup><sup class="cite"><a id="cite-4" href="#ref-4" style="color:#8A3FE0">[4]</a></sup><sup class="cite"><a id="cite-6" href="#ref-6" style="color:#8A3FE0">[6]</a></sup></p>
+<p>Codex CLIでも更新が続き、0.178.0では新規チャットの既定がGPT-6.3 Astraになったとまとめられている。モデル選択の既定値が変わるのは一見地味だが、日常利用では体感に直結するため、作業開始時のレスポンスや会話品質に影響しやすい。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup></p>
+<p>一方のGitHub Copilotは、コードレビューの5機能が正式提供になったことが大きなトピックだ。AI補助の中心が「書く」から「直す」「確認する」へ広がるなかで、レビュー機能のGAは開発フローへの定着を後押しする。加えて、クラウド側でdotfilesを同期する動きも話題になっており、個人設定を含めた開発環境の再現性を高める方向が見えている。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup></p>
+<p>さらに、今週はClaudeのMCPトンネル正式提供も挙がった。MCP連携はエージェントや開発ツールの外部接続を強くする基盤だが、それが正式提供に進むことで、実験的機能からチーム導入を見据えたレベルへ一歩進んだといえる。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup></p>
+<p>総じて今週は、AI開発ツールが「コードを書かせる」段階から、「レビューし、権限を絞り、運用に組み込む」段階へ進んだ週だった。Claude Code、Codex、Copilotはいずれも機能追加の方向性が異なりつつ、共通して開発者の本番ワークフローに食い込もうとしている。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup><sup class="cite"><a id="cite-4" href="#ref-4" style="color:#8A3FE0">[4]</a></sup></p></div>
+
+  
+  <div class="references">
+    <div class="ref-head">▼ 関連リンク / References</div>
+    <ol>
+      
+      <li id="ref-1">
+        <a href="https://www.youtube.com/watch?v=LkwxDyOTn68" target="_blank" rel="noopener noreferrer">今週のAIコーディングニュースまとめ｜Claude Code 2.1.352・Codex 0.178.0・CopilotコードレビューGA</a>
+        <span class="ref-source">— YouTube</span>
+      </li>
+      
+      <li id="ref-2">
+        <a href="https://aidevpulse.com/2026/12/18/aidevpulse-2026-12-18-copilot-cloud-dotfiles-claude-code-2-1-352-xcode-ga-codex-0-179" target="_blank" rel="noopener noreferrer">GitHub Copilot Syncs Your Dotfiles to the Cloud as Claude Code Adds Stacked-Branch Reviews</a>
+        <span class="ref-source">— Aidevpulse</span>
+      </li>
+      
+      <li id="ref-3">
+        <a href="https://www.eversynced.com/blog/eversynced-ai-weekly-december-21-2026" target="_blank" rel="noopener noreferrer">Eversynced AI Weekly - December 21, 2026 — Eversynced</a>
+        <span class="ref-source">— Eversynced</span>
+      </li>
+      
+      <li id="ref-4">
+        <a href="https://ai-tldr.dev/releases/anthropic-claude-code-2-1-352" target="_blank" rel="noopener noreferrer">Claude Code 2.1.352 — stacked-branch code review, per-parameter MCP rules</a>
+        <span class="ref-source">— AI/TLDR</span>
+      </li>
+      
+      <li id="ref-5">
+        <a href="https://www.vibehacker.com/news/claude-code-2-1-352-adds-code-review-stack-and-parameter-level-rules-for-mcp-too" target="_blank" rel="noopener noreferrer">Claude Code 2.1.352 adds /code-review --stack and parameter-level rules for MCP tools · VibeHacker</a>
+        <span class="ref-source">— VibeHacker</span>
+      </li>
+      
+      <li id="ref-6">
+        <a href="https://buttondown.com/dailyeval/archive/claude-code-can-now-gate-a-single-mcp-tool" target="_blank" rel="noopener noreferrer">Claude Code can now gate a single MCP tool parameter • Buttondown</a>
+        <span class="ref-source">— Buttondown</span>
+      </li>
+      
+    </ol>
+  </div>
+  
+</main>
+
+<footer class="foot">本記事は複数の公開情報を基にAIが作成したオリジナルの日本語解説です。引用元の原文は上記リンクをご参照ください。</footer>
+</body>
+</html>

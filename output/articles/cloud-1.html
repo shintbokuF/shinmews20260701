@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AWS Bedrockは東京リージョン従量課金で国内処理を保証、Azure OpenAI・Google Geminiは限定的—AIクラウドの“データ所在”差が鮮明に | AI・クラウド ニュースダイジェスト</title>
+<link rel="icon" href="../static/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,700;125,800&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../static/style.css">
+<script data-goatcounter="https://shinmews.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body style="--cat-light:#3654D6;--cat-dark:#28409E;--hl:#3654D626">
+<header class="masthead">
+  <a class="back-link" href="../index.html">← ダイジェスト一覧へ</a>
+</header>
+
+<main class="article-container">
+  <div class="article-meta">
+    <span class="pill" style="background:#28409E"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18h9a4 4 0 0 0 .5-7.97A5.5 5.5 0 0 0 6 9.5 3.5 3.5 0 0 0 7 18Z"/><path d="M10 13.5h2M12 13.5v2"/></svg>クラウド</span>
+    <span class="article-date">2026-12-24</span>
+  </div>
+  <h1 class="article-title">AWS <mark style="background:#36<mark style="background:#3654D626">54</mark>D626">Bedrock</mark>は東京リージョン従量課金で国内処理を保証、<mark style="background:#3654D626">Azure OpenAI</mark>・Google <mark style="background:#3654D626">Gemini</mark>は限定的—AIクラウドの“データ所在”差が鮮明に</h1>
+
+  <div class="three-block">
+    <div class="three-block-head">3行でわかる！今日のニュース</div>
+    <ul><li><mark style="background:#3654D626">Bedrock</mark>は東京従量課金で国内処理を広げた</li><li>Azure OpenAIは<mark style="background:#3654D626">東日本</mark>の対象モデルが少ない</li><li><mark style="background:#3654D626">Gemini</mark>は地域別だが適用範囲に制約がある</li></ul>
+  </div>
+
+  <div class="summary-pair">
+    <p class="sum-ja">AWS Bedrockは、東京リージョンの従量課金でも日本国内処理を実現できるモデルが54に広がり、AIクラウド選定で重要な「データがどこで処理されるか」を前面に押し出した。一方、Azure OpenAIは東日本の従量課金で選べるモデルが5に限られ、Google Geminiも標準リージョンと主権対応の多地域エンドポイントで扱えるモデル範囲に差があることが、実測と公式ドキュメントから浮かび上がった。</p>
+    <p class="sum-en">AWS Bedrock stands out for enabling Japan-only processing under pay-as-you-go usage in the Tokyo Region, with 54 available models. In contrast, Azure OpenAI appears limited to five East Japan standard pay-as-you-go models, while Google Gemini shows a more constrained regional model scope, highlighting a clear data-location gap across AI cloud platforms.</p>
+  </div>
+
+  <div class="article-body"><p>生成AIの導入で、性能や価格と同じくらい重要になっているのが「データがどこで処理されるか」です。今回の検証では、AWS Bedrock、Azure OpenAI、Google Gemini（Vertex AI）をCLIと公式ドキュメントで比較した結果、従量課金のまま日本国内処理が保証されるのはAWS Bedrockだけ、という差がはっきりしました<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#3654D6">[1]</a></sup>。つまり、単に「東京リージョンで使える」ことと、「処理が国内で完結する」ことは同義ではありません。</p>
+<p>AWS Bedrockでは、`jp.`プロファイルの9モデルに加えて、東京In-Regionの45モデルが使え、合計54モデルが日本国内処理の選択肢になります<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#3654D6">[1]</a></sup>。AWS自身のセキュリティ関連ブログでも、Bedrockはリージョン内でオンデマンド実行でき、必要に応じてクロスリージョンの推論経路も持つと整理されており、データ所在の制御を設計の中心に置いていることがうかがえます<sup class="cite"><a id="cite-8" href="#ref-8" style="color:#3654D6">[8]</a></sup>。さらに、Bedrockのモデルカードには、2026年12月1日開始の新モデルも掲載されており、AWSがBedrockのモデル群を継続的に拡充している様子が確認できます<sup class="cite"><a id="cite-2" href="#ref-2" style="color:#3654D6">[2]</a></sup>。</p>
+<p>対照的に、Azure OpenAIは東日本Standardの従量課金で使えるモデルが5つに限られるとされ、国内処理を前提にした柔軟な選択肢はBedrockほど広くありません<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#3654D6">[1]</a></sup>。Google Geminiも、標準リージョンエンドポイントと主権・法域向けのマルチリージョンエンドポイントが分かれており、後者はGemini 3ファミリー以降を主対象とする一方で、旧世代モデルは別扱いになると案内されています<sup class="cite"><a id="cite-3" href="#ref-3" style="color:#3654D6">[3]</a></sup>。要するに、Google側も「地域で使える」ことは示しているものの、モデルごとの適用範囲まで含めると一様ではない、ということです<sup class="cite"><a id="cite-3" href="#ref-3" style="color:#3654D6">[3]</a></sup>。</p>
+<p>この差は、企業のAIガバナンスに直結します。たとえば、個人情報や機密情報を扱う業務では、クラウドの地理的な配置だけでなく、どの課金形態・どのモデル・どの経路で処理されるかまで確認しないと、期待したデータ所在要件を満たせない可能性があります<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#3654D6">[1]</a></sup><sup class="cite"><a id="cite-8" href="#ref-8" style="color:#3654D6">[8]</a></sup>。今回の比較は、AIクラウド選定が「どのモデルが安いか」から、「どこで、どの条件で、どの範囲まで国内処理できるか」へ移っていることを示しています。AWS Bedrockはその答えを最も明確に提示した一方で、Azure OpenAIとGoogle Geminiは少なくとも従量課金・地域固定の文脈では、まだ限定的です<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#3654D6">[1]</a></sup><sup class="cite"><a id="cite-3" href="#ref-3" style="color:#3654D6">[3]</a></sup>。</p></div>
+
+  
+  <div class="references">
+    <div class="ref-head">▼ 関連リンク / References</div>
+    <ol>
+      
+      <li id="ref-1">
+        <a href="https://t.co/0Q94Tzceo0" target="_blank" rel="noopener noreferrer">従量課金で国内処理できるLLMはBedrockだけだった。54モデルに「1+1=」を実行した記録 #AWS - Qiita</a>
+        <span class="ref-source">— Qiita</span>
+      </li>
+      
+      <li id="ref-2">
+        <a href="https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-cyber.html" target="_blank" rel="noopener noreferrer">Daybreak Red: GPT-6 Cyber - Amazon Bedrock</a>
+        <span class="ref-source">— AWS Docs</span>
+      </li>
+      
+      <li id="ref-3">
+        <a href="https://docs.cloud.google.com/gemini/platform/resources/supported-capabilities" target="_blank" rel="noopener noreferrer">Supported capabilities | Gemini platform | Google Cloud Documentation</a>
+        <span class="ref-source">— Google Cloud Documentation</span>
+      </li>
+      
+      <li id="ref-4">
+        <a href="https://releases.fru.dev/releases/aws-bedrock-2026-12-18-amazon-bedrock-adds-claude-opus-5-5-in-region-support-in-south-korea-seo" target="_blank" rel="noopener noreferrer">AWS: Amazon Bedrock adds Claude Opus 5.5 in-region support</a>
+        <span class="ref-source">— fru.dev</span>
+      </li>
+      
+      <li id="ref-5">
+        <a href="https://metarix.io/aws-bedrock" target="_blank" rel="noopener noreferrer">AWS Bedrock Explained: Models &amp; Pricing (2026) · Metarix</a>
+        <span class="ref-source">— Metarix</span>
+      </li>
+      
+      <li id="ref-6">
+        <a href="https://aiengineeringfromscratch.com/compare/aws-bedrock-vs-vertex-ai" target="_blank" rel="noopener noreferrer">Amazon Bedrock vs Vertex AI</a>
+        <span class="ref-source">— AI Engineering From Scratch</span>
+      </li>
+      
+      <li id="ref-7">
+        <a href="https://shattered.io/amazon-bedrock-pricing-vs-azure-foundry-gpt-6-3-astra-dec-18" target="_blank" rel="noopener noreferrer">Amazon Bedrock Pricing vs Azure Foundry: Astra at $8</a>
+        <span class="ref-source">— shattered.io</span>
+      </li>
+      
+      <li id="ref-8">
+        <a href="https://aws.amazon.com/blogs/security/build-a-data-residency-compliant-ai-assistant-with-amazon-bedrock-agentcore" target="_blank" rel="noopener noreferrer">Build a data-residency-compliant AI assistant with Amazon Bedrock AgentCore | AWS Security Blog</a>
+        <span class="ref-source">— AWS Security Blog</span>
+      </li>
+      
+    </ol>
+  </div>
+  
+</main>
+
+<footer class="foot">本記事は複数の公開情報を基にAIが作成したオリジナルの日本語解説です。引用元の原文は上記リンクをご参照ください。</footer>
+</body>
+</html>

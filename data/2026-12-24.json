@@ -1,0 +1,1147 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T03:03:05.616640+00:00",
+  "sections": [
+    {
+      "slug": "japan",
+      "name": "日本国内",
+      "accent": "#D6314B",
+      "accent_dark": "#AA2439",
+      "icon": "torii",
+      "articles": [
+        {
+          "title": "デジタル庁、ガバメントAI用国産LLMを選定　tsuzumi 2やPLaMo 2.0などで本格実証へ",
+          "summary_ja": "デジタル庁は、行政向け生成AI基盤「源内」で試用する国産LLM 7件を選定した。tsuzumi 2やPLaMo 2.0 Primeなどを、全府省庁約18万人規模の実証で検証し、2027年度の政府調達につなげる方針だ。",
+          "summary_en": "Japan's Digital Agency has selected seven domestic LLMs for trial use in its government AI platform Gennai. The models, including tsuzumi 2 and PLaMo 2.0 Prime, will be tested across roughly 180,000 officials, with procurement targeted for FY2027.",
+          "three_lines": [
+            "デジタル庁が国産LLM7件を選定した。",
+            "源内を約18万人に広げて実証を進める。",
+            "優良モデルは2027年度に政府調達する。"
+          ],
+          "body_ja": "デジタル庁が、政府向け生成AI基盤「源内」で試す国産LLM 7件を選定した。対象にはNTTデータの「tsuzumi 2」、KDDI/ELYZAの「Llama-3.1-ELYZA-JP-70B」、Preferred Networksの「PLaMo 2.0 Prime」などが含まれる。公募には15件の応募があり、書類審査と評価テストを通過したモデルが次の実証段階に進む[2][4][7]。\n\n今回の選定の狙いは、単にAIを導入することではなく、日本語や行政実務との相性を見極めることにある。デジタル庁は、人口減少や少子高齢化で人手不足が深刻化する中、公共サービスを維持・強化するには政府が生成AIを積極活用すべきだとしている。そのため、まずは自らの環境で使い込み、行政で本当に使えるかを確かめる「隗より始めよ」の姿勢を取っている[1][4][7]。\n\n実証の規模も大きい。源内はまずデジタル庁職員向けに内製で整備され、その後、全府省庁の職員約18万人へ展開する計画だ。ASCII.jpによれば、国産LLMを実際の行政業務で試し、その有用性や適合性を見極めたうえで、2027年度に優れたモデルを政府調達する流れが示されている。ITmedia AI＋も、2026年8月ごろから試用を始め、2027年1月に評価を公表し、4月以降に有償調達へ進む見通しを伝えている[1][3]。\n\nさらに、実証環境は国産クラウドとの組み合わせでも注目される。日経クロステックによると、源内で試用する国産AIのうち3モデルは、2026年8月からさくらインターネットの国産クラウド「さくらのクラウド」で稼働する。政府がガバメントクラウド上でさくらのクラウドを利用するのは初めてで、AIモデルだけでなく、基盤インフラも含めて国内で完結させる方向性が見えてきた[6]。\n\n今回の動きは、国産LLMの技術競争を政府調達と結びつける点でも重要だ。政府が実運用に近い条件で複数モデルを検証し、結果をもとに調達先を絞ることで、国内ベンダーにとっては大きな商機になる。一方で、行政用途では精度だけでなく、説明責任、セキュリティ、データの取り扱い、運用のしやすさが問われる。デジタル庁の実証は、日本のガバメントAIが“使える国産LLM”を見極める試金石になりそうだ[2][3][4][6]。",
+          "references": [
+            {
+              "id": 1,
+              "title": "18万人の政府職員で国産AIを使って・育てる デジ庁の行政AI「源内」は最終実証フェーズへ (1/2)",
+              "url": "https://ascii.jp/elem/000/004/379/4379454",
+              "source": "ASCII.jp"
+            },
+            {
+              "id": 2,
+              "title": "デジタル庁、ガバメントAI用国産LLMを選定 tsuzumi 2やPLaMo 2.0など",
+              "url": "https://www.watch.impress.co.jp/docs/news/2091358.html",
+              "source": "Impress Watch"
+            },
+            {
+              "id": 3,
+              "title": "“政府認定AI”選定へ デジタル庁、国産7モデルを検証 全府省庁18万人に展開",
+              "url": "https://www.itmedia.co.jp/aiplus/article/2603/06/1260306097",
+              "source": "ITmedia AI＋"
+            },
+            {
+              "id": 4,
+              "title": "デジタル庁、政府で使用する「国産AI」7つを選定 さらに絞り込みへ",
+              "url": "https://japan.cnet.com/article/35244785",
+              "source": "CNET Japan"
+            },
+            {
+              "id": 5,
+              "title": "“政府認定AI”選定へ　デジタル庁、国産7モデルを検証　全府省庁18万人に展開",
+              "url": "https://www.itmedia.co.jp/aiplus/articles/2603/06/news097.html",
+              "source": "ITmedia AI＋"
+            },
+            {
+              "id": 6,
+              "title": "政府、NTTデータ・富士通・Preferredの国産AIを「さくらのクラウド」で試用へ",
+              "url": "https://xtech.nikkei.com/atcl/nxt/news/24/03303?i_cid=nbpnxt_new_top_01",
+              "source": "日経クロステック（xTECH）"
+            },
+            {
+              "id": 7,
+              "title": "デジタル庁、国産LLM7件を選定 政府AIで8月から試用へ",
+              "url": "https://weekly.ascii.jp/elem/000/004/379/4379302",
+              "source": "週刊アスキー"
+            }
+          ],
+          "published_date": "2026-12-24",
+          "category": "japan",
+          "title_highlights": [
+            "tsuzumi 2",
+            "PLaMo 2.0",
+            "源内"
+          ],
+          "three_lines_highlights": [
+            "国産LLM7件",
+            "18万人",
+            "2027年度"
+          ],
+          "id": "japan-1"
+        },
+        {
+          "title": "政府がAIに1兆円投資へ、国産基盤モデルとフィジカルAIを成長戦略の柱に",
+          "summary_ja": "政府はAIを「危機管理投資」と位置づけ、国から1兆円を投じる方針を打ち出した。国産の基盤モデル開発、政府専用AI「源内」の活用拡大、そしてロボットや産業現場に広がるフィジカルAIの社会実装を同時に進め、日本の強みを産業競争力に変える狙いだ。[1][4][5][6]",
+          "summary_en": "Japan’s government has announced a 1 trillion yen investment in AI, framing it as a strategic resilience investment. The policy emphasizes domestic foundation models, wider use of the government AI platform Gennai, and large-scale deployment of physical AI in robotics and industry.[1][4][5][6]",
+          "three_lines": [
+            "政府はAIへ1兆円投資を掲げた。",
+            "国産基盤モデルと源内を強化する。",
+            "フィジカルAIを成長戦略の柱にする。"
+          ],
+          "body_ja": "高市早苗首相は、AIの活用と開発に関する政府の初の基本計画をまとめ、AI関連施策に国として1兆円を投じる方針を示した。単なる技術振興ではなく、「危機管理投資」として官民の投資を押し上げる考えで、信頼性の高いAIを日本の質の高いデータで戦略的に育てる姿勢を鮮明にした。[1][2]\n\n今回の政策で目立つのは、海外の大規模モデルに依存するのではなく、国産の基盤モデルを育てるという方向性だ。政府は、日本の強みである高品質なデータや通信環境を生かし、医療・介護・金融など人手不足が深刻な分野への導入も後押しする方針を閣議決定した。AIを単なる効率化ツールではなく、国内産業の底上げと海外展開の巻き返しに使う構図が見えている。[5]\n\nあわせて、デジタル庁の生成AIプラットフォーム「源内」を政府職員10万人超に広げ、2026年5月をめどに本格活用を始める計画も示された。政府が自らAIを使い込むことで、行政実務の改善だけでなく、調達やガイドライン整備の実例を作る狙いがあるとみられる。[4][1]\n\nもう一つの柱が、フィジカルAIの社会実装だ。首相は関連企業との意見交換で「大規模かつ戦略的に推進」する意向を示し、フィジカルAIを戦略17分野に位置づけた。2040年に世界シェア3割、20兆円市場の獲得を目標に掲げており、製造、物流、インフラなど日本が強みを持つ現場データを競争力の源泉に変える発想がある。[6][7][8]\n\nこの文脈で重要なのは、AI政策がソフトウエア単体ではなく、ロボットや現場機器まで含む「実装競争」に移っていることだ。別報では、フィジカルAIの本格普及には安全性や規制整備が欠かせないと指摘されており、政府の巨額投資は研究開発だけでなく、制度設計や実証環境の整備まで含む長期戦になる可能性が高い。[3]\n\n要するに、今回の1兆円投資は、国産モデルの育成、行政のAI利用拡大、そしてロボットを含むフィジカルAIの普及を一本の線でつなぐ政策パッケージだ。日本は「AIを使う国」から、「AIを作り、現場に実装する国」へ転じられるか。今回の基本計画は、その分岐点になりそうだ。[1][5][6]",
+          "references": [
+            {
+              "id": 1,
+              "title": "政府、AIに1兆円投資へ 基盤モデル国産化やフィジカルAI実装めざす - 日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOUA194VB0Z11C25A2000000",
+              "source": "日本経済新聞"
+            },
+            {
+              "id": 2,
+              "title": "政府、AIに1兆円投資へ　基盤モデル国産化やフィジカルAI実装めざす - 日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOUA194VB0Z11C25A2000000?msockid=0d732c11d2b76d502c373a19d3b26cdd",
+              "source": "日本経済新聞"
+            },
+            {
+              "id": 3,
+              "title": "26年のAIは「体」の勝負に　フィジカルAI・ロボットまとめ読み - 日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOUC267L70W5A221C2000000",
+              "source": "日本経済新聞"
+            },
+            {
+              "id": 4,
+              "title": "政府職員10万人超が生成AI基盤「源内」活用へ 高市首相が方針示す - ITmedia AI＋",
+              "url": "https://www.itmedia.co.jp/aiplus/articles/2512/19/news133.html",
+              "source": "ITmedia AI＋"
+            },
+            {
+              "id": 5,
+              "title": "AI開発強化へ国主導、政府が初の基本計画を決定 海外展開巻き返し - 日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOUA225CF0S5A221C2000000",
+              "source": "日本経済新聞"
+            },
+            {
+              "id": 6,
+              "title": "高市早苗首相、フィジカルAIの社会実装「大規模かつ戦略的に推進」 - 日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOUA123VP0S6A111C2000000",
+              "source": "日本経済新聞"
+            },
+            {
+              "id": 7,
+              "title": "3年10ヵ月で日本は周回遅れに！ フィジカルAIにおける日本の現在地と、高市首相が国家目標として語るAIロボット1000万台 - 週刊アスキー",
+              "url": "https://weekly.ascii.jp/elem/000/004/438/4438869/2",
+              "source": "週刊アスキー"
+            },
+            {
+              "id": 8,
+              "title": "3年10ヵ月で日本は周回遅れに！ フィジカルAIにおける日本の現在地と、高市首相が国家目標として語るAIロボット1000万台 (2/2) - ASCII.jp",
+              "url": "https://ascii.jp/elem/000/004/438/4438869/2",
+              "source": "ASCII.jp"
+            }
+          ],
+          "published_date": "2026-12-24",
+          "category": "japan",
+          "title_highlights": [
+            "1兆円",
+            "基盤モデル",
+            "フィジカルAI"
+          ],
+          "three_lines_highlights": [
+            "1兆円",
+            "源内",
+            "フィジカルAI"
+          ],
+          "id": "japan-2"
+        },
+        {
+          "title": "政府、AI基本計画を閣議決定　サイバー防御に高性能AIを本格活用",
+          "summary_ja": "政府はAI基本計画を閣議決定し、高性能AIをサイバー攻撃対策や安全性評価に使う方針を明確にした。2025年12月に策定した計画を短期間で改定した背景には、技術進化の速さと悪用リスクの高まりがある。あわせて統合イノベーション戦略2026も決定し、人材育成と研究基盤の強化を急ぐ。",
+          "summary_en": "Japan’s government approved a revised AI basic plan, positioning high-performance AI for cyber defense and safety evaluation while also strengthening research talent and infrastructure in its 2026 innovation strategy.",
+          "three_lines": [
+            "政府はAI計画を改定し、閣議決定した。",
+            "高性能AIをサイバー防御に活用する。",
+            "博士人材と研究基盤の強化も進める。"
+          ],
+          "body_ja": "政府がAI政策の指針となる新たな「AI基本計画」を閣議決定した。今回のポイントは、高性能AIをサイバー攻撃への対策や安全性評価に使うと明記したことだ。攻撃に対する防御力を「不断に強化する」と打ち出し、AIを“守り”のインフラとしても位置づけた点が目を引く[1][2]。\n\n注目すべきは、2025年12月に策定した計画を、わずか短期間で改定したことだ。背景には、高性能AIの進化が非常に速く、既存の制度や運用ルールだけでは追いつきにくい現実がある。高市早苗首相は、AIを前提に規制や運用ルールを府省庁横断で見直す考えを示しており、政府が“作って終わり”ではなく、機動的に更新していく姿勢が鮮明になった[1][2]。\n\n今回の閣議決定は、サイバー対策に限った話ではない。同日に「統合イノベーション戦略2026」も決まり、人材育成を軸に研究基盤の強化を進める方針が示された。30年度までに博士号取得者を年間2万人、若手研究者の海外派遣を累計3万人にする目標は、AIを含む先端技術の競争力を底上げする狙いと読める[1]。\n\n日本のAI政策はここ数か月、基本計画の改定、AI戦略本部での決定、そして閣議決定へとテンポよく進んできた。これは、AIを産業振興の道具として使うだけでなく、サイバー防衛や制度設計、研究人材の育成まで含めた国家戦略として扱う段階に入ったことを意味する。企業側から見れば、今後はAI導入のROIだけでなく、セキュリティ評価やガバナンス対応まで含めた実装力が問われる局面になりそうだ[1][2][3]。",
+          "references": [
+            {
+              "id": 1,
+              "title": "政府、AI・科技計画を閣議決定 サイバー対策に高性能AI活用へ - 日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOUA141D70U6A710C2000000",
+              "source": "日本経済新聞"
+            },
+            {
+              "id": 2,
+              "title": "高性能AI、安全評価とサイバー防御に活用 政府が基本計画を改定 - 日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOUA0730O0X00C26A7000000",
+              "source": "日本経済新聞"
+            },
+            {
+              "id": 3,
+              "title": "人口減対応へ行政システムにAI積極活用　政府計画、スマホ免許実現も - 日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOUA212KN0R20C26A7000000",
+              "source": "日本経済新聞"
+            }
+          ],
+          "published_date": "2026-12-24",
+          "category": "japan",
+          "title_highlights": [
+            "AI基本計画",
+            "サイバー防御",
+            "統合イノベーション戦略2026"
+          ],
+          "three_lines_highlights": [
+            "AI基本計画",
+            "高性能AI",
+            "博士2万人"
+          ],
+          "id": "japan-3"
+        },
+        {
+          "title": "デジタル庁、行政AI「源内」向けに国産LLMを公募開始　政府調達への布石か",
+          "summary_ja": "デジタル庁が、行政向け生成AI基盤「源内」で使う国内開発LLMの公募を始めた。対象はLLMに加えSLMや行政特化モデルも含み、公共サービスを担うAIの国産化を進める狙いがある。初回は無償試用として集め、今後は有償調達へ移る流れも見えてきた。",
+          "summary_en": "Japan’s Digital Agency has begun soliciting domestically developed LLMs for its administrative AI platform “Gennai.” The scope includes LLMs, SLMs, and administration-focused models, signaling a push toward locally built AI for public services. The initiative appears to be moving from a trial phase toward paid government procurement.",
+          "three_lines": [
+            "デジタル庁が国産LLMの公募を始めた。",
+            "行政AI「源内」への実装を見据える。",
+            "将来の有償調達へつながる可能性がある。"
+          ],
+          "body_ja": "デジタル庁が12月2日、行政向けAIサービスで使う国産LLMの公募を始めた。対象は、同庁が内製で運用している生成AIプラットフォーム「源内」への導入を想定したモデルで、国内開発のLLMに加え、SLMや行政分野に特化したモデルも含むという[1][3]。\\n\\n背景には、人口減少や少子高齢化で行政の担い手不足が進む中、公共サービスの維持と改善をAIで支えたいという政府側の問題意識がある。CNET Japanは、この公募を「ガバメントAI」での活用を見据えた動きと位置づけており、デジタル庁は2025年5月以降、全職員が使える生成AI環境「源内」を整備してきたと伝えている[3][6]。\\n\\n今回の公募は、単なる実証実験ではなく、政府がどの国産モデルを行政実務に適するか見極める入口になっている。ITmedia AI＋によれば、同日にはPreferred NetworksのAI翻訳サービス「PLaMo翻訳」を源内へ導入することも発表されており、まずは既存の国産AIを行政基盤へ組み込む流れが具体化している[1]。\\n\\n注目したいのは、デジタル庁が「国産」にこだわる理由だ。検索結果から読み取れる範囲でも、行政の中核業務に使うAIを国内開発モデルで賄うことは、技術面だけでなく、運用の自律性や供給網の観点でも意味を持つ。経済安全保障や地政学の議論が強まるなか、政府が使うAIを国内で確保しようとする姿勢は、今後の調達方針を占う材料になる[1][3]。\\n\\nもっとも、デジタル庁の動きは“国産なら何でもよい”という話ではない。後続の報道では、2026年3月に応募15件から7件を選定し、さらに2027年度向けには有償調達へ移る方針や、評価テストを50問から300問へ拡張する流れが示されている。つまり今回の公募は、行政実務に本当に耐えるモデルをふるいにかけ、将来の本格調達へつなぐ初期段階と見るのが自然だ[4][6][7]。\\n\\n国内AIベンダーにとっては、政府が実務用途でモデルを採用するかどうかが、技術力だけでなく信頼性、説明可能性、セキュリティ、運用適合性を問う試金石になる。行政のAI導入は、単なる生成AIブームの延長ではなく、公共調達と国産AI育成を同時に進める政策案件として、2026年も引き続き注目度が高いテーマになりそうだ[3][4][6]。",
+          "references": [
+            {
+              "id": 1,
+              "title": "デジ庁、「国産LLM」の公募開始 行政向けAIに実装へ - ITmedia AI＋",
+              "url": "https://www.itmedia.co.jp/aiplus/article/2512/02/1251202066",
+              "source": "ITmedia AI＋"
+            },
+            {
+              "id": 2,
+              "title": "デジ庁、「国産LLM」の公募開始　行政向けAIに実装へ - ITmedia AI＋",
+              "url": "https://www.itmedia.co.jp/aiplus/spv/2512/02/news066.html",
+              "source": "ITmedia AI＋"
+            },
+            {
+              "id": 3,
+              "title": "デジタル庁、AIで行政効率化へ「国産LLM」を公募開始 - CNET Japan",
+              "url": "https://japan.cnet.com/article/35241143",
+              "source": "CNET Japan"
+            },
+            {
+              "id": 4,
+              "title": "デジタル庁、AI「源内」向け国産LLM再公募 有償の政府調達へ 評価テストは50問→300問に - ITmedia AI＋",
+              "url": "https://www.itmedia.co.jp/aiplus/article/2605/29/2000000036",
+              "source": "ITmedia AI＋"
+            },
+            {
+              "id": 5,
+              "title": "18万人の政府職員で国産AIを使って・育てる デジ庁の行政AI「源内」は最終実証フェーズへ",
+              "url": "https://ascii.jp/elem/000/004/379/4379454",
+              "source": "ASCII.jp"
+            },
+            {
+              "id": 6,
+              "title": "デジタル庁、政府で使用する「国産AI」7つを選定 さらに絞り込みへ - CNET Japan",
+              "url": "https://japan.cnet.com/article/35244785",
+              "source": "CNET Japan"
+            },
+            {
+              "id": 7,
+              "title": "デジタル庁、ガバメントAI「源内」で使う国産LLMを11月公募へ 2027年度に有償調達、行政実務向け評価テストを事前公表 | Ledge.ai",
+              "url": "https://ledge.ai/articles/government_ai_gennai_domestic_llm_public_offering",
+              "source": "Ledge.ai"
+            },
+            {
+              "id": 8,
+              "title": "デジ庁、「国産LLM」の公募開始　行政向けAIに実装へ - ITmedia AI＋",
+              "url": "https://www.itmedia.co.jp/aiplus/articles/2512/02/news066.html",
+              "source": "ITmedia AI＋"
+            }
+          ],
+          "published_date": "2026-12-24",
+          "category": "japan",
+          "title_highlights": [
+            "国産LLM",
+            "源内"
+          ],
+          "three_lines_highlights": [
+            "国産LLM",
+            "源内",
+            "有償調達"
+          ],
+          "id": "japan-4"
+        },
+        {
+          "title": "AI開発の安全対策監視、政府が法改正を検討　サイバー攻撃踏まえ情報収集強化",
+          "summary_ja": "政府は、生成AIを悪用したサイバー攻撃の増加を受け、AI開発事業者への情報収集や安全対策監視を強める法改正を検討している。2027年通常国会への提出を視野に、報告拒否への罰則や海外事業者への適用も議論する。",
+          "summary_en": "The Japanese government is considering legal amendments to strengthen oversight of AI developers, driven by the growing threat of cyberattacks using generative AI. The plan includes faster information gathering, possible penalties for non-compliance, and potential coverage of overseas providers, with a bill targeted for the 2027 ordinary Diet session.",
+          "three_lines": [
+            "政府はAI事故時の情報収集を法で強化する",
+            "2027年通常国会へ改正案提出を視野に入れる",
+            "海外勢への適用や罰則の有無も詰める"
+          ],
+          "body_ja": "政府は、生成AIを悪用したサイバー攻撃の脅威が高まるなかで、AI開発の安全対策を制度面から底上げする検討に入った。報道によると、AI開発事業者から必要情報を集める際に、国の調査へ応じない事業者への罰則まで含めて議論するという。[1]\n\n今回の焦点は、AIの開発を止めることではなく、重大事故が起きた際に原因を素早く究明し、被害拡大を防げるようにする点にある。政府は2027年の通常国会でAI推進法の改正案提出をめざしており、開発促進と監督機能の両立を狙う構図だ。[1][5]\n\nより具体的には、誤作動や事故の発生時に報告義務を課し、安全対策に不備があれば府省庁が立ち入り検査できる枠組みが検討されている。さらに、最大1億円の罰金刑も盛り込む方向とされ、実効性を担保する強めの制度設計が見えてきた。[5]\n\nこうした動きは、政府全体で進むサイバー対処能力の強化とも連動している。高市早苗首相は相次ぐサイバー攻撃を受け、能動的サイバー防御法の改正検討を関係閣僚に指示しており、攻撃の兆候や実態を把握するための情報収集・分析能力の向上を急いでいる。[4][7]\n\n総務省も、サイバー脅威の分析にAIを活用する取り組みを進める方針だ。闇サイトなども含めた多様な情報を集約するデータベースを2026年度までに構築し、専門人材の経験知をAIに実装して脅威度を素早く判定するという。政府内で、AIを規制対象としてだけでなく防御・分析の道具として使う流れが強まっている。[6][8]\n\n海外事業者への対応も論点になる。報道では、米オープンAIや米アンソロピックのような海外の開発事業者に制度をどう適用するかも検討対象とされている。AIサービスは国境をまたいで提供されるため、国内法だけでどこまで実効性を確保できるかが今後の焦点になりそうだ。[1][5]\n\n一方で、米マイクロソフトはAIの安全性確保に向けた提言を公表し、危険性の高いAIへの法的制限や政府による安全性評価を提起した。2026年に入り、AIが人間の指示に従わない事例や、AIを悪用したサイバー攻撃によるサービス停止が起きたとし、制度整備の緊急性を訴えている。[3]\n\n日本政府の今回の検討は、こうした国際的な問題意識とも重なる。生成AIの利活用を広げる一方で、事故時の情報把握、検査、罰則、海外事業者への及び方まで含めて設計し直せるかが、次のAI政策の成否を左右しそうだ。[1][3][5]",
+          "references": [
+            {
+              "id": 1,
+              "title": "AI開発の安全対策監視 政府、サイバー攻撃踏まえ法改正検討 - 日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOUA232G90T21C26A0000000",
+              "source": "日本経済新聞"
+            },
+            {
+              "id": 2,
+              "title": "AI開発の安全対策監視　政府、サイバー攻撃踏まえ法改正検討 - 日本経済新聞",
+              "url": "https://r.nikkei.com/article/DGXZQOUA232G90T21C26A0000000",
+              "source": "日本経済新聞"
+            },
+            {
+              "id": 3,
+              "title": "Microsoft「AIの安全対策は待ったなし」 5つの提言 - Impress Watch",
+              "url": "https://www.watch.impress.co.jp/docs/news/2163184.html",
+              "source": "Impress Watch"
+            },
+            {
+              "id": 4,
+              "title": "首相、能動的サイバー防御法の改正検討を指示 AI点検など緊急対策 - 日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOUA0426D0U6A101C2000000",
+              "source": "日本経済新聞"
+            },
+            {
+              "id": 5,
+              "title": "AI開発、安全対策不備なら立ち入り検査 海外勢も対象の法改正案 - 日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOUA267DC0W6A121C2000000",
+              "source": "日本経済新聞"
+            },
+            {
+              "id": 6,
+              "title": "AIでサイバー攻撃の脅威把握　総務省、26年度にデータベース構築 - 日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOUA16B2S0W5A710C2000000",
+              "source": "日本経済新聞"
+            },
+            {
+              "id": 7,
+              "title": "政府、「サイバーセキュリティ緊急対策パッケージ」策定 予備費から100億円 - Impress Watch",
+              "url": "https://www.watch.impress.co.jp/docs/news/2154548.html",
+              "source": "Impress Watch"
+            },
+            {
+              "id": 8,
+              "title": "サイバー脅威をAIで分析　総務省、データベースに情報収集 - 日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGKKZO90150060Q5A720C2MM8000",
+              "source": "日本経済新聞"
+            }
+          ],
+          "published_date": "2026-12-24",
+          "category": "japan",
+          "title_highlights": [
+            "AI推進法",
+            "2027年",
+            "1億円"
+          ],
+          "three_lines_highlights": [
+            "情報収集",
+            "2027年",
+            "罰則"
+          ],
+          "id": "japan-5"
+        }
+      ],
+      "summary": "政府は、行政向けAI基盤「源内」を軸に国産LLMの実証・調達を本格化させるとともに、AIに1兆円規模を投じて基盤モデルとフィジカルAIの育成を国家戦略として前面に押し出している。あわせてAI基本計画の改定や法整備の検討も進み、活用拡大と安全対策の両輪で、官民一体のAI産業基盤を早急に整える流れが鮮明になっている。"
+    },
+    {
+      "slug": "models",
+      "name": "生成AIモデル",
+      "accent": "#0E8A87",
+      "accent_dark": "#0B6B69",
+      "icon": "chip",
+      "articles": [
+        {
+          "title": "Google、サイバー防御専用のGemini Titaniumを公開　限定提供のFairwind Beaconで展開",
+          "summary_ja": "Google DeepMindは2026年12月16日、サイバー防御に特化した前線モデル「Gemini Titanium」を発表した。脆弱性の発見、検証、修正、AIレッドチーミングまでを想定しつつ、公開APIではなく「Fairwind Beacon」の承認済みパートナーに限定提供する点が最大の特徴だ。[1][2][3][4]",
+          "summary_en": "Google DeepMind unveiled Gemini Titanium, a frontier model for cyber defense, and limited access to approved partners through the Fairwind Beacon tier.[1][2][3][4]",
+          "three_lines": [
+            "Gemini Titaniumは防御用途に特化して登場した。",
+            "利用はFairwind Beaconの承認先に限定される。",
+            "価格は入力$6・出力$30と報じられた。"
+          ],
+          "body_ja": "Google DeepMindが2026年12月に打ち出したGemini Titaniumは、生成AIの新モデルというより「サイバー防御の実務を回すための道具」として位置づけるべきだろう。検索結果では、脆弱性の発見から検証、パッチ適用、逆解析、AIレッドチーミングまでを機械速度で支援する前線モデルとして説明されている。[1][2][7]\n\n注目すべきは、公開モデルとして広く配るのではなく、Fairwindプログラムの「Fairwind Beacon」層にいる承認済みパートナーへだけAPI提供する点だ。つまり、Googleは汎用チャットボットの競争とは別に、使い手を厳しく選ぶ“門番付き”のモデル運用を選んだことになる。検索結果でも、一般公開ではないこと、そして許可された防御者向けであることが繰り返し示されている。[1][2][3][7]\n\n価格面では、報道ベースで入力100万トークンあたり6ドル、出力100万トークンあたり30ドルという水準が挙げられている。[4][8] もしこの設定が広く定着すれば、Titaniumは高価な実験モデルではなく、実戦投入を前提にした製品設計だと読める。実際、検索結果ではChrome、Wiz、Mandiantでの成果として、5倍多くのChrome脆弱性を見つけたことや、バイナリを99.05%再構成したこと、48時間で100件超のゼロデイを特定したことなどが紹介されている。[5][6][8]\n\nただし、こうした数字はすべてGoogle側の報告として扱うのが妥当だ。現時点で外部の独立検証が十分に見えるわけではなく、少なくとも検索結果からは、Titaniumが「万能AI」ではなく「防御の特定用途に最適化された高信頼モデル」として設計されていることが読み取れる。OpenAIやAnthropicが汎用モデルの性能競争を続ける一方で、Googleはサイバー防御という狭く深い領域に、アクセス制御つきの専用モデルを持ち込んだ形だと言えそうだ。[1][2][3][4]",
+          "references": [
+            {
+              "id": 1,
+              "title": "Gemini Titanium & Fairwind Beacon: Why Google Built a Gated Frontier Model for Cyber Defense - DEV Community",
+              "url": "https://dev.to/muhammad_rauf_94e46dca55a/gemini-titanium-fairwind-beacon-why-google-built-a-gated-frontier-model-for-cyber-defense-mda",
+              "source": "DEV Community"
+            },
+            {
+              "id": 2,
+              "title": "Google Releases Gemini Titanium, a Frontier Cyber Defense Model",
+              "url": "https://rits.shanghai.nyu.edu/ai/google-releases-gemini-titanium-a-frontier-cyber-defense-model",
+              "source": "NYU Shanghai RITS"
+            },
+            {
+              "id": 3,
+              "title": "Gemini Titanium: Google's cyber defense model — Dan Mihăiță",
+              "url": "https://danmihaita.com/blog/gemini-titanium-cyber-defense-model",
+              "source": "Dan Mihăiță"
+            },
+            {
+              "id": 4,
+              "title": "Gemini Titanium: Google's cyber defense model, benchmarks and access | HoneyHive",
+              "url": "https://www.honeyhive.ai/learn/gemini-titanium",
+              "source": "HoneyHive"
+            },
+            {
+              "id": 5,
+              "title": "Gemini Titanium strengthens Google's cyber defense",
+              "url": "https://www.fluidifia.com/en/article/gemini-titanium-muscle-la-cyberdefense-de-google-40637",
+              "source": "Fluidifia"
+            },
+            {
+              "id": 6,
+              "title": "Gemini Titanium: Google's Cyber Defense Model, Gated Behind Fairwind Beacon | AI Daily",
+              "url": "https://www.youtube.com/watch?v=qYeNJtTGW50",
+              "source": "AI Daily"
+            },
+            {
+              "id": 7,
+              "title": "Gemini Titanium Targets Cyber Defense | App Developer Magazine",
+              "url": "https://appdevelopermagazine.com/gemini-titanium-targets-cyber-defense",
+              "source": "App Developer Magazine"
+            },
+            {
+              "id": 8,
+              "title": "Google deploys Gemini Titanium for AI-powered cyber defense | Tech Bytes",
+              "url": "https://techbytes.app/posts/gemini-titanium-frontier-cyber-defense-google",
+              "source": "Tech Bytes"
+            }
+          ],
+          "published_date": "2026-12-24",
+          "category": "models",
+          "title_highlights": [
+            "Gemini Titanium",
+            "Fairwind Beacon"
+          ],
+          "three_lines_highlights": [
+            "Gemini Titanium",
+            "Fairwind Beacon",
+            "$6/$30"
+          ],
+          "id": "models-1"
+        },
+        {
+          "title": "Anthropic、Claude Opus 5.6を投入　価格据え置きでも“使い方”を見直す流れに",
+          "summary_ja": "AnthropicはClaude Opus 5.6を発表し、API価格は入力4ドル/100万トークン、出力20ドル/100万トークンのまま据え置いた。一方で、1Mトークンの長文コンテキスト、最大128Kトークン出力、キャッシュ課金やBatch API割引など、実運用のコスト設計はより細かくなっている。",
+          "summary_en": "Anthropic launched Claude Opus 5.6 with unchanged API pricing at $4/$20 per million tokens. But the model’s 1M-token context, 128K-token output, cache pricing, and Batch API discount suggest a shift in how the model is used and optimized in practice.",
+          "three_lines": [
+            "Claude Opus 5.6は価格据え置きで登場した。",
+            "1Mコンテキストと128K出力が使い道を広げる。",
+            "キャッシュ課金とBatch割引で運用最適化が進む。"
+          ],
+          "body_ja": "AnthropicはClaude Opus 5.6を「Latest」として公開し、API価格を入力4ドル/100万トークン、出力20ドル/100万トークンに設定した。[1][2][3] 価格だけを見ると、前世代から大きく変わっていないように見える。だが実際には、モデルそのものの性能向上に加えて、使い方の前提が少しずつ変わっている。\n\nまず目を引くのは、1Mトークンのコンテキストウィンドウだ。[1] 長い文書群や複数ファイルを一気に扱う用途では、単純な応答性能以上に、この“持ち込める情報量”が差になる。さらに最大128Kトークンの出力にも対応しており、長文の生成や詳細なレポート作成を前提にした利用を後押しする。[1]\n\n価格面では、入力・出力の単価は据え置きでも、キャッシュとバッチ処理の設計が実務上のポイントになりそうだ。[1] 5分キャッシュの書き込みは100万トークンあたり5ドル、1時間キャッシュは8ドル、キャッシュ読み取りは0.20ドルとされ、Batch APIは入出力とも50%割引になる。[1] つまり、同じモデルでも「都度生成する」のか「再利用前提で回す」のかで、実効コストがかなり変わる。\n\nこのため、Claude Opus 5.6は単なる高性能版というより、使い方の最適化を促すモデルと見るべきだろう。検索結果では、AnthropicがOpus 5.6とSonnet 5.6を同時に出し、Sonnet 5.6を無料利用の標準モデルとして扱っていることも示されている。[2][3] 上位モデルのOpusは高性能な重役、Sonnetは広く使わせる標準役という住み分けが、よりはっきりしてきた。\n\n複数ソースを見ると、価格据え置きは共通認識だが、評価の焦点は「安いか」から「どう回すと得か」へ移っている。[3][5][6] たとえば、Opus 5.6は多くのベンチマークで高い結果を示すとされる一方、報告上は一部の回帰も指摘されている。[4][5] こうした状況では、企業ユーザーは性能向上をそのまま受け取るだけでなく、キャッシュ、バッチ、長文入出力の組み合わせまで含めて導入設計を見直すことになる。\n\n要するに、Claude Opus 5.6のニュースは「値上げなし」で終わる話ではない。[1][2][5] Anthropicは価格を動かさずに、長文処理・大出力・キャッシュ・バッチ処理を通じて、モデルを“どう使うか”の最適化へ重心を移した。生成AIの競争は、性能競争だけでなく、運用設計の競争に入りつつある。[1][3][5]",
+          "references": [
+            {
+              "id": 1,
+              "title": "Claude Opus 5.6 - Claude Platform Docs",
+              "url": "https://platform.claude.com/docs/en/models/opus-5-6/overview",
+              "source": "Claude Platform Docs"
+            },
+            {
+              "id": 2,
+              "title": "Claude Opus 5.6 and Sonnet 5.6: $4/$20 and $2/$10",
+              "url": "https://shattered.io/claude-opus-5-6-sonnet-5-6-pricing-4-20-vs-2-10-free-default-dec-22",
+              "source": "shattered.io"
+            },
+            {
+              "id": 3,
+              "title": "Claude 5.6 op 21 december: prijzen blijven gelijk",
+              "url": "https://www.bydfi.com/nl-NL/market-intelligence/article/anthropic-launches-claude-opus-5-6-sonnet-5-6-december-2026-9-2886",
+              "source": "BYDFi"
+            },
+            {
+              "id": 4,
+              "title": "Claude Opus 5.6 and Sonnet 5.6: Anthropic Holds Prices, Leans on Vision and 3D, and Reports a Few Regressions",
+              "url": "https://llm-stats.com/blog/research/claude-opus-5-6-sonnet-5-6-launch",
+              "source": "llm-stats.com"
+            },
+            {
+              "id": 5,
+              "title": "Claude Opus 5.6 & Sonnet 5.6: Release Date, Benchmarks, Pricing",
+              "url": "https://alphacorp.ai/blog/claude-opus-5-6-and-sonnet-5-6-launch-benchmarks-pricing-and-everything-you-need-to-know",
+              "source": "alphacorp.ai"
+            },
+            {
+              "id": 6,
+              "title": "Claude Opus 5.6: Benchmarks, Price and What Gets Blocked",
+              "url": "https://felloai.com/claude-opus-5-6",
+              "source": "felloai.com"
+            }
+          ],
+          "published_date": "2026-12-24",
+          "category": "models",
+          "title_highlights": [
+            "Claude Opus 5.6",
+            "$4/$20"
+          ],
+          "three_lines_highlights": [
+            "Opus 5.6",
+            "1M / 128K",
+            "Batch 50%"
+          ],
+          "id": "models-2"
+        },
+        {
+          "title": "OpenAIの画面操作AI「Skydive」が登場、音声・テキストでPCを動かす新段階へ",
+          "summary_ja": "OpenAIは、ChatGPTのデスクトップアプリ上で画面を見ながらPC操作を代行する「Skydive」を公開した。Mac版から始まり、短期間でWindowsにも広がったことで、AIエージェントの実用化が一段進んだ形だ。",
+          "summary_en": "OpenAI has released Skydive, a computer-control feature in the ChatGPT desktop app that can operate a PC by watching the screen and taking voice or text instructions. Starting on macOS and quickly expanding to Windows, it marks a practical step forward for AI agents.",
+          "three_lines": [
+            "Skydiveが画面を見てPCを操作する",
+            "Mac版公開後にWindowsへ拡大した",
+            "AIエージェントの実用段階が近づいた"
+          ],
+          "body_ja": "OpenAIが公開した「Skydive」は、ChatGPTのデスクトップアプリから音声またはテキストで指示すると、画面を見ながらクリックや টাইピング、アプリ間の移動まで行うPC操作機能だ。従来のようにスクリーンショットを都度送る方式ではなく、連続した動画ストリームを使って操作する点が特徴とされている[1][3]。\n\n公開時期は2026年12月14日のMac版が起点で、その後12月18日にWindowsへ展開された。短い間隔で主要OSをまたいだのは、単なる実験機能ではなく、実利用を強く意識した展開といえる[1][4][7]。\n\n機能の狙いは明快だ。ユーザーが「何をしたいか」を伝えるだけで、AIがブラウザやアプリをまたいだ作業を前に進める。検索結果では、ChatGPTの従来のPC利用機能より「10倍以上速い」とする説明もあり、待ち時間の多い操作代行から、対話しながら進む作業支援へと重心が移っていることがうかがえる[2][5]。\n\n一方で、画面を見ながら実際にPCを動かす仕組みは、利便性と引き換えに安全面の注意も必要になる。公開情報では、ユーザーが画面を見ながらフィードバックしたり、操作を調整したりできる設計が示されており、完全自律ではなく人間が関与しやすい形を取っている[1][2]。これは、重要な操作をAIに任せる際の暴走や誤操作を抑えるための現実的な落としどころだろう。\n\n今回のSkydiveは、OpenAIが目指す「会話するAI」から「実際に仕事を動かすAI」への進化を象徴する。生成AIの競争軸が、文章や画像の生成能力だけでなく、画面上の作業をどこまで安全に代行できるかへ移っていることを、あらためて示したニュースといえる[2][3][6]。",
+          "references": [
+            {
+              "id": 1,
+              "title": "Times Darpan on Instagram: \"Would you trust an AI assistant to watch your screen live and operate your computer by voice? OpenAI…\"",
+              "url": "https://www.instagram.com/p/DhH3gHxIQ5f",
+              "source": "Times Darpan on Instagram"
+            },
+            {
+              "id": 2,
+              "title": "What is OpenAI's \"Skydive\"? An explanation of the new feature that lets ChatGPT operate your computer just by talking to it, covering how it works, pricing, and safety measures｜Takuya｜AIエンジニア",
+              "url": "https://note.com/tfcxzaqwerds/n/nd3095f4eebfc?hl=en",
+              "source": "note.com"
+            },
+            {
+              "id": 3,
+              "title": "Skydive: ChatGPT controls PC through live video | iMasters",
+              "url": "https://imasters.com/news/openai-launches-skydive-chatgpt-live-video-computer-control",
+              "source": "iMasters"
+            },
+            {
+              "id": 4,
+              "title": "OpenAI's \"Skydive\" is now available on Windows! Automate your PC just by talking—3 things to try first at work｜メンサ会員のAI活用塾",
+              "url": "https://note.com/adhd_bakusoku/n/n7e83c1d83eef?hl=en",
+              "source": "note.com"
+            },
+            {
+              "id": 5,
+              "title": "How much electricity does Skydive use? ChatGPT's Mac agent",
+              "url": "https://projetcelsius.com/en/blog/skydive-electricity-consumption",
+              "source": "Projet Celsius"
+            },
+            {
+              "id": 6,
+              "title": "ChatGPT Skydive Tested on a Japanese Typing Game｜チャエン",
+              "url": "https://chaen.ai/en/journal/2026-12-17-skydive-sushida-typing-test-281815",
+              "source": "チャエン"
+            },
+            {
+              "id": 7,
+              "title": "ChatGPT Skydive Windows: Plans, Setup and Free Trial",
+              "url": "https://itechify.com/2026/12/20/chatgpt-skydive-windows-voice-control-setup-free-trial",
+              "source": "itechify"
+            },
+            {
+              "id": 8,
+              "title": "ChatGPT Skydive: Price, Free Hour, Windows and Real Demos",
+              "url": "https://spectrumailab.com/blog/chatgpt-skydive-guide-2026",
+              "source": "Spectrum AI Lab"
+            }
+          ],
+          "published_date": "2026-12-24",
+          "category": "models",
+          "title_highlights": [
+            "Skydive",
+            "OpenAI"
+          ],
+          "three_lines_highlights": [
+            "Skydive",
+            "Windows",
+            "AIエージェント"
+          ],
+          "id": "models-3"
+        }
+      ],
+      "summary": "生成AIモデル分野では、単なる高性能化から一歩進み、用途特化と実運用最適化が鮮明になっている。Googleのサイバー防御特化モデル、Anthropicの長文・高出力前提の価格設計、OpenAIのPC操作エージェント化はいずれも、モデルそのものの能力競争に加えて、実際の業務や攻撃防御、作業代行まで含めた“使われ方”の競争に軸足が移っていることを示している。"
+    },
+    {
+      "slug": "cloud",
+      "name": "クラウド",
+      "accent": "#3654D6",
+      "accent_dark": "#28409E",
+      "icon": "cloud",
+      "articles": [
+        {
+          "title": "AWS Bedrockは東京リージョン従量課金で国内処理を保証、Azure OpenAI・Google Geminiは限定的—AIクラウドの“データ所在”差が鮮明に",
+          "summary_ja": "AWS Bedrockは、東京リージョンの従量課金でも日本国内処理を実現できるモデルが54に広がり、AIクラウド選定で重要な「データがどこで処理されるか」を前面に押し出した。一方、Azure OpenAIは東日本の従量課金で選べるモデルが5に限られ、Google Geminiも標準リージョンと主権対応の多地域エンドポイントで扱えるモデル範囲に差があることが、実測と公式ドキュメントから浮かび上がった。",
+          "summary_en": "AWS Bedrock stands out for enabling Japan-only processing under pay-as-you-go usage in the Tokyo Region, with 54 available models. In contrast, Azure OpenAI appears limited to five East Japan standard pay-as-you-go models, while Google Gemini shows a more constrained regional model scope, highlighting a clear data-location gap across AI cloud platforms.",
+          "three_lines": [
+            "Bedrockは東京従量課金で国内処理を広げた",
+            "Azure OpenAIは東日本の対象モデルが少ない",
+            "Geminiは地域別だが適用範囲に制約がある"
+          ],
+          "body_ja": "生成AIの導入で、性能や価格と同じくらい重要になっているのが「データがどこで処理されるか」です。今回の検証では、AWS Bedrock、Azure OpenAI、Google Gemini（Vertex AI）をCLIと公式ドキュメントで比較した結果、従量課金のまま日本国内処理が保証されるのはAWS Bedrockだけ、という差がはっきりしました[1]。つまり、単に「東京リージョンで使える」ことと、「処理が国内で完結する」ことは同義ではありません。 \n\nAWS Bedrockでは、`jp.`プロファイルの9モデルに加えて、東京In-Regionの45モデルが使え、合計54モデルが日本国内処理の選択肢になります[1]。AWS自身のセキュリティ関連ブログでも、Bedrockはリージョン内でオンデマンド実行でき、必要に応じてクロスリージョンの推論経路も持つと整理されており、データ所在の制御を設計の中心に置いていることがうかがえます[8]。さらに、Bedrockのモデルカードには、2026年12月1日開始の新モデルも掲載されており、AWSがBedrockのモデル群を継続的に拡充している様子が確認できます[2]。 \n\n対照的に、Azure OpenAIは東日本Standardの従量課金で使えるモデルが5つに限られるとされ、国内処理を前提にした柔軟な選択肢はBedrockほど広くありません[1]。Google Geminiも、標準リージョンエンドポイントと主権・法域向けのマルチリージョンエンドポイントが分かれており、後者はGemini 3ファミリー以降を主対象とする一方で、旧世代モデルは別扱いになると案内されています[3]。要するに、Google側も「地域で使える」ことは示しているものの、モデルごとの適用範囲まで含めると一様ではない、ということです[3]。 \n\nこの差は、企業のAIガバナンスに直結します。たとえば、個人情報や機密情報を扱う業務では、クラウドの地理的な配置だけでなく、どの課金形態・どのモデル・どの経路で処理されるかまで確認しないと、期待したデータ所在要件を満たせない可能性があります[1][8]。今回の比較は、AIクラウド選定が「どのモデルが安いか」から、「どこで、どの条件で、どの範囲まで国内処理できるか」へ移っていることを示しています。AWS Bedrockはその答えを最も明確に提示した一方で、Azure OpenAIとGoogle Geminiは少なくとも従量課金・地域固定の文脈では、まだ限定的です[1][3]。",
+          "references": [
+            {
+              "id": 1,
+              "title": "従量課金で国内処理できるLLMはBedrockだけだった。54モデルに「1+1=」を実行した記録 #AWS - Qiita",
+              "url": "https://t.co/0Q94Tzceo0",
+              "source": "Qiita"
+            },
+            {
+              "id": 2,
+              "title": "Daybreak Red: GPT-6 Cyber - Amazon Bedrock",
+              "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-cyber.html",
+              "source": "AWS Docs"
+            },
+            {
+              "id": 3,
+              "title": "Supported capabilities | Gemini platform | Google Cloud Documentation",
+              "url": "https://docs.cloud.google.com/gemini/platform/resources/supported-capabilities",
+              "source": "Google Cloud Documentation"
+            },
+            {
+              "id": 4,
+              "title": "AWS: Amazon Bedrock adds Claude Opus 5.5 in-region support",
+              "url": "https://releases.fru.dev/releases/aws-bedrock-2026-12-18-amazon-bedrock-adds-claude-opus-5-5-in-region-support-in-south-korea-seo",
+              "source": "fru.dev"
+            },
+            {
+              "id": 5,
+              "title": "AWS Bedrock Explained: Models & Pricing (2026) · Metarix",
+              "url": "https://metarix.io/aws-bedrock",
+              "source": "Metarix"
+            },
+            {
+              "id": 6,
+              "title": "Amazon Bedrock vs Vertex AI",
+              "url": "https://aiengineeringfromscratch.com/compare/aws-bedrock-vs-vertex-ai",
+              "source": "AI Engineering From Scratch"
+            },
+            {
+              "id": 7,
+              "title": "Amazon Bedrock Pricing vs Azure Foundry: Astra at $8",
+              "url": "https://shattered.io/amazon-bedrock-pricing-vs-azure-foundry-gpt-6-3-astra-dec-18",
+              "source": "shattered.io"
+            },
+            {
+              "id": 8,
+              "title": "Build a data-residency-compliant AI assistant with Amazon Bedrock AgentCore | AWS Security Blog",
+              "url": "https://aws.amazon.com/blogs/security/build-a-data-residency-compliant-ai-assistant-with-amazon-bedrock-agentcore",
+              "source": "AWS Security Blog"
+            }
+          ],
+          "published_date": "2026-12-24",
+          "category": "cloud",
+          "title_highlights": [
+            "Bedrock",
+            "Azure OpenAI",
+            "Gemini",
+            "54"
+          ],
+          "three_lines_highlights": [
+            "Bedrock",
+            "東日本",
+            "Gemini"
+          ],
+          "id": "cloud-1"
+        },
+        {
+          "title": "AWS・Azure・GCPの価格競争が再燃、値下げと無料化でAI時代のクラウド選別が進む",
+          "summary_ja": "2026年末のクラウド市場では、AWS・Azure・GCPが「価格」と「AI向け基盤」の両面で競争を強めています。VM単価の比較ではAWSが先行し、Azure SQLの旧料金終了やSecurity Hubの無料化、GPU価格の高さなどが、各社の戦略差を際立たせています。",
+          "summary_en": "At the end of 2026, cloud competition among AWS, Azure, and GCP is intensifying on both price and AI-ready infrastructure. VM comparisons show AWS starting cheaper, while Azure’s pricing changes, AWS’s free Security Hub core, and high GPU costs highlight diverging strategies.",
+          "three_lines": [
+            "AWSはVM単価で先行し価格優位を示した",
+            "Azureは旧料金終了と無料化で再設計した",
+            "AI向けGPUは高止まりし選別を促した"
+          ],
+          "body_ja": "2026年末のクラウド市場では、AWS・Azure・GCPの競争軸が「どのサービスが強いか」から「どこまで安く、どこまでAI用途に耐えられるか」へとさらに鮮明になっています。VM価格の比較では、AWSの最安インスタンスがGoogle Cloudより低く、共通サイズの比較でもAWSが7勝3敗で優勢という結果が示されました。[1] ただし、こうした単純な単価比較だけでは、実運用の総コストまでは見えません。Azureの代替比較では、EC2は「最も幅広いインスタンス」と周辺サービスの強みがある一方、価格や構成の分かりやすさでは比較対象として意識されており、各社が“安さだけではない選ばれ方”を狙っていることがうかがえます。[2]\n\n一方で、価格改定の動きはAWSだけのものではありません。Microsoft Azure SQLでは、2023年から続いていたHyperscaleの旧料金が2026年12月14日に終了し、以後はすべてのプロビジョンドDBが現行価格に移行しました。[5] これは値下げというより、例外扱いの料金を整理して価格体系を簡素化する動きで、クラウド各社が「分かりやすい料金」に舵を切っていることを示します。加えて、AWS Security Hubではコア機能が無料化され、Essentialsとの線引きや組織ポリシーの設定が利用可否に直結するようになりました。[7] 無料化は顧客獲得に効く一方、どこまでを基本機能として開放し、どこからを有料化するかという境界設計が、収益戦略の核心になっています。\n\nAI向けのクラウド機能では、価格競争はさらに厳しい局面です。GPUクラウドの比較では、AWS・Azure・GCPのオンデマンドH100価格は、専業のGPUネオクラウドより2.5倍から4倍高いとされ、主要ハイパースケーラーがAI計算基盤で必ずしも最安ではない実態が浮かび上がっています。[8] これは、汎用クラウドの強さがそのままAI推論・学習コストの安さにつながらないことを意味します。加えて、Dittoの価格変更履歴では、ProプランからAzure/GCPのクラウドサポートが外れ、AWS中心に再編されました。[4] このように、サービス提供側も採算や顧客層に応じて対応クラウドを絞り込んでおり、マルチクラウド前提の時代から、用途別・性能別に最適なクラウドを選ぶ時代へと移っています。\n\n結局のところ、2026年末のクラウド値下げ競争は、単なる値引き合戦ではありません。AWSは価格優位と幅広い選択肢、Azureは料金体系の整理と既存基盤の再定義、GCPは比較上の割安感とAI需要への対応力を、それぞれ打ち出しています。[1][2][5][7][8] そしてAI向けGPUでは依然として高価格が壁となっており、企業は“いつものクラウド”を使うだけでなく、ワークロードごとに最適な基盤を選ぶ判断を迫られています。価格競争の再燃は、ユーザーにとっては朗報ですが、各社にとっては「安さ」「分かりやすさ」「AI対応力」を同時に満たす難しい勝負の始まりでもあります。",
+          "references": [
+            {
+              "id": 1,
+              "title": "AWS vs Google Cloud: VM Price Comparison 2026 — cloudprice",
+              "url": "https://cloudprice.app/compare/aws-vs-gcp",
+              "source": "cloudprice"
+            },
+            {
+              "id": 2,
+              "title": "Azure Virtual Machines Alternatives: 4 Options (2026)",
+              "url": "https://www.activepieces.com/blog/azure-virtual-machines-alternatives-4-options-2026",
+              "source": "activepieces"
+            },
+            {
+              "id": 3,
+              "title": "AWS vs Azure vs Google Cloud: 28% vs 21% vs 14%",
+              "url": "https://shattered.io/aws-vs-azure-vs-google-cloud-28-vs-21-vs-14-percent-share-dec-20",
+              "source": "shattered.io"
+            },
+            {
+              "id": 4,
+              "title": "Ditto pricing history: free plan | PricingSaaS",
+              "url": "https://pricingsaas.com/companies/ditto",
+              "source": "PricingSaaS"
+            },
+            {
+              "id": 5,
+              "title": "Hyperscale legacy pricing has ended: all provisioned databases now use current pricing - Azure SQL Dev Corner",
+              "url": "https://devblogs.microsoft.com/azure-sql/hyperscale-legacy-pricing-has-ended-all-provisioned-databases-now-use-current-pricing",
+              "source": "Microsoft DevBlogs"
+            },
+            {
+              "id": 6,
+              "title": "DevOps and Cloud Tools for Beginners: Order and Free Tiers",
+              "url": "https://www.masaischool.com/blog/devops-and-cloud-tools-for-beginners",
+              "source": "masai school"
+            },
+            {
+              "id": 7,
+              "title": "AWS Security Hub Now Free: Core vs Essentials Pricing — 9to5Amazon – Amazon News, AWS Updates, Devices and Careers",
+              "url": "https://9to5amazon.com/aws-security-hub-free-core-capabilities-essentials-plan-pricing-explained",
+              "source": "9to5Amazon"
+            },
+            {
+              "id": 8,
+              "title": "AI Server Price — Live GPU Cloud & Bare-Metal AI Server Price Comparisons (H100, H200, B200, A100, L40S)",
+              "url": "https://aiserverprice.com",
+              "source": "AI Server Price"
+            }
+          ],
+          "published_date": "2026-12-24",
+          "category": "cloud",
+          "title_highlights": [
+            "AWS",
+            "Azure",
+            "GCP"
+          ],
+          "three_lines_highlights": [
+            "AWS",
+            "Azure",
+            "GPU"
+          ],
+          "id": "cloud-2"
+        }
+      ],
+      "summary": "今日のクラウド分野は、生成AIの普及を背景に「どこでデータが処理されるか」というデータ所在・主権対応と、「どのクラウドが最も安く使えるか」という価格競争が同時に前面化したのが大きな流れです。特にAWSは東京リージョンで国内処理できるAIモデルの選択肢を広げて優位性を示し、AzureやGoogleは対応範囲の限定が課題として浮き彫りになりました。加えて各社は値下げや無料化、AI向け基盤整備を進めており、クラウド選定は単なる性能比較から、コストと規制対応を含む総合判断へと移っています。"
+    },
+    {
+      "slug": "devtools",
+      "name": "AI開発ツール",
+      "accent": "#8A3FE0",
+      "accent_dark": "#6B2EB0",
+      "icon": "terminal",
+      "articles": [
+        {
+          "title": "Claude Code・Codex・Copilotが週次で進化、AI開発ツールは“レビュー自動化”へ加速",
+          "summary_ja": "今週のAIコーディング関連アップデートでは、Claude Codeの2.1.352系更新、Codex CLIの0.178.0、GitHub Copilotのコードレビュー正式提供が並びました。Claude Codeはスタックされたブランチをまとめてレビューできるようになり、MCPのパラメータ単位で制御する仕組みも加わっています。さらに、ClaudeのMCPトンネル正式提供も話題で、開発者向けエージェント基盤の実用化が一段と進んだ週でした。[1][3][5]",
+          "summary_en": "This week brought a rapid round of updates across AI coding tools: Claude Code 2.1.352, Codex CLI 0.178.0, and GitHub Copilot’s GA code review. Claude Code expanded stacked-branch review and parameter-level MCP controls, while Claude’s MCP tunnel also moved to formal availability, signaling faster maturation of developer agents.[1][3][5]",
+          "three_lines": [
+            "Claude Codeが、積み上げブランチのレビューを強化した。",
+            "CodexとCopilotが、開発支援の実用機能を拡充した。",
+            "MCP周辺が、正式提供で運用段階に近づいた。"
+          ],
+          "body_ja": "今週のAI開発ツールは、派手な単発新機能よりも「レビュー」と「運用制御」を厚くする更新が目立った。中心にあるのはClaude Code、Codex CLI、GitHub Copilotで、いずれも開発者が日常的に触る面を着実に磨いている。[1][3][4]\n\nまずClaude Codeは2.1.352で、積み上げ型のブランチをまとめて扱う `/code-review --stack` を追加した。レビュー対象のブランチを一段ずつ追うのではなく、関連するブランチ群をひとまとめに見られるため、スタック運用をしているチームほど効果が大きい。さらに、MCPツールの単一パラメータに対して deny / ask ルールを設定できるようになり、たとえば pull request 作成時の repo パラメータを細かく制御する使い方が示されている。[3][4][5][6]\n\nこの流れは、Claude Codeが単なる対話型アシスタントから、権限とレビューを意識した開発オペレーションの補助役へ移っていることを示している。特にMCPのパラメータ単位での制御は、外部ツール連携を広げながらも、誤操作や過剰なアクセスを抑えたい現場にとって実務的な改善だ。[3][4][6]\n\nCodex CLIでも更新が続き、0.178.0では新規チャットの既定がGPT-6.3 Astraになったとまとめられている。モデル選択の既定値が変わるのは一見地味だが、日常利用では体感に直結するため、作業開始時のレスポンスや会話品質に影響しやすい。[1][3]\n\n一方のGitHub Copilotは、コードレビューの5機能が正式提供になったことが大きなトピックだ。AI補助の中心が「書く」から「直す」「確認する」へ広がるなかで、レビュー機能のGAは開発フローへの定着を後押しする。加えて、クラウド側でdotfilesを同期する動きも話題になっており、個人設定を含めた開発環境の再現性を高める方向が見えている。[1][2]\n\nさらに、今週はClaudeのMCPトンネル正式提供も挙がった。MCP連携はエージェントや開発ツールの外部接続を強くする基盤だが、それが正式提供に進むことで、実験的機能からチーム導入を見据えたレベルへ一歩進んだといえる。[1]\n\n総じて今週は、AI開発ツールが「コードを書かせる」段階から、「レビューし、権限を絞り、運用に組み込む」段階へ進んだ週だった。Claude Code、Codex、Copilotはいずれも機能追加の方向性が異なりつつ、共通して開発者の本番ワークフローに食い込もうとしている。[1][3][4]",
+          "references": [
+            {
+              "id": 1,
+              "title": "今週のAIコーディングニュースまとめ｜Claude Code 2.1.352・Codex 0.178.0・CopilotコードレビューGA",
+              "url": "https://www.youtube.com/watch?v=LkwxDyOTn68",
+              "source": "YouTube"
+            },
+            {
+              "id": 2,
+              "title": "GitHub Copilot Syncs Your Dotfiles to the Cloud as Claude Code Adds Stacked-Branch Reviews",
+              "url": "https://aidevpulse.com/2026/12/18/aidevpulse-2026-12-18-copilot-cloud-dotfiles-claude-code-2-1-352-xcode-ga-codex-0-179",
+              "source": "Aidevpulse"
+            },
+            {
+              "id": 3,
+              "title": "Eversynced AI Weekly - December 21, 2026 — Eversynced",
+              "url": "https://www.eversynced.com/blog/eversynced-ai-weekly-december-21-2026",
+              "source": "Eversynced"
+            },
+            {
+              "id": 4,
+              "title": "Claude Code 2.1.352 — stacked-branch code review, per-parameter MCP rules",
+              "url": "https://ai-tldr.dev/releases/anthropic-claude-code-2-1-352",
+              "source": "AI/TLDR"
+            },
+            {
+              "id": 5,
+              "title": "Claude Code 2.1.352 adds /code-review --stack and parameter-level rules for MCP tools · VibeHacker",
+              "url": "https://www.vibehacker.com/news/claude-code-2-1-352-adds-code-review-stack-and-parameter-level-rules-for-mcp-too",
+              "source": "VibeHacker"
+            },
+            {
+              "id": 6,
+              "title": "Claude Code can now gate a single MCP tool parameter • Buttondown",
+              "url": "https://buttondown.com/dailyeval/archive/claude-code-can-now-gate-a-single-mcp-tool",
+              "source": "Buttondown"
+            }
+          ],
+          "published_date": "2026-12-24",
+          "category": "devtools",
+          "title_highlights": [
+            "Claude Code",
+            "Codex",
+            "Copilot"
+          ],
+          "three_lines_highlights": [
+            "Claude Code",
+            "Codex",
+            "Copilot"
+          ],
+          "id": "devtools-1"
+        },
+        {
+          "title": "GitHub、ClaudeとCodexを公開プレビューで追加—Agent HQ構想が開発者向けに前進",
+          "summary_ja": "GitHubがAnthropicのClaudeとOpenAIのCodexを、GitHub本体・GitHub Mobile・Visual Studio Codeで使える公開プレビューとして提供開始した。Copilot Pro PlusまたはCopilot Enterprise向けの展開で、AIエージェントを選んで使う「Agent HQ」的な体験が一段と現実味を帯びている。[1][2][3]",
+          "summary_en": "GitHub has opened public preview access to Anthropic’s Claude and OpenAI’s Codex across GitHub, GitHub Mobile, and Visual Studio Code, available to Copilot Pro Plus and Copilot Enterprise users. The move advances GitHub’s Agent HQ vision by broadening agent choice inside the developer workflow.[1][2][3]",
+          "three_lines": [
+            "GitHubがClaudeとCodexを公開プレビューで追加した。",
+            "GitHub MobileやVS Codeでも使えるようになった。",
+            "Agent HQ構想でAIエージェント選択が広がった。"
+          ],
+          "body_ja": "GitHubが、開発者向けAIの「使い分け」を一段押し広げました。今回の公開プレビューでは、AnthropicのClaudeとOpenAIのCodexが、GitHub、GitHub Mobile、Visual Studio Codeで直接使えるようになります。対象はCopilot Pro PlusまたはCopilot Enterpriseの利用者とされており、日常の開発フローの中に複数のAIエージェントを組み込む方向が、より具体的になりました。[1][2]\n\n注目点は、単に“新しいAIモデルが増えた”という話ではないことです。GitHubは、開発者がプロジェクトや作業内容に応じてエージェントを選ぶ構図を前面に出しています。Tecflowはこの動きを「Agent HQ」文脈で捉え、ClaudeとOpenAI Codexを並行に扱える点を、エージェント群を束ねる拠点づくりとして紹介しました。つまりGitHubは、コード補完の単機能提供から、複数のAIエージェントを選択・併用する運用基盤へと踏み込んでいるわけです。[3][1]\n\nこの変化は、開発者ツール市場の競争軸とも重なります。AIコーディング支援は、1つの“最強モデル”を選ぶ競争から、どの環境で、どのエージェントを、どの権限やプランで使うかという設計の競争に移っています。GitHub Copilotの最新ガイドでも、デスクトップ上で複数エージェントを並列実行する発想が示されており、エージェントを単体の機能ではなくワークフローの構成要素として扱う方向が見えてきます。[4]\n\nさらに、Copilotのプラン比較では、利用者が選べるモデルや、Claude系の利用可能性が整理されており、GitHubが“どのAIを、どの契約で、どう使うか”を細かく設計し始めていることがうかがえます。今回のClaude/Codex追加は、こうした料金・機能・モデル選択の流れを、実際の製品体験へ落とし込む一手といえます。[5]\n\n一方で、GitHub Copilot Day関連のブログでは、Copilotのモデル選択や内部の振る舞いに関する議論も行われており、GitHubが単なるUIの更新ではなく、モデル選択の裏側まで含めて開発者体験を作り込もうとしていることが読み取れます。公開プレビューでClaudeとCodexが入ることで、この“選べるAI”の思想が、より見えやすい形で前に出てきました。[6]\n\n開発者にとっての実務的な意味は明快です。タスクに応じて、GitHub上でそのままClaudeやCodexを呼び出せるなら、レビュー、修正、試行錯誤の往復が短くなります。GitHub Mobileまで含めて展開される点も、デスクトップ中心だったAI支援をより広い作業導線に拡張するサインです。[1][2]\n\n総じて今回の発表は、GitHubが「Copilotを持つプラットフォーム」から、「複数のAIエージェントを束ねるハブ」へ進もうとしていることを示しています。Claude、Codex、Copilotの関係は、競合というより、GitHubの中でどう選択可能な開発体験として統合されるかが焦点になりつつあります。[1][3][4]",
+          "references": [
+            {
+              "id": 1,
+              "title": "Github claude codex ai agents – Breaking News & Latest Updates 2026",
+              "url": "https://thevergetoday.pages.dev/news/873665/github-claude-codex-ai-agents",
+              "source": "thevergetoday.pages.dev"
+            },
+            {
+              "id": 2,
+              "title": "Unlocking GitHub's New AI Coding Agents: Claude & Codex Explained (2026)",
+              "url": "https://custommapposter.com/article/unlocking-github-s-new-ai-coding-agents-claude-codex-explained/12808",
+              "source": "custommapposter.com"
+            },
+            {
+              "id": 3,
+              "title": "O fim do tabu: GitHub libera Claude e OpenAI Codex dentro do VS Code para criar o “exército de agentes” perfeito – Tecflow",
+              "url": "https://tecflow.com.br/2026/02/19/github-agent-hq-claude-anthropic-openai-codex-copilot",
+              "source": "Tecflow"
+            },
+            {
+              "id": 4,
+              "title": "GitHub Copilot: Complete 2026 Guide · Metarix",
+              "url": "https://metarix.io/github-copilot",
+              "source": "Metarix"
+            },
+            {
+              "id": 5,
+              "title": "GitHub Copilot Pro vs Pro+ vs Max in 2026: features, models and which plan to buy — Enjoy Agentic Industries",
+              "url": "https://enjoy.dev/blog/github-copilot-pro-vs-pro-plus",
+              "source": "Enjoy Agentic Industries"
+            },
+            {
+              "id": 6,
+              "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day - The GitHub Blog",
+              "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
+              "source": "The GitHub Blog"
+            }
+          ],
+          "published_date": "2026-12-24",
+          "category": "devtools",
+          "title_highlights": [
+            "Claude",
+            "Codex",
+            "Agent HQ"
+          ],
+          "three_lines_highlights": [
+            "Claude",
+            "Codex",
+            "GitHub Mobile"
+          ],
+          "id": "devtools-2"
+        },
+        {
+          "title": "ReplitがClineを買収、AIコーディング支援ツールの勢力図が再編",
+          "summary_ja": "ReplitがオープンソースAIコーディングエージェントのClineを買収し、開発者向けAIツール市場の再編が進んでいます。Clineは引き続きオープンソースで提供される一方、独立系ツールとしての運営や有償サービスには変化が出ます。",
+          "summary_en": "Replit has acquired Cline, an open-source AI coding agent, accelerating the reshaping of the developer AI tooling market. Cline will remain open source, while its standalone commercial operations are changing as it joins Replit's platform.",
+          "three_lines": [
+            "ReplitがClineを買収した。",
+            "ClineはOSSのまま継続する。",
+            "有償機能は2027年1月に変わる。"
+          ],
+          "body_ja": "ReplitがオープンソースのAIコーディングエージェント「Cline」を買収した。発表は2026年12月16日で、Replitはこれを同社にとって4件目、かつ最大規模の買収だと位置づけている[1][2][4]。買収額は明かされていないが、Clineの利用規模については「1500万超のダウンロード」と「10万人超のデイリーアクティブユーザー」という数字が示されており、開発者向けAIツールとしてすでに一定の存在感を持っていたことが分かる[1][2][8]。\n\nClineの特徴は、プロジェクトを見てファイルを変更し、開発作業まで実行するAIエージェントである点だ。しかも、利用者はタスクに使うモデルや実行環境を自分で選べるため、単なる補助ツールというより「開発フローに深く入り込む道具」として支持されてきた[3]。ReplitはこのClineを自社のクラウド開発プラットフォームと結びつけ、企業向けの導入を進めたい考えとみられる[2][3]。\n\nもっとも、買収によってClineがただちに消えるわけではない。複数ソースが、ClineのコードはApache 2.0のもとでオープンソースのまま維持され、ユーザーが自分のモデル提供元をつないで使う基本スタイルも残ると伝えている[4][6][7]。一方で、有償サービスのClinePassは2027年1月15日で終了し、新規購入や登録も止まる見通しだ[5][6][7]。つまり、オープンソースとしての継続と、商用サービスの縮小が同時に進む構図だ。\n\nこの動きは、Claude Code、Cursor、GitHub Copilot、LangChain系の開発者ツールやagentフレームワークを追う人にとっても示唆が大きい。AIコーディング支援は、単体の便利機能から、モデル選択・実行環境・企業導入までを含む「開発基盤」の競争へ移りつつある[2][3]。ReplitのCline買収は、その流れの中で、オープンソースの人気ツールが大規模プラットフォームに取り込まれていく典型例として読める。今後は、どれだけ独立性を保ちながら企業向けの配備に耐えられるかが、開発者ツールの勝負どころになりそうだ[2][3][6][7]。",
+          "references": [
+            {
+              "id": 1,
+              "title": "Replit acquires Cline, the open-source AI coding... · UnknownNode",
+              "url": "https://unknownnode.com/news/replit-acquires-cline-open-source-coding-agent-december-2026",
+              "source": "UnknownNode"
+            },
+            {
+              "id": 2,
+              "title": "Replit Acquires Cline: Open-Source Coding Agent Moves Into Enterprise Deployment - AI tool navigation",
+              "url": "https://toolnavs.com/article/4369-replit-acquires-cline-open-source-coding-agent-moves-into-enterprise-deployment",
+              "source": "AI tool navigation"
+            },
+            {
+              "id": 3,
+              "title": "Replit 收购 Cline，扩大企业 AI 编程业务 | remio",
+              "url": "https://www.remio.ai/zh/articles/replit-acquires-cline-for-enterprise-ai-coding",
+              "source": "remio"
+            },
+            {
+              "id": 4,
+              "title": "Replit Buys Cline, Open-Source AI Coding Agent",
+              "url": "https://newsfundamentals.blogspot.com/2026/12/replit-acquires-cline-open-source-coding-agent.html",
+              "source": "newsfundamentals"
+            },
+            {
+              "id": 5,
+              "title": "Replit acquires Cline; ClinePass ends 15 January 2027",
+              "url": "https://itsabhinaba.in/blogs/replit-acquires-cline-ai-coding-agent-2026",
+              "source": "itsabhinaba.in"
+            },
+            {
+              "id": 6,
+              "title": "Cline Replit Acquisition | How to Keep Using Cline After ClinePass Ends on 15 January, Plus the Alternatives | Mean CEO",
+              "url": "https://mean.ceo/tpost/cline-replit",
+              "source": "Mean CEO"
+            },
+            {
+              "id": 7,
+              "title": "Replit Acquires Cline: What Changes Before January 15, 2027 - DEV Community",
+              "url": "https://dev.to/louhmi_was_lost/replit-acquires-cline-what-changes-before-january-15-2027-3nkf",
+              "source": "DEV Community"
+            },
+            {
+              "id": 8,
+              "title": "Replit Acquires Cline: Open-Source AI Coding Agent to Continue Under Apache 2.0-PassionateGeekz",
+              "url": "https://passionategeekz.com/replit-acquires-cline-open-source-ai-coding-agent-to-continue-under-apache-2-0",
+              "source": "PassionateGeekz"
+            }
+          ],
+          "published_date": "2026-12-24",
+          "category": "devtools",
+          "title_highlights": [
+            "Replit",
+            "Cline",
+            "OSS"
+          ],
+          "three_lines_highlights": [
+            "Replit",
+            "Cline",
+            "2027-01-15"
+          ],
+          "id": "devtools-3"
+        }
+      ],
+      "summary": "AI開発ツールは、単なるコード補完から「レビュー自動化」と「複数エージェントの使い分け」へと一段進み、Claude Code・Codex・Copilotの更新が実運用レベルでの開発支援を強めました。GitHubがClaudeとCodexを公開プレビューで取り込み、AIエージェントを開発環境に横断的に呼び出す構想が現実味を増す一方、ReplitのCline買収は、オープンソース系を含む勢力図の再編が進んでいることを示しています。"
+    },
+    {
+      "slug": "global",
+      "name": "欧米動向",
+      "accent": "#C2871F",
+      "accent_dark": "#96690E",
+      "icon": "globe",
+      "articles": [
+        {
+          "title": "EU、AI法の本格運用へ最終調整　基盤モデル規制が先行し、2027年以降の本丸は高リスク領域",
+          "summary_ja": "EUのAI法は、チャットボットや生成AIの透明性義務、基盤モデル（GPAI）への規制を先に動かしつつ、高リスク用途の厳格ルールは2027年末以降へ段階適用する流れが鮮明になっています。企業にとっては「何がいつ義務化されるか」を見極め、表示・文書化・社内教育を先に整える対応が重要です。",
+          "summary_en": "The EU AI Act is moving into practical operation in a phased manner: transparency duties and GPAI obligations are already enforceable, while the strict high-risk regime is being delayed to late 2027 and 2028. For companies, the priority is to map what applies when and prepare labeling, documentation, and staff training early.",
+          "three_lines": [
+            "基盤モデル規制が先に実運用へ進む。",
+            "高リスク義務は2027年末以降にずれる。",
+            "企業は表示・文書化・教育を急ぐ。"
+          ],
+          "body_ja": "EUのAI法は、2026年12月時点で「もう始まっている規制」と「これから本格化する規制」がはっきり分かれる段階に入った。複数の解説では、禁止領域、AIリテラシー、基盤モデル（GPAI）への義務、チャットボットや合成メディアの透明性義務はすでに適用対象になっている一方、高リスクAIの本丸は2027年末から2028年に後ろ倒しされたと整理されている[3][2][7]。\n\n今回のポイントは、EUがAIを一律に締め付けるのではなく、リスクの高い領域から段階的に縛っていることだ。たとえば、生成AIの表示や「AIが作った」ことの明示、スタッフへのAI教育、そして基盤モデル提供者の文書化・著作権対応・透明性確保といった義務は先行して動く[1][3][8]。逆に、採用や与信、規制産業に組み込まれるAIのような高リスク用途は、企業側の準備期間を考慮して期限が延ばされている[2][7]。\n\nこの構図は、OpenAIのChatGPTのような基盤モデルを使う企業にとって重要だ。基盤モデルそのものの提供者は、技術文書の整備やリスク評価、透明性対応を求められ、利用企業側も自社機能が「単なる生成機能」なのか、それとも高リスク用途に近づくのかを常に見直す必要がある[5][8][4]。つまり、コンプライアンスはモデル開発側だけの課題ではなく、SaaSや業務アプリを作る事業者にも広く及ぶ[4][2]。\n\n実務面では、まず表示義務への対応が最優先になりそうだ。AI生成コンテンツの機械可読ラベリングの移行期間が終わること、そして「nudifier」アプリのような新たな禁止対象が加わることは、生成AIサービスの設計に直接影響する[1]。加えて、チャットボットや合成メディアでは、利用者にAIであることを明示する設計が求められるため、UIや利用規約、ログ設計まで含めた対応が必要になる[3][4]。\n\nEUの狙いは、AI産業を止めることではなく、信頼できる市場ルールを先に作ることにある。だが企業側から見れば、規制が「一気に全部来る」のではなく「先に来る義務」と「猶予がある義務」に分かれている点がややこしい。今回の最終調整が意味するのは、AIガバナンスが抽象論ではなく、製品仕様・法務・人材育成をまたぐ経営課題として定着しつつある、ということだ[3][7][4]。",
+          "references": [
+            {
+              "id": 1,
+              "title": "GDPR-Compliant AI: A Practical Guide to European AI | adrastea",
+              "url": "https://www.adrastea.com/en/guides/ai-privacy",
+              "source": "adrastea"
+            },
+            {
+              "id": 2,
+              "title": "EU AI Act for Developers: Deadlines and Checklist · Metarix",
+              "url": "https://metarix.io/eu-ai-act",
+              "source": "Metarix"
+            },
+            {
+              "id": 3,
+              "title": "EU AI Act Explained: Risk Tiers, 2026 Rules & Timeline | Toolify",
+              "url": "https://www.toolify.ai/learn/eu-ai-act",
+              "source": "Toolify"
+            },
+            {
+              "id": 4,
+              "title": "EU AI Act · Compliance - syntaqx",
+              "url": "https://www.syntaqx.com/docs/compliance/eu-ai-act",
+              "source": "syntaqx"
+            },
+            {
+              "id": 5,
+              "title": "Europe's AI Transparency Rules Are Now Live: What the EU AI Act Requires Before 2 December 2026",
+              "url": "https://worlddailynewshub.blogspot.com/2026/10/eu-ai-act-transparency-rules-live-december-2026.html",
+              "source": "worlddailynewshub.blogspot.com"
+            },
+            {
+              "id": 6,
+              "title": "Eu ai act artificial intelligence regulation provisional deal law brussels – Breaking News & Latest Updates 2026",
+              "url": "https://thevergetoday.pages.dev/2023/12/8/23991850/eu-ai-act-artificial-intelligence-regulation-provisional-deal-law-brussels",
+              "source": "thevergetoday.pages.dev"
+            },
+            {
+              "id": 7,
+              "title": "The G20 Split on AI Rules. Your Compliance Program Can't Split With It",
+              "url": "https://www.algofuse.ai/blog/the-g20-split-on-ai-rules-your-compliance-program-cant-split-with-it",
+              "source": "algofuse.ai"
+            },
+            {
+              "id": 8,
+              "title": "Europe agrees landmark AI regulation deal | The Daily Star",
+              "url": "https://www.thedailystar.net/business/economy/industries/ict/news/europe-agrees-landmark-ai-regulation-deal-3489941",
+              "source": "The Daily Star"
+            }
+          ],
+          "published_date": "2026-12-24",
+          "category": "global",
+          "title_highlights": [
+            "AI法",
+            "GPAI",
+            "2027-2028"
+          ],
+          "three_lines_highlights": [
+            "GPAI",
+            "2027-2028",
+            "表示義務"
+          ],
+          "id": "global-1"
+        },
+        {
+          "title": "EU、AIで米中追撃へ　InvestAIで2000億ユーロ規模の投資を加速",
+          "summary_ja": "EUはAI分野で米国と中国に後れを取っているとの危機感から、InvestAIを軸に2000億ユーロ規模の投資を呼び込み、計算資源・研究開発・産業実装を一気に底上げしようとしている。投資だけでなく、巨額の公的資金、Gigafactory構想、域内のデジタル基盤整備を組み合わせて競争力の回復を狙う動きだ。",
+          "summary_en": "The EU is trying to close the AI gap with the US and China by accelerating InvestAI, a 200 billion euro-scale push aimed at boosting compute, R&D, and industrial deployment. The strategy combines public funding, AI gigafactory plans, and broader digital infrastructure support to restore competitiveness.",
+          "three_lines": [
+            "EUはInvestAIでAI投資を2000億ユーロ規模に拡大する",
+            "Gigafactoryと計算資源整備で米中との差を縮める",
+            "規制と資金調達を両立し域内実装を加速させる"
+          ],
+          "body_ja": "EUがAI競争力の立て直しを急いでいる。背景にあるのは、AI分野で米国と中国が先行しているという強い危機感だ。2025年2月に公表されたInvestAIは、総額2000億ユーロ規模のAI投資を呼び込む構想として打ち出され、域内の追い上げを狙う中核策になっている[1][2]。\n\n今回のポイントは、単なる研究支援ではないことだ。欧州委員会はデジタル・ヨーロッパ・プログラムを通じて、2025年から2027年にかけてAI、サイバーセキュリティ、デジタル技能へ13億ユーロを配分するとされ、InvestAIの資金動員とあわせて、基盤づくりから人材育成までを一体で進めようとしている[2]。つまりEUは、モデル開発だけでなく、実運用に必要な土台を広く整える戦略に軸足を置いている[2]。\n\n象徴的なのがAI Gigafactory構想だ。検索結果によると、InvestAIではAI Gigafactory向けに200億ユーロの基金が設定されており、これは大規模な計算資源の国内確保を急ぐ姿勢を示している[3]。ドイツでは、その流れを受けてDeutsche Telekomがシュヴァインフルト近郊でのAI Gigafactory計画を検討しており、既存のミュンヘン拠点が7か月で埋まったことからも、欧州内での需要の強さがうかがえる[3]。\n\n一方で、資金を積み増すだけでは十分ではないという指摘もある。Bruegelは、EUのイノベーション資金は規模拡大だけでなく、実際に成果へ結びつく設計が重要だと論じており、単純な予算増だけでは欧州の技術格差は埋まらないという問題意識を示している[6]。また、欧州のAI企業経営者が、より野心的な目標と資源配分を求める公開書簡に名を連ねていることからも、域内のスタートアップや研究者が「資金の厚み」と「成長機会」の両方を求めている構図が見える[4]。\n\nさらに、EUの動きは産業政策と規制の両面で読む必要がある。AI Actのような規制枠組みが厳格さの象徴として語られる一方で、InvestAIやDigital Europeのような投資策は、欧州が「規制だけの地域」ではなく、実装と商用化も進める地域だと示す狙いがある[2][6]。ただし、資金源をどう確保するかはなお大きな論点で、EUがデジタル大手への課税など新たな歳入策を検討していることは、AI投資の財源づくりが政治的にも難しいテーマであることを示している[5]。\n\n総じて、InvestAIの加速は、EUがAIを単なる新技術ではなく、産業主権と競争力の中核とみなしていることの表れだ。米中との差を縮めるには、投資額の大きさだけでなく、計算資源、人材、規制、そして域内での実装スピードをどう噛み合わせるかが試される。今回の2000億ユーロ構想は、その総力戦のスタートラインといえる[1][2][3][6]。",
+          "references": [
+            {
+              "id": 1,
+              "title": "L'Union européenne mobilise 200 milliards d'euros pour rattraper son retard dans l'intelligence artificielle",
+              "url": "https://www.ideal-investisseur.fr/eco-politique/lunion-europeenne-mobilise-200-milliards-deuros-pour-rattraper-son-retard-dans-lintelligence-artificielle-32076.html",
+              "source": "ideal-investisseur.fr"
+            },
+            {
+              "id": 2,
+              "title": "Amazon, Microsoft, Google, IBM and Oracle: How Top Technology Giants Are Shaping the Intelligent Apps Market by 2034 - Blog - Global Risk Community",
+              "url": "https://globalriskcommunity.com/profiles/blogs/amazon-microsoft-google-ibm-and-oracle-how-top-technology-giants-",
+              "source": "Global Risk Community"
+            },
+            {
+              "id": 3,
+              "title": "Telekom AI gigafactory planned near Schweinfurt",
+              "url": "https://trendandticker.com/news/technology/2026-12-21/telekom-schweinfurt-ai-gigafactory-bavaria-eu-bid",
+              "source": "trendandticker.com"
+            },
+            {
+              "id": 4,
+              "title": "I run a $3.6 billion AI firm in Europe. We want to stay, but Europe has to be more ambitious | Fortune",
+              "url": "https://fortune.com/2026/12/19/source-ceo-europe-ai-founders-leaving-investment-regulation",
+              "source": "Fortune"
+            },
+            {
+              "id": 5,
+              "title": "EU proposes tax on Big Tech, €200 bn cuts in new budget draft | AFP.com",
+              "url": "https://www.afp.com/fr/node/3854200",
+              "source": "AFP"
+            },
+            {
+              "id": 6,
+              "title": "A bigger budget is not enough: how to make European Union innovation funding deliver",
+              "url": "https://www.bruegel.org/policy-brief/bigger-budget-not-enough-how-make-european-union-innovation-funding-deliver",
+              "source": "Bruegel"
+            }
+          ],
+          "published_date": "2026-12-24",
+          "category": "global",
+          "title_highlights": [
+            "2000億ユーロ",
+            "InvestAI",
+            "Gigafactory"
+          ],
+          "three_lines_highlights": [
+            "2000億ユーロ",
+            "Gigafactory",
+            "AI Act"
+          ],
+          "id": "global-2"
+        },
+        {
+          "title": "欧州AI企業、規制と投資不足に不満　トップ企業がEUに「もっと野心を」要求",
+          "summary_ja": "欧州のAI企業トップらが、資金供給の細さと規制の硬さが成長を鈍らせているとして、EUにより大胆な支援を求めている。背景には、米国との投資格差や、創業者・本社の域外流出への危機感がある。[1][2][3][5]",
+          "summary_en": "European AI leaders are pressing the EU for bolder support, arguing that weak funding and rigid regulation are slowing growth and pushing founders to leave. The call comes amid a widening investment gap with the US and mounting fears of relocation.[1][2][3][5]",
+          "three_lines": [
+            "欧州AI企業が資金拡充をEUに迫った",
+            "投資格差と規制の重さが流出懸念を高めた",
+            "大規模調達はあるが米国との差は残る"
+          ],
+          "body_ja": "欧州のAI企業が、EUに対して「もっと野心的な支援」を求める声を強めている。Vilnius拠点のAIインフラ企業SourceのCEOは、欧州の創業者や経営者との会話が「いかに欧州が競争力を失っているか」に収束するとし、資金と制度の両面で手当てがなければ、拠点移転や上場先の米国シフトが進むと警鐘を鳴らした。[3][4][5]\n\n今回の議論を押し上げたのは、EU執行部に宛てた公開書簡だ。11月18日に59人のリーダーが署名し、Yann LeCunらの名前も含まれていたとされ、欧州の2028〜2034年予算でAI投資を増やすよう求めた。[1][7] こうした訴えは、単なる補助金要求というより、欧州がAIを戦略産業として扱うべきだというメッセージに近い。\n\n資金面の不満には、かなり明確な数字がある。2024年の米国の民間AI投資は1090億ドルに達した一方、EU27の取り分は世界のAIベンチャー投資のわずか6%にとどまったという。[1] この差は、研究や事業化の初速だけでなく、採用、計算資源、製品展開の速度にも直結する。Source側も欧州で成長したい意向を示しつつ、より大きな投資がなければ創業者流出は続くとの見方を示している。[2]\n\n一方で、欧州のAI資金調達が完全に停滞しているわけではない。2026年にはMistralの30億ユーロ調達が大きな話題となり、これは欧州テック企業として過去最大級のエクイティラウンドと位置づけられている。[6] それでも、こうした大型案件が出てもなお、米国の投資規模との開きは埋まっていないというのが、今回の危機感の核心だ。[1][6]\n\n規制についても論点ははっきりしている。SourceのCEOは、欧州で未来を築きたいとしながらも、イノベーションを支える規制が必要だと述べた。[2] つまり、AI Actを含むEUの規制が直ちに「反AI」というわけではないが、設計次第では研究成果の事業化や資本流入を阻む壁にもなりうる、という認識が広がっている。\n\n欧州のAI産業が直面しているのは、単なる「投資不足」ではない。巨大な米国資本、より機敏な市場、そして研究者・起業家の選択肢拡大に対し、EUがどこまで大胆に予算・制度・市場形成を組み合わせられるかが問われている。今回の公開書簡とトップ企業の発言は、欧州がAIの主導権争いで後れを取らないためには、規制の整備だけでなく、成長を前提にした資本投入が必要だという現実を突きつけている。[1][2][3][5][7]",
+          "references": [
+            {
+              "id": 1,
+              "title": "Europe’s AI Fight: Funding, Rules and Founder Exodus — CEO Frontier",
+              "url": "https://ceofrontier.com/articles/3-6b-ai-firm-warns-europe-fund-ambition-or-lose-founders",
+              "source": "CEO Frontier"
+            },
+            {
+              "id": 2,
+              "title": "Source CEO Urges EU Leaders to Expand AI Investment | TokenPost",
+              "url": "https://www.tokenpost.com/news/insights/78828",
+              "source": "TokenPost"
+            },
+            {
+              "id": 3,
+              "title": "I run a $3.6 billion AI firm in Europe. We want to stay, but Europe has to be more ambitious | Fortune",
+              "url": "https://fortune.com/2026/12/19/source-ceo-europe-ai-founders-leaving-investment-regulation",
+              "source": "Fortune"
+            },
+            {
+              "id": 4,
+              "title": "I run a $3.6 billion AI infrastructure firm in Europe. We want to stay, but Europe has to be more ambitious or firms will continue to leave",
+              "url": "https://finance.yahoo.com/technology/ai/articles/run-3-6-billion-ai-113000524.html",
+              "source": "Yahoo Finance"
+            },
+            {
+              "id": 5,
+              "title": "Source CEO Warns Europe's AI Founders Will Leave Without Bolder EU Budget — CFO Observer",
+              "url": "https://cfoobserver.com/articles/source-ceo-warns-europe-s-ai-founders-will-leave-without-bolder-eu-budget",
+              "source": "CFO Observer"
+            },
+            {
+              "id": 6,
+              "title": "European AI Funding 2026: $81B in Tech Investment, Mistral’s €3B Round and the Gap to the US | AI Workshop",
+              "url": "https://ai.blocksize.hr/blog/en/european-ai-startup-funding-atomico-2026",
+              "source": "AI Workshop"
+            },
+            {
+              "id": 7,
+              "title": "Projekt Agrobank on Facebook: \"💥 Europe’s AI wake-up call 🇪🇺 👨‍🎓💻📈📲🇪🇺 💥🛰️🔬👨‍🎓💻 #EU #StrongerTogether #innovations #AI #science #eco…\"",
+              "url": "https://www.facebook.com/100068762925375/posts/europes-ai-wake-up-call-eu-strongertogether-innovations-ai-science-economy-ml-io/1522789260023157",
+              "source": "Facebook"
+            }
+          ],
+          "published_date": "2026-12-24",
+          "category": "global",
+          "title_highlights": [
+            "AI投資",
+            "EU予算",
+            "Mistral"
+          ],
+          "three_lines_highlights": [
+            "AI投資",
+            "投資格差",
+            "30億ユーロ"
+          ],
+          "id": "global-3"
+        }
+      ],
+      "summary": "EUは、AI法の段階的な本格運用を進めながら、透明性や基盤モデル規制を先行させつつ、高リスク領域の厳格ルールを2027年以降に適用する方向で、まず「規制の土台」を固めています。同時に、InvestAIやGigafactory構想などを通じて2000億ユーロ規模の投資を呼び込み、米中に対抗できる計算資源・研究開発・実装基盤の強化を急いでいます。もっとも、域内企業からは投資不足と規制負担への不満も強く、EUは「保護と競争力強化」をどう両立するかが焦点になっています。"
+    }
+  ]
+}
