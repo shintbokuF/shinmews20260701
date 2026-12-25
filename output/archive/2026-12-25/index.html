@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI・クラウド ニュースダイジェスト</title>
+<link rel="icon" href="static/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,700;125,800&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="static/style.css">
+<script data-goatcounter="https://shinmews.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<div class="ticker" aria-label="本日のニュース速報">
+  <div class="ticker-live"><span class="live-dot" aria-hidden="true"></span><span>LIVE</span></div>
+  <div class="ticker-track">
+    <span class="ticker-item"><b style="background:#D6314B"></b>日本国内 // 政府がAIに1兆円投資へ、国産基盤モデルとフィジカルAIを同時に押し上げ</span><span class="ticker-item"><b style="background:#D6314B"></b>日本国内 // デジタル庁、政府AI基盤「源内」で国産LLMを試用へ 7モデルを選定、全府省庁39機関・約18万人規模で実証</span><span class="ticker-item"><b style="background:#D6314B"></b>日本国内 // 政府、サイバー対策に予備費100億円支出へ　AIで重要システム点検</span><span class="ticker-item"><b style="background:#0E8A87"></b>生成AIモデル // OpenAI、映像を見ながら会話できる音声モデル「GPT-Live-1.2」を公開　有料プランの既定音声に</span><span class="ticker-item"><b style="background:#0E8A87"></b>生成AIモデル // Googleが新モデル「Gemini Helium」を発表、40％超の低トークン化でサブエージェント用途を強化</span><span class="ticker-item"><b style="background:#0E8A87"></b>生成AIモデル // Anthropic、ClaudeのAI研究利用に制限　LLM開発の“入口”を締める新方針</span><span class="ticker-item"><b style="background:#3654D6"></b>クラウド // AWSがサウジでクラウド投資を拡大、AI本格導入へ新リージョンと大型提携</span><span class="ticker-item"><b style="background:#8A3FE0"></b>AI開発ツール // GitHubがClaudeとCodexをCopilot系体験に統合、Agent HQ構想が前進</span><span class="ticker-item"><b style="background:#8A3FE0"></b>AI開発ツール // Grok BuildのCloud Agentsが進化、他リポジトリ取り込みとサブエージェント起動に対応</span><span class="ticker-item"><b style="background:#8A3FE0"></b>AI開発ツール // Claude Code向けAgent Skills共有が拡大、ONLYOFFICEも無償OSS化で追随</span><span class="ticker-item"><b style="background:#C2871F"></b>欧米動向 // EU、AI法の本格運用へ最終調整　基盤モデル規制が先行し、2027年以降の本丸は高リスク領域</span><span class="ticker-item"><b style="background:#C2871F"></b>欧米動向 // EU AI法の実務対応、非EU企業にも拡大　高リスク義務と代表者責任が焦点</span><span class="ticker-item"><b style="background:#C2871F"></b>欧米動向 // 欧州AI企業、規制と資金不足に危機感　トップがEUに「もっと野心を」求める</span><span class="ticker-item"><b style="background:#D6314B"></b>日本国内 // 政府がAIに1兆円投資へ、国産基盤モデルとフィジカルAIを同時に押し上げ</span><span class="ticker-item"><b style="background:#D6314B"></b>日本国内 // デジタル庁、政府AI基盤「源内」で国産LLMを試用へ 7モデルを選定、全府省庁39機関・約18万人規模で実証</span><span class="ticker-item"><b style="background:#D6314B"></b>日本国内 // 政府、サイバー対策に予備費100億円支出へ　AIで重要システム点検</span><span class="ticker-item"><b style="background:#0E8A87"></b>生成AIモデル // OpenAI、映像を見ながら会話できる音声モデル「GPT-Live-1.2」を公開　有料プランの既定音声に</span><span class="ticker-item"><b style="background:#0E8A87"></b>生成AIモデル // Googleが新モデル「Gemini Helium」を発表、40％超の低トークン化でサブエージェント用途を強化</span><span class="ticker-item"><b style="background:#0E8A87"></b>生成AIモデル // Anthropic、ClaudeのAI研究利用に制限　LLM開発の“入口”を締める新方針</span><span class="ticker-item"><b style="background:#3654D6"></b>クラウド // AWSがサウジでクラウド投資を拡大、AI本格導入へ新リージョンと大型提携</span><span class="ticker-item"><b style="background:#8A3FE0"></b>AI開発ツール // GitHubがClaudeとCodexをCopilot系体験に統合、Agent HQ構想が前進</span><span class="ticker-item"><b style="background:#8A3FE0"></b>AI開発ツール // Grok BuildのCloud Agentsが進化、他リポジトリ取り込みとサブエージェント起動に対応</span><span class="ticker-item"><b style="background:#8A3FE0"></b>AI開発ツール // Claude Code向けAgent Skills共有が拡大、ONLYOFFICEも無償OSS化で追随</span><span class="ticker-item"><b style="background:#C2871F"></b>欧米動向 // EU、AI法の本格運用へ最終調整　基盤モデル規制が先行し、2027年以降の本丸は高リスク領域</span><span class="ticker-item"><b style="background:#C2871F"></b>欧米動向 // EU AI法の実務対応、非EU企業にも拡大　高リスク義務と代表者責任が焦点</span><span class="ticker-item"><b style="background:#C2871F"></b>欧米動向 // 欧州AI企業、規制と資金不足に危機感　トップがEUに「もっと野心を」求める</span>
+  </div>
+</div>
+
+<header class="masthead">
+  <div class="mast-left">
+    <div>
+      <h1 class="mast-title">AI・クラウド<br>ニュースダイジェスト</h1>
+      <div class="mast-sub">DAILY INTELLIGENCE DISPATCH</div>
+    </div>
+    <div class="stamp" aria-hidden="true">
+      <div class="arc">◦ RECEIVED ◦</div>
+      <div class="d">2026.12.25</div>
+      <div class="t">TRANSMISSION<br>RECEIVED</div>
+    </div>
+  </div>
+  <nav class="mast-nav">
+    <a class="ghost-btn" href="https://shintbokuf.github.io/" target="_blank" rel="noopener" data-gc="nav/profile">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 4-6 8-6s8 2 8 6"/></svg>
+      創作者プロフィール
+    </a>
+    <a class="ghost-btn" href="../index.html" data-gc="nav/archive">過去のダイジェスト
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    </a>
+  </nav>
+</header>
+
+<nav class="chipbar" aria-label="分類">
+  <a class="chip" href="#sec-japan"><span class="side-dot" style="background:#D6314B"></span>日本国内<span class="signal" style="height:16px"><i style="height:10px;background:#D6314B"></i><i style="height:7px;background:#D6314B"></i><i style="height:14px;background:#D6314B"></i></span></a><a class="chip" href="#sec-models"><span class="side-dot" style="background:#0E8A87"></span>生成AIモデル<span class="signal" style="height:16px"><i style="height:10px;background:#0E8A87"></i><i style="height:7px;background:#0E8A87"></i><i style="height:14px;background:#0E8A87"></i></span></a><a class="chip" href="#sec-cloud"><span class="side-dot" style="background:#3654D6"></span>クラウド<span class="signal" style="height:16px"><i style="height:10px;background:#3654D6"></i></span></a><a class="chip" href="#sec-devtools"><span class="side-dot" style="background:#8A3FE0"></span>AI開発ツール<span class="signal" style="height:16px"><i style="height:10px;background:#8A3FE0"></i><i style="height:7px;background:#8A3FE0"></i><i style="height:14px;background:#8A3FE0"></i></span></a><a class="chip" href="#sec-global"><span class="side-dot" style="background:#C2871F"></span>欧米動向<span class="signal" style="height:16px"><i style="height:10px;background:#C2871F"></i><i style="height:7px;background:#C2871F"></i><i style="height:14px;background:#C2871F"></i></span></a>
+</nav>
+
+<div class="layout">
+  <nav class="sidebar" aria-label="分類インデックス">
+    <div class="side-head">SIGNAL INDEX</div>
+    
+    <a class="side-row" href="#sec-japan">
+      <span class="side-dot" style="background:#D6314B"></span>
+      <span class="side-name">日本国内</span>
+      <span class="signal" style="height:22px"><i style="height:14px;background:#D6314B"></i><i style="height:10px;background:#D6314B"></i><i style="height:20px;background:#D6314B"></i></span>
+    </a>
+    
+    <a class="side-row" href="#sec-models">
+      <span class="side-dot" style="background:#0E8A87"></span>
+      <span class="side-name">生成AIモデル</span>
+      <span class="signal" style="height:22px"><i style="height:14px;background:#0E8A87"></i><i style="height:10px;background:#0E8A87"></i><i style="height:20px;background:#0E8A87"></i></span>
+    </a>
+    
+    <a class="side-row" href="#sec-cloud">
+      <span class="side-dot" style="background:#3654D6"></span>
+      <span class="side-name">クラウド</span>
+      <span class="signal" style="height:22px"><i style="height:14px;background:#3654D6"></i></span>
+    </a>
+    
+    <a class="side-row" href="#sec-devtools">
+      <span class="side-dot" style="background:#8A3FE0"></span>
+      <span class="side-name">AI開発ツール</span>
+      <span class="signal" style="height:22px"><i style="height:14px;background:#8A3FE0"></i><i style="height:10px;background:#8A3FE0"></i><i style="height:20px;background:#8A3FE0"></i></span>
+    </a>
+    
+    <a class="side-row" href="#sec-global">
+      <span class="side-dot" style="background:#C2871F"></span>
+      <span class="side-name">欧米動向</span>
+      <span class="signal" style="height:22px"><i style="height:14px;background:#C2871F"></i><i style="height:10px;background:#C2871F"></i><i style="height:20px;background:#C2871F"></i></span>
+    </a>
+    
+  </nav>
+
+  <main class="main">
+  
+    <section class="board" id="sec-japan" style="--cat-light:#D6314B;--cat-dark:#AA2439;--hl:#D6314B26">
+      <div class="board-head">
+        <span class="board-bar" style="background:#D6314B"></span>
+        <span class="board-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#D6314B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h18M4.5 10h15M7 7v12M17 7v12M6 7c1.5-2.5 10.5-2.5 12 0"/></svg></span>
+        <span class="board-name">日本国内</span>
+        <span class="board-tag">03 SIGNALS</span>
+      </div>
+      <p class="board-intro">政府は、AIを経済成長だけでなく安全保障・行政効率化を支える「国家基盤」と位置づけ、国産基盤モデルやフィジカルAIに大規模投資を進める方針を明確にしました。あわせてデジタル庁は政府内で国産LLMの実証を広げ、実務適合性の高いモデルを将来調達につなげる流れをつくっています。さらにサイバー対策でもAI活用を本格化させ、重要システムの点検や防御強化を急ぐなど、AIを行政・防災・安保の横断的な基盤として整備する動きが加速しています。</p>
+      <div class="grid">
+      
+        <article class="card">
+          <span class="pill" style="background:#AA2439"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h18M4.5 10h15M7 7v12M17 7v12M6 7c1.5-2.5 10.5-2.5 12 0"/></svg>日本国内</span>
+          <h3><a href="articles/japan-1.html">政府がAIに<mark style="background:#D6314B26">1兆円</mark>投資へ、国産<mark style="background:#D6314B26">基盤モデル</mark>と<mark style="background:#D6314B26">フィジカルAI</mark>を同時に押し上げ</a></h3>
+          <ul class="lines"><li>政府はAI関連施策に国費1兆円を投じる。</li><li>国産基盤モデルとフィジカルAIを重点育成する。</li><li>安全性評価と実装支援を政策の軸に据える。</li></ul>
+          <a class="readmore" href="articles/japan-1.html" data-gc="click/japan-1">詳しく読む →</a>
+        </article>
+      
+        <article class="card">
+          <span class="pill" style="background:#AA2439"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h18M4.5 10h15M7 7v12M17 7v12M6 7c1.5-2.5 10.5-2.5 12 0"/></svg>日本国内</span>
+          <h3><a href="articles/japan-2.html">デジタル庁、政府AI基盤「<mark style="background:#D6314B26">源内</mark>」で国産LLMを試用へ <mark style="background:#D6314B26">7モデル</mark>を選定、全府省庁39機関・約<mark style="background:#D6314B26">18万人</mark>規模で実証</a></h3>
+          <ul class="lines"><li>デジタル庁は源内を全府省庁約18万人へ広げる</li><li>国産LLM7モデルを試し実務適合性を検証する</li><li>優れたモデルは2027年度に政府調達へ進む</li></ul>
+          <a class="readmore" href="articles/japan-2.html" data-gc="click/japan-2">詳しく読む →</a>
+        </article>
+      
+        <article class="card">
+          <span class="pill" style="background:#AA2439"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h18M4.5 10h15M7 7v12M17 7v12M6 7c1.5-2.5 10.5-2.5 12 0"/></svg>日本国内</span>
+          <h3><a href="articles/japan-3.html">政府、サイバー対策に予備費<mark style="background:#D6314B26">100億円</mark>支出へ　AIで重要システム点検</a></h3>
+          <ul class="lines"><li>政府は予備費100億円で対策を急ぐ。</li><li>AIで重要システムの脆弱性を点検する。</li><li>法改正検討と情報集約強化も進める。</li></ul>
+          <a class="readmore" href="articles/japan-3.html" data-gc="click/japan-3">詳しく読む →</a>
+        </article>
+      
+      </div>
+    </section>
+  
+    <section class="board" id="sec-models" style="--cat-light:#0E8A87;--cat-dark:#0B6B69;--hl:#0E8A8726">
+      <div class="board-head">
+        <span class="board-bar" style="background:#0E8A87"></span>
+        <span class="board-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0E8A87" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3v3M12 3v3M16 3v3M8 18v3M12 18v3M16 18v3M3 8h3M3 12h3M3 16h3M18 8h3M18 12h3M18 16h3"/><rect x="6" y="6" width="12" height="12" rx="1.5"/><rect x="9.5" y="9.5" width="5" height="5" rx=".8"/></svg></span>
+        <span class="board-name">生成AIモデル</span>
+        <span class="board-tag">03 SIGNALS</span>
+      </div>
+      <p class="board-intro">本日は、主要AI各社が「より実用的で制御しやすいモデル」へ軸足を移している流れが目立ちました。OpenAIは映像を扱う音声会話を前面に押し出し、Googleは低トークン化でエージェント用途を強化、Anthropicは研究利用の境界を明確化しており、性能向上と効率化に加えて、利用範囲や安全統制の設計が競争の焦点になっています。</p>
+      <div class="grid">
+      
+        <article class="card">
+          <span class="pill" style="background:#0B6B69"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3v3M12 3v3M16 3v3M8 18v3M12 18v3M16 18v3M3 8h3M3 12h3M3 16h3M18 8h3M18 12h3M18 16h3"/><rect x="6" y="6" width="12" height="12" rx="1.5"/><rect x="9.5" y="9.5" width="5" height="5" rx=".8"/></svg>生成AIモデル</span>
+          <h3><a href="articles/models-1.html"><mark style="background:#0E8A8726">OpenAI</mark>、映像を見ながら会話できる音声モデル「<mark style="background:#0E8A8726">GPT-Live-1.2</mark>」を公開　有料プランの既定音声に</a></h3>
+          <ul class="lines"><li>GPT-Live-1.2が映像会話を可能にした</li><li>有料プランで画面共有とカメラ対応を広げた</li><li>音声モデル競争は視覚統合へ進んだ</li></ul>
+          <a class="readmore" href="articles/models-1.html" data-gc="click/models-1">詳しく読む →</a>
+        </article>
+      
+        <article class="card">
+          <span class="pill" style="background:#0B6B69"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3v3M12 3v3M16 3v3M8 18v3M12 18v3M16 18v3M3 8h3M3 12h3M3 16h3M18 8h3M18 12h3M18 16h3"/><rect x="6" y="6" width="12" height="12" rx="1.5"/><rect x="9.5" y="9.5" width="5" height="5" rx=".8"/></svg>生成AIモデル</span>
+          <h3><a href="articles/models-2.html">Googleが新モデル「<mark style="background:#0E8A8726">Gemini Helium</mark>」を発表、40％超の低トークン化でサブエージェント用途を強化</a></h3>
+          <ul class="lines"><li>GoogleがGemini Heliumを公開し、Hydrogenを置き換えた</li><li>出力トークンを40％超減らし、処理効率を高めた</li><li>高速コーディングとサブエージェント用途を強く意識した</li></ul>
+          <a class="readmore" href="articles/models-2.html" data-gc="click/models-2">詳しく読む →</a>
+        </article>
+      
+        <article class="card">
+          <span class="pill" style="background:#0B6B69"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3v3M12 3v3M16 3v3M8 18v3M12 18v3M16 18v3M3 8h3M3 12h3M3 16h3M18 8h3M18 12h3M18 16h3"/><rect x="6" y="6" width="12" height="12" rx="1.5"/><rect x="9.5" y="9.5" width="5" height="5" rx=".8"/></svg>生成AIモデル</span>
+          <h3><a href="articles/models-3.html">Anthropic、<mark style="background:#0E8A8726">Claude</mark>のAI研究利用に制限　<mark style="background:#0E8A8726">LLM</mark>開発の“入口”を締める新方針</a></h3>
+          <ul class="lines"><li>AnthropicがClaudeの研究用途を絞り込んだ。</li><li>次期OpusでLLM事前学習支援を遮断する。</li><li>安全確保へ利用統制を一段と強めた。</li></ul>
+          <a class="readmore" href="articles/models-3.html" data-gc="click/models-3">詳しく読む →</a>
+        </article>
+      
+      </div>
+    </section>
+  
+    <section class="board" id="sec-cloud" style="--cat-light:#3654D6;--cat-dark:#28409E;--hl:#3654D626">
+      <div class="board-head">
+        <span class="board-bar" style="background:#3654D6"></span>
+        <span class="board-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#3654D6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18h9a4 4 0 0 0 .5-7.97A5.5 5.5 0 0 0 6 9.5 3.5 3.5 0 0 0 7 18Z"/><path d="M10 13.5h2M12 13.5v2"/></svg></span>
+        <span class="board-name">クラウド</span>
+        <span class="board-tag">01 SIGNALS</span>
+      </div>
+      <p class="board-intro">AWSはサウジアラビアでのクラウド基盤を大きく強化し、新リージョン開設と現地AI企業との提携を通じて、AI活用を実験段階から本格展開へ進めようとしている。背景には、中東市場でのデジタル需要の拡大と、各国が自国主導でAI・クラウド基盤を整備する流れがあり、クラウド各社の地域投資競争が一段と加速している。</p>
+      <div class="grid">
+      
+        <article class="card">
+          <span class="pill" style="background:#28409E"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18h9a4 4 0 0 0 .5-7.97A5.5 5.5 0 0 0 6 9.5 3.5 3.5 0 0 0 7 18Z"/><path d="M10 13.5h2M12 13.5v2"/></svg>クラウド</span>
+          <h3><a href="articles/cloud-1.html"><mark style="background:#3654D626">AWS</mark>がサウジでクラウド投資を拡大、AI本格導入へ新リージョンと大型提携</a></h3>
+          <ul class="lines"><li>AWSがサウジで新リージョンを開設する</li><li>Humain提携でAI基盤の整備を進める</li><li>5年以内の本格導入を市場が見込む</li></ul>
+          <a class="readmore" href="articles/cloud-1.html" data-gc="click/cloud-1">詳しく読む →</a>
+        </article>
+      
+      </div>
+    </section>
+  
+    <section class="board" id="sec-devtools" style="--cat-light:#8A3FE0;--cat-dark:#6B2EB0;--hl:#8A3FE026">
+      <div class="board-head">
+        <span class="board-bar" style="background:#8A3FE0"></span>
+        <span class="board-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#8A3FE0" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></svg></span>
+        <span class="board-name">AI開発ツール</span>
+        <span class="board-tag">03 SIGNALS</span>
+      </div>
+      <p class="board-intro">AI開発ツールは、単体のコード補助から、GitHub・VS Code・モバイルをまたいで複数エージェントを使い分ける「統合型ワークスペース」へ進化しています。加えて、Cloud Agentsのマルチリポジトリ対応やAgent Skillsの共有・OSS化が進み、AIが外部ツールや周辺環境とより確実に連携できる実運用志向が強まっています。</p>
+      <div class="grid">
+      
+        <article class="card">
+          <span class="pill" style="background:#6B2EB0"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></svg>AI開発ツール</span>
+          <h3><a href="articles/devtools-1.html">GitHubが<mark style="background:#8A3FE026">Claude</mark>と<mark style="background:#8A3FE026">Codex</mark>を<mark style="background:#8A3FE026">Copilot</mark>系体験に統合、Agent HQ構想が前進</a></h3>
+          <ul class="lines"><li>GitHubがClaudeとCodexの公開プレビューを始めた。</li><li>Copilot上でAIコーディング支援を切り替えやすくした。</li><li>GitHub MobileとVS Codeにも提供を広げた。</li></ul>
+          <a class="readmore" href="articles/devtools-1.html" data-gc="click/devtools-1">詳しく読む →</a>
+        </article>
+      
+        <article class="card">
+          <span class="pill" style="background:#6B2EB0"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></svg>AI開発ツール</span>
+          <h3><a href="articles/devtools-2.html"><mark style="background:#8A3FE026">Grok Build</mark>の<mark style="background:#8A3FE026">Cloud Agents</mark>が進化、他リポジトリ取り込みとサブエージェント起動に対応</a></h3>
+          <ul class="lines"><li>Cloud Agentsが他リポジトリを取り込めるようになった。</li><li>必要に応じてサブエージェントも起動できる。</li><li>複数リポジトリ対応で作業の分業が進む。</li></ul>
+          <a class="readmore" href="articles/devtools-2.html" data-gc="click/devtools-2">詳しく読む →</a>
+        </article>
+      
+        <article class="card">
+          <span class="pill" style="background:#6B2EB0"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></svg>AI開発ツール</span>
+          <h3><a href="articles/devtools-3.html"><mark style="background:#8A3FE026">Claude Code</mark>向けAgent Skills共有が拡大、<mark style="background:#8A3FE026">ONLYOFFICE</mark>も無償OSS化で追随</a></h3>
+          <ul class="lines"><li>ONLYOFFICEがAgent Skillsを無償公開した。</li><li>Claude CodeやCursor連携の精度を高める。</li><li>開発者ツール間でSkills共有が広がる。</li></ul>
+          <a class="readmore" href="articles/devtools-3.html" data-gc="click/devtools-3">詳しく読む →</a>
+        </article>
+      
+      </div>
+    </section>
+  
+    <section class="board" id="sec-global" style="--cat-light:#C2871F;--cat-dark:#96690E;--hl:#C2871F26">
+      <div class="board-head">
+        <span class="board-bar" style="background:#C2871F"></span>
+        <span class="board-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#C2871F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3v18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18M4.5 7.5c4.5 2.5 10.5 2.5 15 0M4.5 16.5c4.5-2.5 10.5-2.5 15 0"/></svg></span>
+        <span class="board-name">欧米動向</span>
+        <span class="board-tag">03 SIGNALS</span>
+      </div>
+      <p class="board-intro">EUではAI法が本格運用段階に入り、当面は汎用AIモデルの義務対応が先行しつつ、採用・与信などの高リスク用途への規制適用が2027年以降の大きな焦点になっています。あわせて、非EU企業にも代表者責任を含む実務負担が広がるなど、域外事業者まで巻き込んだコンプライアンス整備が急務になっています。もっとも、欧州のAI企業側からは規制運用の遅れと資金不足への不満が強く、厳格な規制と競争力確保の両立がEUの課題として鮮明になっています。</p>
+      <div class="grid">
+      
+        <article class="card">
+          <span class="pill" style="background:#96690E"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3v18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18M4.5 7.5c4.5 2.5 10.5 2.5 15 0M4.5 16.5c4.5-2.5 10.5-2.5 15 0"/></svg>欧米動向</span>
+          <h3><a href="articles/global-1.html">EU、AI法の本格運用へ最終調整　基盤モデル規制が先行し、<mark style="background:#C2871F26">2027</mark>年以降の本丸は<mark style="background:#C2871F26">高リスク</mark>領域</a></h3>
+          <ul class="lines"><li>汎用AIの義務は先行し、運用が始まった。</li><li>高リスク規制は2027年以降へずれ込んだ。</li><li>EUは段階導入で、企業対応を急がせる。</li></ul>
+          <a class="readmore" href="articles/global-1.html" data-gc="click/global-1">詳しく読む →</a>
+        </article>
+      
+        <article class="card">
+          <span class="pill" style="background:#96690E"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3v18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18M4.5 7.5c4.5 2.5 10.5 2.5 15 0M4.5 16.5c4.5-2.5 10.5-2.5 15 0"/></svg>欧米動向</span>
+          <h3><a href="articles/global-2.html"><mark style="background:#C2871F26">EU AI法</mark>の実務対応、<mark style="background:#C2871F26">非EU</mark>企業にも拡大　<mark style="background:#C2871F26">高リスク</mark>義務と代表者責任が焦点</a></h3>
+          <ul class="lines"><li>非EU企業もEU市場利用で対象になる</li><li>高リスク義務は段階施行で対応が要る</li><li>EU代表者の責任と保険が重くなる</li></ul>
+          <a class="readmore" href="articles/global-2.html" data-gc="click/global-2">詳しく読む →</a>
+        </article>
+      
+        <article class="card">
+          <span class="pill" style="background:#96690E"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3v18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18M4.5 7.5c4.5 2.5 10.5 2.5 15 0M4.5 16.5c4.5-2.5 10.5-2.5 15 0"/></svg>欧米動向</span>
+          <h3><a href="articles/global-3.html">欧州<mark style="background:#C2871F26">AI</mark>企業、規制と資金不足に危機感　トップが<mark style="background:#C2871F26">EU</mark>に「もっと野心を」求める</a></h3>
+          <ul class="lines"><li>欧州AI企業は投資不足に危機感を強めた。[1][4][5]</li><li>EUのAI規制は施行が2028年まで段階化した。[2]</li><li>創業者流出を防ぐには制度と資金の両輪が必要だ。[1][3][5]</li></ul>
+          <a class="readmore" href="articles/global-3.html" data-gc="click/global-3">詳しく読む →</a>
+        </article>
+      
+      </div>
+    </section>
+  
+  </main>
+</div>
+
+<section class="contact">
+  <div class="dispatch">
+    <div class="dispatch-head"><span class="d-dot"></span>TRANSMIT · 作者へのシグナル</div>
+    <div class="dispatch-body">
+      <h2>あなたが最も知りたいテーマは？</h2>
+      <p>取り上げてほしいトピック・業界・企業のご要望、記事へのご相談など、お気軽にどうぞ。</p>
+      <form class="contact-form" action="https://formsubmit.co/shintboku@gmail.com" method="POST" data-gc="click/formsubmit">
+        <input type="hidden" name="_subject" value="[News Digest] お問い合わせ・ご要望">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_autoresponse" value="お問い合わせありがとうございます。内容を確認のうえ追ってご連絡します。（AI・クラウド ニュースダイジェスト）">
+        <input type="hidden" name="_next" value="https://shintbokuf.github.io/shinmews20260701/">
+        <div class="fields">
+          <label class="field"><span>Name</span><input type="text" name="name" placeholder="お名前（任意）" autocomplete="name"></label>
+          <label class="field"><span>Email</span><input type="email" name="email" placeholder="返信希望の方（任意）" autocomplete="email"></label>
+        </div>
+        <label class="field"><span>Message</span><textarea name="message" placeholder="知りたいテーマ・ご相談内容をご記入ください" required></textarea></label>
+        <button type="submit" class="contact-btn">送信する&nbsp;→</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">本ダイジェストは各社の公開情報を基にAIが生成した「解説・導読」です。詳細は各記事末尾の関連リンク（原文）をご確認ください。</footer>
+
+<script>
+document.addEventListener('click',function(e){
+  var a=e.target.closest('[data-gc]'); if(!a) return;
+  if(window.goatcounter&&window.goatcounter.count){
+    window.goatcounter.count({path:a.getAttribute('data-gc'),title:'click:'+a.getAttribute('data-gc'),event:true});
+  }
+});
+</script>
+</body>
+</html>

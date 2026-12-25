@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grok BuildのCloud Agentsが進化、他リポジトリ取り込みとサブエージェント起動に対応 | AI・クラウド ニュースダイジェスト</title>
+<link rel="icon" href="../static/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,700;125,800&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../static/style.css">
+<script data-goatcounter="https://shinmews.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body style="--cat-light:#8A3FE0;--cat-dark:#6B2EB0;--hl:#8A3FE026">
+<header class="masthead">
+  <a class="back-link" href="../index.html">← ダイジェスト一覧へ</a>
+</header>
+
+<main class="article-container">
+  <div class="article-meta">
+    <span class="pill" style="background:#6B2EB0"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></svg>AI開発ツール</span>
+    <span class="article-date">2026-12-25</span>
+  </div>
+  <h1 class="article-title"><mark style="background:#8A3FE026">Grok Build</mark>の<mark style="background:#8A3FE026">Cloud Agents</mark>が進化、他リポジトリ取り込みとサブエージェント起動に対応</h1>
+
+  <div class="three-block">
+    <div class="three-block-head">3行でわかる！今日のニュース</div>
+    <ul><li><mark style="background:#8A3FE026">Cloud Agents</mark>が他リポジトリを取り込めるようになった。</li><li>必要に応じて<mark style="background:#8A3FE026">サブエージェント</mark>も起動できる。</li><li><mark style="background:#8A3FE026">複数リポジトリ</mark>対応で作業の分業が進む。</li></ul>
+  </div>
+
+  <div class="summary-pair">
+    <p class="sum-ja">Grok Build（旧Cursor）のCloud Agentsが、作業途中で別リポジトリを取り込み、専用マシンでサブエージェントを立ち上げられるようになりました。単一リポジトリ前提の自動化から、複数リポジトリをまたぐ分業型のエージェント運用へ一歩進んだ更新です。</p>
+    <p class="sum-en">Grok Build&#39;s Cloud Agents can now bring in other repositories mid-task and launch sub-agents on dedicated machines, moving toward multi-repo, distributed agent workflows.</p>
+  </div>
+
+  <div class="article-body"><p>Grok Build（旧Cursor）のCloud Agentsが、作業の途中で別のリポジトリを取り込み、さらに新しい対象マシンでサブエージェントを起動できるようになりました<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup>。ひとつのリポジトリで始めたタスクが、途中から別プロジェクトのコードや依存関係を必要とする場面でも、エージェント側がクローンして処理を継続できるのがポイントです<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup>。</p>
+<p>今回の更新は、AIコーディング支援が「1つの作業空間を賢く補助する」段階から、「複数の作業空間をまたいで段取りを組む」段階へ進みつつあることを示しています。Cloud Agentsはもともと、スマホやSlack、Linear、GitHub issueからタスクを投げて、複数のクラウドVM上で並列に動かす運用が想定されており、macOS対応の拡張も含めて実行環境の広がりが続いていました<sup class="cite"><a id="cite-5" href="#ref-5" style="color:#8A3FE0">[5]</a></sup><sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup>。そこに他リポジトリ取り込みとサブエージェント起動が加わることで、エージェントがより大きな作業単位を分担しやすくなります<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup>。</p>
+<p>この流れは、Claude Code、GitHub Copilot、Gemini CLIなどの開発者向けエージェント機能が、単発の補助から並列・分業へ寄ってきている最近の潮流とも重なります。比較記事でも、Grok Buildを含む複数ツールがサブエージェントや独立した作業ツリー起動に対応していると整理されており、AI開発ツールの競争軸が「何を生成できるか」だけでなく「どこまで作業を切り分けて自律実行できるか」に移っていることがうかがえます<sup class="cite"><a id="cite-4" href="#ref-4" style="color:#8A3FE0">[4]</a></sup><sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup>。Grok Buildの今回の更新は、その競争の中でCloud Agentsを一段引き上げる動きといえます。</p></div>
+
+  
+  <div class="references">
+    <div class="ref-head">▼ 関連リンク / References</div>
+    <ol>
+      
+      <li id="ref-1">
+        <a href="https://markenote.jp/article/5973" target="_blank" rel="noopener noreferrer">Grok Build（旧Cursor）の最新アップデート・更新履歴（公式リリースノートまとめ）｜AB通信</a>
+        <span class="ref-source">— AB通信</span>
+      </li>
+      
+      <li id="ref-2">
+        <a href="https://manabinoba.blog/grok-build-mac-cloud-agents" target="_blank" rel="noopener noreferrer">Grok BuildのMac対応（ベータ）｜Cloud AgentsでXcodeのiOSアプリをビルドしSimulatorで試す方法、Androidエミュレーターとの違い | 学べるブログ</a>
+        <span class="ref-source">— 学べるブログ</span>
+      </li>
+      
+      <li id="ref-3">
+        <a href="https://www.morphllm.com/comparisons/google-antigravity-vs-cursor" target="_blank" rel="noopener noreferrer">Google Antigravity vs Cursor (December 2026): Pricing, Models, Benchmarks</a>
+        <span class="ref-source">— morphllm.com</span>
+      </li>
+      
+      <li id="ref-4">
+        <a href="https://openchamber.dev/blog/claude-code-subagents-worktrees" target="_blank" rel="noopener noreferrer">Claude Code Subagents, Worktrees and Parallel Agents (Dec 2026)</a>
+        <span class="ref-source">— openchamber.dev</span>
+      </li>
+      
+      <li id="ref-5">
+        <a href="https://www.kocpc.com.tw/archives/708027" target="_blank" rel="noopener noreferrer">Grok Build 讓 AI 編程代理有自己的「虛擬 Mac」：雲端代理跑 macOS，用 Xcode 建 iPhone App - 電腦王阿達</a>
+        <span class="ref-source">— 電腦王阿達</span>
+      </li>
+      
+    </ol>
+  </div>
+  
+</main>
+
+<footer class="foot">本記事は複数の公開情報を基にAIが作成したオリジナルの日本語解説です。引用元の原文は上記リンクをご参照ください。</footer>
+</body>
+</html>
