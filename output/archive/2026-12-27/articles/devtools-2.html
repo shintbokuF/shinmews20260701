@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude Codeの12月更新でcode review・安全装置・MCP Skillsが強化 | AI・クラウド ニュースダイジェスト</title>
+<link rel="icon" href="../static/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,700;125,800&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../static/style.css">
+<script data-goatcounter="https://shinmews.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body style="--cat-light:#8A3FE0;--cat-dark:#6B2EB0;--hl:#8A3FE026">
+<header class="masthead">
+  <a class="back-link" href="../index.html">← ダイジェスト一覧へ</a>
+</header>
+
+<main class="article-container">
+  <div class="article-meta">
+    <span class="pill" style="background:#6B2EB0"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></svg>AI開発ツール</span>
+    <span class="article-date">2026-12-27</span>
+  </div>
+  <h1 class="article-title"><mark style="background:#8A3FE026">Claude Code</mark>の12月更新でcode review・安全装置・<mark style="background:#8A3FE026">MCP Skills</mark>が強化</h1>
+
+  <div class="three-block">
+    <div class="three-block-head">3行でわかる！今日のニュース</div>
+    <ul><li><mark style="background:#8A3FE026">Claude Code</mark>は12月にレビュー機能を拡張した。</li><li>自動停止の解除や<mark style="background:#8A3FE026">安全装置</mark>を強化した。</li><li><mark style="background:#8A3FE026">MCP Skills</mark>の一般提供で拡張性も広がった。</li></ul>
+  </div>
+
+  <div class="summary-pair">
+    <p class="sum-ja">Claude Codeの12月後半アップデートでは、作業を止めたアクションを1キーで解除できる安全装置、リポジトリごとのタブ表示、スタックしたブランチ全体を対象にしたコードレビュー、そしてMCPサーバー由来のSkills一般提供が目立った。開発者向けの“レビュー・保護・拡張”が同時に進んだ週だった。[1][2][3]</p>
+    <p class="sum-en">Claude Code’s late-December updates added a one-key unblock for auto-mode interruptions, repo-tabbed diffs, stacked-branch code review, and general availability for MCP server Skills, sharpening review, safety, and extensibility in one release window.[1][2][3]</p>
+  </div>
+
+  <div class="article-body"><p>Claude Codeの12月後半の更新は、単なる機能追加というより、開発フローの「止めない・壊さない・広げる」を一度に前進させた内容だった。週次の更新まとめでは、auto modeが止めた操作を1キーで解除できるようになり、`/diff` はリポジトリごとのタブ表示に対応、さらに `/code-review` は複数ブランチの積み重なった構成をまとめてレビューできるようになったとされる。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup> こうした変更は、日々の操作での待ち時間や切り替えコストを減らしつつ、レビュー対象が複雑化した現場でも使いやすくする狙いが見える。</p>
+<p>安全面でも動きがあった。公式ドキュメントの更新では、auto mode が「local work を捨てるつもりがないのに破壊的な git コマンドを止める」挙動が示されており、作業中の意図しない破壊を防ぐガードとして機能していることがうかがえる。<sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup> これはエージェント型の開発支援が広がるほど重要になる論点だ。AIに任せる範囲を広げれば広げるほど、危険な操作を止める安全装置が必要になる。Claude Codeはこの点で、速度だけでなく制御性も同時に磨いている。</p>
+<p>そして最も大きい変化の一つが、MCPサーバー由来のSkillsの扱いだ。複数の更新ソースで、Skills from MCP servers が一般提供に移行したことが確認できる。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup><sup class="cite"><a id="cite-4" href="#ref-4" style="color:#8A3FE0">[4]</a></sup><sup class="cite"><a id="cite-5" href="#ref-5" style="color:#8A3FE0">[5]</a></sup> 一部の解説では、18日ごろから Pro/Max/Ultra で既定有効、Team/Enterprise では既定無効という運用面の差も示されている。<sup class="cite"><a id="cite-4" href="#ref-4" style="color:#8A3FE0">[4]</a></sup> つまりClaude Codeは、外部MCP連携を“試す機能”から“実運用の選択肢”へ押し上げた形だ。さらに、更新一覧では background work に関する JSON 出力の改善や、管理された sandbox 値の不具合修正も見え、エージェントの内部動作と信頼性の底上げも同時進行している。<sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup></p>
+<p>今回のポイントは、Claude Codeが「賢い補助」から「現場で扱える開発エージェント」へ近づいていることだろう。コードレビューの広域化で差分確認を効率化し、auto mode の安全装置で事故を抑え、MCP Skills の一般提供で外部能力を取り込みやすくする。Cursor、GitHub Copilot、LangChain系のエージェントフレームワークと比較しても、Claude Codeはレビュー・保護・拡張の3点をバランスよく積み上げる方向を明確にしたと言えそうだ。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup><sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup></p></div>
+
+  
+  <div class="references">
+    <div class="ref-head">▼ 関連リンク / References</div>
+    <ol>
+      
+      <li id="ref-1">
+        <a href="https://aiparabellum.com/whats-new-in-claude-code-dec-14-20" target="_blank" rel="noopener noreferrer">What&#39;s New in Claude Code: December 14-20, 2026 | AI Parabellum</a>
+        <span class="ref-source">— AI Parabellum</span>
+      </li>
+      
+      <li id="ref-2">
+        <a href="https://code.claude.com/docs/en/whats-new" target="_blank" rel="noopener noreferrer">What&#39;s new - Claude Code Docs</a>
+        <span class="ref-source">— Claude Code Docs</span>
+      </li>
+      
+      <li id="ref-3">
+        <a href="https://releases.sh/anthropic/claude-code" target="_blank" rel="noopener noreferrer">Claude Code Release Notes &amp; Changelog · December 2026 — Release Notes Index</a>
+        <span class="ref-source">— Release Notes Index</span>
+      </li>
+      
+      <li id="ref-4">
+        <a href="https://metarix.io/agent-skills" target="_blank" rel="noopener noreferrer">Agent Skills Explained: Folders and MCP Servers · Metarix</a>
+        <span class="ref-source">— Metarix</span>
+      </li>
+      
+      <li id="ref-5">
+        <a href="https://bridgecode.app/en/blog/newsletter/claude-code-2-1-353-mcp-skills-generally-available-and-fixes" target="_blank" rel="noopener noreferrer">Claude Code 2.1.353: MCP skills generally available and fixes</a>
+        <span class="ref-source">— Bridgecode</span>
+      </li>
+      
+    </ol>
+  </div>
+  
+</main>
+
+<footer class="foot">本記事は複数の公開情報を基にAIが作成したオリジナルの日本語解説です。引用元の原文は上記リンクをご参照ください。</footer>
+</body>
+</html>
