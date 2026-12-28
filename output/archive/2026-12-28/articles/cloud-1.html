@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AWSクック副社長「専門知識は不要」、自動推論でAIエージェントの逸脱制御 | AI・クラウド ニュースダイジェスト</title>
+<link rel="icon" href="../static/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,700;125,800&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../static/style.css">
+<script data-goatcounter="https://shinmews.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body style="--cat-light:#3654D6;--cat-dark:#28409E;--hl:#3654D626">
+<header class="masthead">
+  <a class="back-link" href="../index.html">← ダイジェスト一覧へ</a>
+</header>
+
+<main class="article-container">
+  <div class="article-meta">
+    <span class="pill" style="background:#28409E"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18h9a4 4 0 0 0 .5-7.97A5.5 5.5 0 0 0 6 9.5 3.5 3.5 0 0 0 7 18Z"/><path d="M10 13.5h2M12 13.5v2"/></svg>クラウド</span>
+    <span class="article-date">2026-12-28</span>
+  </div>
+  <h1 class="article-title"><mark style="background:#3654D626">AWS</mark>クック副社長「専門知識は不要」、自動推論でAIエージェントの逸脱制御</h1>
+
+  <div class="three-block">
+    <div class="three-block-head">3行でわかる！今日のニュース</div>
+    <ul><li>AWSが<mark style="background:#3654D626">自動推論</mark>の制御網を発表した。</li><li><mark style="background:#3654D626">AgentCore</mark>で逸脱するツール呼び出しを抑える。</li><li>第三者<mark style="background:#3654D626">ガードレール</mark>を中央で管理できる。</li></ul>
+  </div>
+
+  <div class="summary-pair">
+    <p class="sum-ja">AWSはre:Invent 2026で、AIエージェントの行動を外側から縛る「自動推論」系のガードレールを前面に出した。プロンプトは書き換えられたり迂回されたりするが、今回の仕組みは数理的に検証したルールを外部で強制し、ツール呼び出しの逸脱を抑えるのが特徴だ。AgentCoreの政策レイヤーでは第三者のセキュリティチェックも中央管理でき、エージェントを増やすほど複雑になる統制をクラウド側で吸収しようとしている。</p>
+    <p class="sum-en">At re:Invent 2026, AWS highlighted automated-reasoning guardrails for AI agents, emphasizing externally enforced rules that are mathematically verified rather than prompt-based. The company also pushed central policy controls in Amazon Bedrock AgentCore so third-party security checks can be governed consistently across agents.</p>
+  </div>
+
+  <div class="article-body"><p>AWSはre:Invent 2026で、AIエージェント向けの「守り」をかなり明確な形にしてきた。今回の焦点は、エージェントに賢く振る舞わせることではなく、賢くなった結果として起きる逸脱をどう止めるかだ。Infotechの要約では、この仕組みは「自動推論サービス」であり、AIエージェント用の決定論的なガードレールを作成し、数学的に検証し、さらに外部から強制するとされている<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#3654D6">[1]</a></sup>。つまり、エージェント自身が書き換えられる可能性のあるプロンプト頼みではなく、外側のルールで縛る発想だ。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#3654D6">[1]</a></sup></p>
+<p>この考え方は、AWSがAgentCoreのポリシー層に第三者のセキュリティガードレールを組み込めるようにした、という流れともつながる。Instagram上の解説では、これまで会社のセキュリティ担当が使っていたプロンプトインジェクション対策や個人情報検知、有害コンテンツ検知などを、エージェントごとに個別配線し直す必要があったと整理されている<sup class="cite"><a id="cite-3" href="#ref-3" style="color:#3654D6">[3]</a></sup>。それに対し、AgentCoreの「ポリシー」で外部ガードレールを使えるようにすることで、同じチェックを中央で再利用しやすくする狙いが見える。<sup class="cite"><a id="cite-3" href="#ref-3" style="color:#3654D6">[3]</a></sup></p>
+<p>LinkedInの解説でも、AWSはre:InventでAWS Greenlightのプレビューを発表し、AIエージェントがどのツール呼び出しを実行できるかを制御するサービスだと説明されている<sup class="cite"><a id="cite-2" href="#ref-2" style="color:#3654D6">[2]</a></sup>。AWSドキュメントに基づく要約として、ビジネスルールをポリシーに変え、自動で検証する流れが示されており、エージェントの行動を“許可された範囲だけに閉じ込める”設計思想がうかがえる<sup class="cite"><a id="cite-2" href="#ref-2" style="color:#3654D6">[2]</a></sup>。Builder Centerの記事群も、マルチステップで動くエージェントはクラウドエンジニアリング上の課題であり、セキュリティ境界の内側に厳密に収める運用が必要だと位置づけている<sup class="cite"><a id="cite-5" href="#ref-5" style="color:#3654D6">[5]</a></sup>。<sup class="cite"><a id="cite-2" href="#ref-2" style="color:#3654D6">[2]</a></sup><sup class="cite"><a id="cite-5" href="#ref-5" style="color:#3654D6">[5]</a></sup></p>
+<p>さらに別ソースでは、AWSが「エージェントは実運用に進めるが、企業はその行動とコストを制御できることが条件だ」というメッセージを打ち出したと伝えている<sup class="cite"><a id="cite-6" href="#ref-6" style="color:#3654D6">[6]</a></sup>。ここで重要なのは、AIエージェントの導入を止めるのではなく、統制可能な形なら広げてよい、というAWSの戦略だろう<sup class="cite"><a id="cite-6" href="#ref-6" style="color:#3654D6">[6]</a></sup>。Superpower Dailyは、AgentCoreゲートウェイ経由で第三者のセキュリティチェックを中央で扱い、外部のセキュリティ提供側が失敗した場合には要求を拒否できる、と説明している<sup class="cite"><a id="cite-7" href="#ref-7" style="color:#3654D6">[7]</a></sup>。これは“見張り役”を各エージェントに埋め込むのではなく、外側から統括する設計であり、運用負荷の削減にもつながる。<sup class="cite"><a id="cite-7" href="#ref-7" style="color:#3654D6">[7]</a></sup></p>
+<p>要するにAWSは、AIエージェント時代の課題を「性能」より「統制」に置き直した。プロンプトではなく、検証済みルールと外部強制で逸脱を止める。エージェント単位の個別実装ではなく、AgentCoreの政策レイヤーで横断管理する。こうした方向性は、AIを本番システムへ持ち込む企業にとって、使い勝手と安全性を両立するための現実解として受け止められそうだ。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#3654D6">[1]</a></sup><sup class="cite"><a id="cite-3" href="#ref-3" style="color:#3654D6">[3]</a></sup><sup class="cite"><a id="cite-5" href="#ref-5" style="color:#3654D6">[5]</a></sup><sup class="cite"><a id="cite-7" href="#ref-7" style="color:#3654D6">[7]</a></sup></p></div>
+
+  
+  <div class="references">
+    <div class="ref-head">▼ 関連リンク / References</div>
+    <ol>
+      
+      <li id="ref-1">
+        <a href="https://www.infotech.com/software-reviews/vendor-technology-notes/data-and-agentic-ai-updates-at-aws-re-invent-2026" target="_blank" rel="noopener noreferrer">Data and Agentic AI Updates at AWS re:Invent 2026</a>
+        <span class="ref-source">— Infotech</span>
+      </li>
+      
+      <li id="ref-2">
+        <a href="https://www.linkedin.com/pulse/your-ai-agent-needs-rules-cannot-rewrite-syed-humayun-nsyvf" target="_blank" rel="noopener noreferrer">Your AI Agent Needs Rules It Cannot Rewrite</a>
+        <span class="ref-source">— LinkedIn</span>
+      </li>
+      
+      <li id="ref-3">
+        <a href="https://www.instagram.com/p/DhU9CQOuQs_" target="_blank" rel="noopener noreferrer">Kuro &amp; Shiro｜Kind AI News on Instagram</a>
+        <span class="ref-source">— Instagram</span>
+      </li>
+      
+      <li id="ref-4">
+        <a href="https://builder.aws.com/content/3Nmq8LA6chMWPGAAitxrLDQaXmg/beyond-prompt-engineering-building-trustworthy-ai-agents-with-aws-greenlight" target="_blank" rel="noopener noreferrer">Beyond Prompt Engineering: Building Trustworthy AI Agents with AWS Greenlight</a>
+        <span class="ref-source">— AWS Builder Center</span>
+      </li>
+      
+      <li id="ref-5">
+        <a href="https://builder.aws.com/content/3NpbASF3SuB1rNdbkbYdkBTwD08/navigating-the-aws-ai-agent-stack-from-frameworks-and-runtimes-to-production-governance" target="_blank" rel="noopener noreferrer">Navigating the AWS AI Agent Stack: From Frameworks and Runtimes to Production Governance</a>
+        <span class="ref-source">— AWS Builder Center</span>
+      </li>
+      
+      <li id="ref-6">
+        <a href="https://romerosystems.com/aws-reinvent-2026-greenlight-ergo" target="_blank" rel="noopener noreferrer">AWS re:Invent 2026: Greenlight Agent Guardrails, Bedrock Gateway and the Ergo Open Model – RomeroSystems</a>
+        <span class="ref-source">— RomeroSystems</span>
+      </li>
+      
+      <li id="ref-7">
+        <a href="https://superpowerdaily.com/posts/aws-s-outside-guardrails-deny-ai-agent-requests-when-security-providers-fail" target="_blank" rel="noopener noreferrer">AWS’s outside guardrails deny AI-agent requests when security providers fail</a>
+        <span class="ref-source">— Superpower Daily</span>
+      </li>
+      
+      <li id="ref-8">
+        <a href="https://dev.to/sonbyeongdae9/why-permissions-alone-arent-enough-for-ai-agent-security-deepmind-and-aws-guardrail-architectures-4lmf" target="_blank" rel="noopener noreferrer">Why Permissions Alone Aren&#39;t Enough for AI Agent Security: DeepMind and AWS Guardrail Architectures Compared</a>
+        <span class="ref-source">— DEV Community</span>
+      </li>
+      
+    </ol>
+  </div>
+  
+</main>
+
+<footer class="foot">本記事は複数の公開情報を基にAIが作成したオリジナルの日本語解説です。引用元の原文は上記リンクをご参照ください。</footer>
+</body>
+</html>

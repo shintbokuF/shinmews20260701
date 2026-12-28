@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Grok BuildのCloud Agentsが他リポジトリ取り込みとサブエージェント起動に対応 | AI・クラウド ニュースダイジェスト</title>
+<title>LangSmith CLIをcoding agent向けに再設計、マルチステップデバッグと安全な再試行を強化 | AI・クラウド ニュースダイジェスト</title>
 <link rel="icon" href="../static/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,24 +19,24 @@
 <main class="article-container">
   <div class="article-meta">
     <span class="pill" style="background:#6B2EB0"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></svg>AI開発ツール</span>
-    <span class="article-date">2026-12-27</span>
+    <span class="article-date">2026-12-28</span>
   </div>
-  <h1 class="article-title"><mark style="background:#8A3FE026">Grok Build</mark>の<mark style="background:#8A3FE026">Cloud Agents</mark>が他リポジトリ取り込みとサブエージェント起動に対応</h1>
+  <h1 class="article-title"><mark style="background:#8A3FE026">LangSmith</mark> <mark style="background:#8A3FE026">CLI</mark>をcoding agent向けに再設計、マルチステップデバッグと安全な再試行を強化</h1>
 
   <div class="three-block">
     <div class="three-block-head">3行でわかる！今日のニュース</div>
-    <ul><li><mark style="background:#8A3FE026">Cloud Agents</mark>が途中で別リポジトリを取り込めるようになった。</li><li>必要なら<mark style="background:#8A3FE026">別マシン</mark>で<mark style="background:#8A3FE026">サブエージェント</mark>も起動できる。</li><li>単一リポジトリ中心の開発が、より横断的になる。</li></ul>
+    <ul><li>LangSmith <mark style="background:#8A3FE026">CLI</mark>をcoding agents向けに再設計した。</li><li>デバッグ時のトークン使用を30〜78%削減した。</li><li><mark style="background:#8A3FE026">Managed Agents</mark>で本番運用の設計を進めやすくした。</li></ul>
   </div>
 
   <div class="summary-pair">
-    <p class="sum-ja">Grok Build（旧Cursor）のCloud Agentsが、作業途中に別リポジトリを取り込み、別マシンでサブエージェントを起動できるようになりました。単一リポジトリ前提の作業から、必要に応じて複数リポジトリをまたぐ実行へ広がる更新です。</p>
-    <p class="sum-en">Grok Build (formerly Cursor) has updated Cloud Agents so they can pull in additional repositories mid-task and spawn subagents on separate target machines, expanding from single-repo work to multi-repo, multi-machine execution.</p>
+    <p class="sum-ja">LangChainは、coding agentsの利用実態に合わせてLangSmith CLIを作り直し、デバッグ時のトークン効率を高めつつ、複数ステップの調査や再試行をしやすくした。あわせてLangSmith Managed Agentsの考え方が、個々の機能をファイルやディレクトリに分けて構成する設計や、本番運用を見据えたエージェント開発の流れを後押ししている。</p>
+    <p class="sum-en">LangChain has redesigned the LangSmith CLI around coding agents, improving token efficiency during debugging while making multi-step investigation and safer retries easier. The move aligns with LangSmith Managed Agents, which structure agent capabilities into files and directories and support production-minded agent development.</p>
   </div>
 
-  <div class="article-body"><p>Grok Build（旧Cursor）のCloud Agentsが、作業の途中で別リポジトリを取り込み、必要に応じて新しい対象マシンでサブエージェントを起動できるようになった<sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup><sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup>。公式Xでも「他のリポジトリを途中で読み込み、別マシン上でサブエージェントを開始できる」と案内されており、1つのリポジトリから始めたタスクを、そのまま関連コードベースへ広げられる設計が見えてくる<sup class="cite"><a id="cite-5" href="#ref-5" style="color:#8A3FE0">[5]</a></sup>。</p>
-<p>今回のポイントは、エージェントが“最初に指定した作業範囲”に縛られにくくなったことだ。別のリポジトリが必要になれば、その場でクローンして作業を継続するか、専用のマシン側でサブエージェントを立ち上げられるという<sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup><sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup>。こうした動きは、依存するコードが複数リポジトリに分散している実務で、手作業の切り替えを減らす方向に働く。</p>
-<p>複数ソースを突き合わせると、この機能は2026年12月23〜24日にかけて周知されており、日本語圏の解説でも同様に「途中でほかのリポジトリを取り込み、新しい対象マシンでサブエージェントを起動できる」と整理されている<sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup><sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup><sup class="cite"><a id="cite-4" href="#ref-4" style="color:#8A3FE0">[4]</a></sup><sup class="cite"><a id="cite-6" href="#ref-6" style="color:#8A3FE0">[6]</a></sup>。さらに公式案内では、別リポジトリへのアクセス方法を案内するドキュメントも示されており、単発のデモ的機能ではなく、Cloud Agentsの実運用向けの拡張として位置づけられていることがうかがえる<sup class="cite"><a id="cite-8" href="#ref-8" style="color:#8A3FE0">[8]</a></sup>。</p>
-<p>AI開発ツールの文脈では、Claude Code、Cursor、GitHub Copilot、LangChain系のエージェント基盤が、いかに広い作業文脈を扱えるかが競争軸になっている。今回のGrok Buildの更新は、クラウド上のコードエージェントが「1リポジトリ内の補助」から「複数リポジトリと複数実行環境をまたぐ作業者」に近づいていることを示すものだ<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-7" href="#ref-7" style="color:#8A3FE0">[7]</a></sup>。特に、実際の開発では関連リポジトリの参照や検証環境の分離が避けられないため、この機能追加は、エージェント活用の現実解を一段押し広げる更新といえる。</p></div>
+  <div class="article-body"><p>LangChainは、LangSmith CLIを「coding agentsが主な利用者」という前提で作り直した。背景には、コード作成や修正を行うエージェントがLangSmith CLIのトラフィックの大半を占めるようになったことがあるとされ、CLIはエージェントが必要とする操作に寄せて再設計された。<sup class="cite"><a id="cite-6" href="#ref-6" style="color:#8A3FE0">[6]</a></sup></p>
+<p>今回のポイントは、単なるUI変更ではない。デバッグ作業では、LangSmith CLIが生のAPIをそのまま叩く場合と比べて30〜78%少ないトークンで動くとされ、長いやり取りや段階的な確認を伴う作業で効率が上がる。<sup class="cite"><a id="cite-6" href="#ref-6" style="color:#8A3FE0">[6]</a></sup> これは、coding agentが一発回答ではなく、状態を追いながら複数ステップで調べ、必要に応じて安全に再試行するという使い方に向いた改善だと読める。</p>
+<p>この流れは、LangSmith Managed Agentsの設計思想ともつながる。LangChainは、マネージドエージェントの各機能をファイルやディレクトリに分けて管理できるようにしており、たとえばエージェント本体、指示文、タスク別の技能、サンドボックス、GitHub連携などを分解して構成できる。<sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup><sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup> つまり、CLIの再設計は、エージェントを「動かす道具」の改善にとどまらず、機能を分割しながら実運用に載せる開発スタイルを支える動きでもある。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-4" href="#ref-4" style="color:#8A3FE0">[4]</a></sup></p>
+<p>LangChainが公開したガイドでは、こうしたcompany coding agentはSlackやスケジュール経由で依頼を受け、実行ごとの可観測性や権限、レビューの流れが重要になると示されている。<sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup><sup class="cite"><a id="cite-5" href="#ref-5" style="color:#8A3FE0">[5]</a></sup> その文脈で見ると、LangSmith CLIの再設計は、Claude Code、Cursor、GitHub Copilotのような開発者向けagent体験の競争が進む中で、デバッグ、再試行、運用管理を一体で磨くLangChainの戦略の一部といえる。<sup class="cite"><a id="cite-4" href="#ref-4" style="color:#8A3FE0">[4]</a></sup><sup class="cite"><a id="cite-8" href="#ref-8" style="color:#8A3FE0">[8]</a></sup></p></div>
 
   
   <div class="references">
@@ -44,43 +44,43 @@
     <ol>
       
       <li id="ref-1">
-        <a href="https://theindependentai.com/news/2026-12-24/grok-build-cloud-agents-pull-extra" target="_blank" rel="noopener noreferrer">Grok Build cloud agents can pull in extra repos and spawn…</a>
-        <span class="ref-source">— The Independent AI</span>
+        <a href="https://blog.langchain.com/how-to-build-a-company-coding-agent" target="_blank" rel="noopener noreferrer">How to Build a Company Coding Agent with LangSmith</a>
+        <span class="ref-source">— blog.langchain.com</span>
       </li>
       
       <li id="ref-2">
-        <a href="https://markenote.jp/article/13108" target="_blank" rel="noopener noreferrer">Grok Buildのクラウドエージェント、作業中に別リポジトリの取り込みと別マシン起動に対応｜AB通信</a>
-        <span class="ref-source">— AB通信</span>
+        <a href="https://www.langchain.com/blog/how-to-build-a-company-coding-agent?from=bd_signal" target="_blank" rel="noopener noreferrer">How to Build a Company Coding Agent with LangSmith</a>
+        <span class="ref-source">— langchain.com</span>
       </li>
       
       <li id="ref-3">
-        <a href="https://markenote.jp/article/5973" target="_blank" rel="noopener noreferrer">Grok Build（旧Cursor）の最新アップデート・更新履歴（公式リリースノートまとめ）｜AB通信</a>
-        <span class="ref-source">— AB通信</span>
+        <a href="https://www.langchain.com/blog/how-to-build-a-company-coding-agent" target="_blank" rel="noopener noreferrer">How to Build a Company Coding Agent with LangSmith</a>
+        <span class="ref-source">— langchain.com</span>
       </li>
       
       <li id="ref-4">
-        <a href="https://xcorphub.com/en/xai/grok-build-cloud-agents-multi-repo-subagents-december-2026" target="_blank" rel="noopener noreferrer">Grok Build Cloud Agents add mid-task multi-repo access and subagents | XCorpHub</a>
-        <span class="ref-source">— XCorpHub</span>
+        <a href="https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production" target="_blank" rel="noopener noreferrer">Everything You Need to Take an Agent to Production</a>
+        <span class="ref-source">— langchain.com</span>
       </li>
       
       <li id="ref-5">
-        <a href="https://x.com/build/status/2135786803621687596" target="_blank" rel="noopener noreferrer">Grok Build on X: &#34;Cloud agents can now pull in other repos mid-task and start subagents on new target machines. Start …&#34;</a>
-        <span class="ref-source">— X / @build</span>
+        <a href="https://aiview.tw/articles/25908-how-build-company-coding-agent-langsmith" target="_blank" rel="noopener noreferrer">LangChain 發布指南：用 LangSmith Managed Agents 打造企業級程式碼代理｜AI 新視界 AI Worldview</a>
+        <span class="ref-source">— aiview.tw</span>
       </li>
       
       <li id="ref-6">
-        <a href="https://x.com/joehansen/status/2136134053006844194" target="_blank" rel="noopener noreferrer">Joe Hansen on X: &#34;xAI updated Grok Build Cloud Agents on 23 Dec to pull in other repositories mid-task and spin up sub…&#34;</a>
-        <span class="ref-source">— X / Joe Hansen</span>
+        <a href="https://mihalkevich.com/en/news?source=langchain" target="_blank" rel="noopener noreferrer">AI news from primary sources · Alexandr Mihalkevich School</a>
+        <span class="ref-source">— mihalkevich.com</span>
       </li>
       
       <li id="ref-7">
-        <a href="https://www.remio.ai/es/articles/grok-build-cloud-agents-add-cross-repo-tasks" target="_blank" rel="noopener noreferrer">Los agentes en la nube de Grok Build incorporan tareas entre repositorios | remio</a>
-        <span class="ref-source">— remio</span>
+        <a href="https://www.instagram.com/p/DhalbgpmJn0" target="_blank" rel="noopener noreferrer">CodeLadder on Instagram: &#34;🤖 Building AI Agents with LangChain? Don&#39;t miss LangSmith!&#34;</a>
+        <span class="ref-source">— instagram.com</span>
       </li>
       
       <li id="ref-8">
-        <a href="https://x.com/build/status/2135786807124218264" target="_blank" rel="noopener noreferrer">Grok Build on X: &#34;Learn more: https://docs.grok.com/build/agents-window/cloud-agent/repo-access&#34;</a>
-        <span class="ref-source">— X / @build</span>
+        <a href="https://www.harness-hub.org/projects/langchain" target="_blank" rel="noopener noreferrer">LangChain: open-source orchestration &amp; frameworks</a>
+        <span class="ref-source">— harness-hub.org</span>
       </li>
       
     </ol>
