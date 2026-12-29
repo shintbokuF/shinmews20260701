@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude Code 2.1.353でMCPサーバーのSkillsが一般提供、バックグラウンド作業の結果取得と拒否操作も強化 | AI・クラウド ニュースダイジェスト</title>
+<link rel="icon" href="../static/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,700;125,800&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../static/style.css">
+<script data-goatcounter="https://shinmews.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body style="--cat-light:#8A3FE0;--cat-dark:#6B2EB0;--hl:#8A3FE026">
+<header class="masthead">
+  <a class="back-link" href="../index.html">← ダイジェスト一覧へ</a>
+</header>
+
+<main class="article-container">
+  <div class="article-meta">
+    <span class="pill" style="background:#6B2EB0"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></svg>AI開発ツール</span>
+    <span class="article-date">2026-12-29</span>
+  </div>
+  <h1 class="article-title"><mark style="background:#8A3FE026">Claude Code</mark> <mark style="background:#8A3FE026">2.1.353</mark>でMCPサーバーのSkillsが一般提供、バックグラウンド作業の結果取得と拒否操作も強化</h1>
+
+  <div class="three-block">
+    <div class="three-block-head">3行でわかる！今日のニュース</div>
+    <ul><li>MCPサーバーの<mark style="background:#8A3FE026">Skills</mark>がGAになった。</li><li>背景実行の結果参照が見やすくなった。</li><li>拒否操作を速く実行できる。</li></ul>
+  </div>
+
+  <div class="summary-pair">
+    <p class="sum-ja">Claude Code 2.1.353で、MCPサーバー由来のSkillsが一般提供になった。あわせて、バックグラウンド作業で次のターンに入った際の結果参照や、ブロックされたサイト・コマンドの拒否操作も使いやすくなった。</p>
+    <p class="sum-en">Claude Code 2.1.353 makes MCP server-provided Skills generally available, while improving result retrieval for background-triggered turns and adding a faster deny action for blocked sites or commands.</p>
+  </div>
+
+  <div class="article-body"><p>Claude Codeの2.1.353は、開発者向けエージェントツールの中でも「MCP連携」を一段押し上げた更新だ。Patch Notesでは、この版でMCPサーバーが提供するSkillsが一般提供になり、同時に `claude -p --output-format json` ではバックグラウンド作業が別ターンを起こしたときに `earlier_results` を受け取れるようになったと整理されている<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup>。つまり、外部サーバーが手順を“道具”として渡すだけでなく、その手順をClaude Code側で安定して使える段階に入った、というのが今回の肝だ。\n\nSkillsの一般提供は、MCPでつながった情報源ごとに毎回同じ手順を手入力する手間を減らす方向に働く。別ソースでも、MCP Skillsは「一般提供」やサーバー由来のskillsとして扱われ、ローカルのskillファイルとは別物だと説明されている<sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup><sup class="cite"><a id="cite-6" href="#ref-6" style="color:#8A3FE0">[6]</a></sup>。さらに、別の更新解説では2.1.353のSkillsはProやMax、Ultraで標準有効だとされ、MCPサーバーがtoolsだけでなくskillsも供給できる点が強調されていた。要するに、MCPの接続先が単なるAPI置き場ではなく、作業手順そのものを配布する場所へ近づいたわけだ<sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup><sup class="cite"><a id="cite-6" href="#ref-6" style="color:#8A3FE0">[6]</a></sup>。\n\n実務面で地味に効くのが、バックグラウンド作業の結果取得の改善だ。`earlier_results` が入ることで、長い処理が別ターンにまたがっても、前の応答をJSONで追いやすくなる<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-7" href="#ref-7" style="color:#8A3FE0">[7]</a></sup>。エージェントが複数ターンで動くほど、途中経過と最終結果の対応づけは重要になるため、この変更は自動化やログ処理との相性がよい<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup>。\n\nもう一つの小さくて実用的な変更が、`ctrl+x d` でブロックされたサイトやコマンドを拒否できるようになった点だ<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-7" href="#ref-7" style="color:#8A3FE0">[7]</a></sup>。危険な操作を止める選択肢が、キーボードから素早く呼べることで、対話の流れを崩さずに安全性を確保しやすくなる。開発者向けCLIは、機能の派手さだけでなく、こうした“止める・戻る・追う”操作の磨き込みで使い勝手が決まる。\n\n今回の2.1.353は、Claude Codeを「MCPで拡張できるターミナルAI」から、「拡張された手順を実務で回せる道具」へ寄せた更新と見るとわかりやすい。SkillsのGAで連携の土台を固め、結果取得と拒否操作で運用の摩擦を減らした。開発者ツール競争が激しいなかでも、こうした細部の改善は、CursorやGitHub Copilot、LangChain系のワークフローを比較する際の判断材料になりそうだ<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup><sup class="cite"><a id="cite-4" href="#ref-4" style="color:#8A3FE0">[4]</a></sup>。</p></div>
+
+  
+  <div class="references">
+    <div class="ref-head">▼ 関連リンク / References</div>
+    <ol>
+      
+      <li id="ref-1">
+        <a href="https://rexranksai.beehiiv.com/p/patch-notes-10-replit-buys-cline-nerf-opencode-ditches-electron-and-cursor-is-now-grok-build" target="_blank" rel="noopener noreferrer">Patch Notes #10: Replit buys Cline (nerf), OpenCode ditches Electron, and Cursor is now Grok Build</a>
+        <span class="ref-source">— rexranksai.beehiiv.com</span>
+      </li>
+      
+      <li id="ref-2">
+        <a href="https://www.youtube.com/watch?v=I087ZuPG3lo" target="_blank" rel="noopener noreferrer">Claude Code MCP Skills: On for Pro, Team Default-On January 21, 2027</a>
+        <span class="ref-source">— YouTube</span>
+      </li>
+      
+      <li id="ref-3">
+        <a href="https://www.aiposthub.com/en/claude-code-mcp-server-skills-ga-local-remote-guide-20261223-en-en-a090e5" target="_blank" rel="noopener noreferrer">Claude Code MCP Skills GA: Versions, Accounts and Local Limits</a>
+        <span class="ref-source">— aiposthub.com</span>
+      </li>
+      
+      <li id="ref-4">
+        <a href="https://agentvera.dev/en/blog/claude-code-december-2026-updates" target="_blank" rel="noopener noreferrer">What’s new in Claude Code: December 2026 updates | AgentVera</a>
+        <span class="ref-source">— agentvera.dev</span>
+      </li>
+      
+      <li id="ref-5">
+        <a href="https://coldstew.tistory.com/196" target="_blank" rel="noopener noreferrer">Claude Code 2.1.358 vs Codex CLI 0.180 総まとめ</a>
+        <span class="ref-source">— coldstew.tistory.com</span>
+      </li>
+      
+      <li id="ref-6">
+        <a href="https://agentvera.dev/ru/blog/claude-code-december-2026-updates" target="_blank" rel="noopener noreferrer">Что нового в Claude Code: обновления декабря 2026 | AgentVera</a>
+        <span class="ref-source">— agentvera.dev</span>
+      </li>
+      
+      <li id="ref-7">
+        <a href="https://agentsroom.dev/pt/cli-changelogs/claude-code" target="_blank" rel="noopener noreferrer">Changelog do Claude Code: última versão 2.1.358 e notas de versão | AgentsRoom</a>
+        <span class="ref-source">— agentsroom.dev</span>
+      </li>
+      
+    </ol>
+  </div>
+  
+</main>
+
+<footer class="foot">本記事は複数の公開情報を基にAIが作成したオリジナルの日本語解説です。引用元の原文は上記リンクをご参照ください。</footer>
+</body>
+</html>
