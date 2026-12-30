@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AIワークロードで際立つクラウド転送料金の非対称性、2026年末は「9セントからゼロ」へ | AI・クラウド ニュースダイジェスト</title>
+<link rel="icon" href="../static/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,700;125,800&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../static/style.css">
+<script data-goatcounter="https://shinmews.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body style="--cat-light:#3654D6;--cat-dark:#28409E;--hl:#3654D626">
+<header class="masthead">
+  <a class="back-link" href="../index.html">← ダイジェスト一覧へ</a>
+</header>
+
+<main class="article-container">
+  <div class="article-meta">
+    <span class="pill" style="background:#28409E"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18h9a4 4 0 0 0 .5-7.97A5.5 5.5 0 0 0 6 9.5 3.5 3.5 0 0 0 7 18Z"/><path d="M10 13.5h2M12 13.5v2"/></svg>クラウド</span>
+    <span class="article-date">2026-12-30</span>
+  </div>
+  <h1 class="article-title"><mark style="background:#3654D626">AI</mark>ワークロードで際立つクラウド転送料金の非対称性、2026年末は「9セントからゼロ」へ</h1>
+
+  <div class="three-block">
+    <div class="three-block-head">3行でわかる！今日のニュース</div>
+    <ul><li>主要クラウドは<mark style="background:#3654D626">受信無料</mark>、送信課金を維持する。</li><li>AWSは0.09ドル前後、Azureは僅差で追随する。</li><li>AIやマルチクラウドでは出口料金が<mark style="background:#3654D626">TCO</mark>を左右する。</li></ul>
+  </div>
+
+  <div class="summary-pair">
+    <p class="sum-ja">2026年末のクラウド料金を比べると、AIワークロードで効いてくるのは計算資源だけではなく、データ転送の扱いだ。主要3社は受信を無料にしつつ、送信は従量課金を維持しており、AWSは0.09ドル/GB、Azureはその近辺、Google Cloudも同様に高止まりしている。複数の比較記事は、マルチクラウドやAIのデータ移動でこの「出口料金」がTCOを左右すると指摘している。[1][2][3][6]</p>
+    <p class="sum-en">At the end of 2026, cloud pricing for AI workloads is shaped not just by compute, but by data movement. Major providers still charge nothing for inbound transfer while keeping outbound egress paid, with AWS around $0.09/GB and Azure and Google Cloud in the same neighborhood. Several comparisons say this exit fee is now a major TCO driver for AI and multi-cloud setups.[1][2][3][6]</p>
+  </div>
+
+  <div class="article-body"><p>2026年末のクラウド料金表を眺めると、AI向けの競争軸は「どれだけ安く計算できるか」だけではない。むしろ、学習データや推論結果をどれだけ外へ出すかで、総コストの印象が大きく変わる。LLMs Blogは、主要クラウドが受信転送を無料にしている一方で、送信側には課金を残している点を「非対称性」と表現している。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#3654D6">[1]</a></sup></p>
+<p>実際、AWSとAzureの比較では、インターネット向けの転送料金は100GBの無料枠を超えるとAWSが0.09ドル/GB、Azureが0.087ドル/GBとほぼ横並びだ。CloudDeckCalcのベンチマークでも、AWS・Azure・Google Cloudをまたぐインターネット・エグレスは、50TB規模で概ね0.084〜0.086ドル/GBの帯に収まり、最初の有料帯は0.087〜0.12ドル/GBと整理されている。<sup class="cite"><a id="cite-2" href="#ref-2" style="color:#3654D6">[2]</a></sup><sup class="cite"><a id="cite-3" href="#ref-3" style="color:#3654D6">[3]</a></sup></p>
+<p>この価格帯が重要なのは、AIワークロードではデータが大きく動きやすいからだ。モデル学習のためのデータ投入、推論ログの回収、別クラウドへの退避、分析基盤への連携など、いずれも「出す量」が増えやすい。DEV Communityの解説も、マルチクラウドでは「リクエスト経路を一つのクラウドに保て」とし、出口料金を見落としやすいコストとして挙げている。<sup class="cite"><a id="cite-6" href="#ref-6" style="color:#3654D6">[6]</a></sup></p>
+<p>さらに、オブジェクトストレージの転送料を比較した記事では、各ベンダーが互換性のない料金体系を持ち、移動先や転送経路で請求の形が変わることが示されている。つまり、AI向けに大量のデータを保管・配布するほど、単純なストレージ単価よりも「どこからどこへ動かすか」が効く。<sup class="cite"><a id="cite-4" href="#ref-4" style="color:#3654D6">[4]</a></sup></p>
+<p>一方で、代替基盤を探す動きもある。AWS代替として紹介された比較では、HetznerがEUロケーションで20TBの送信分を含むなど、転送料込みの設計で差別化している。Google Cloudの比較でも、ロードバランサーやエグレス許容量のように、周辺ネットワーク費用が構成判断に直結することが見て取れる。<sup class="cite"><a id="cite-7" href="#ref-7" style="color:#3654D6">[7]</a></sup><sup class="cite"><a id="cite-8" href="#ref-8" style="color:#3654D6">[8]</a></sup></p>
+<p>結論として、2026年末のクラウド市場では、AI向け機能や価格競争が続く一方で、出口料金は依然として「最後に効く」コストだ。受信無料・送信有料という基本構造は変わっておらず、AWS、Azure、Google Cloudをまたぐ設計ほど、その差が見えにくい形で積み上がる。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#3654D6">[1]</a></sup><sup class="cite"><a id="cite-2" href="#ref-2" style="color:#3654D6">[2]</a></sup><sup class="cite"><a id="cite-3" href="#ref-3" style="color:#3654D6">[3]</a></sup><sup class="cite"><a id="cite-6" href="#ref-6" style="color:#3654D6">[6]</a></sup></p></div>
+
+  
+  <div class="references">
+    <div class="ref-head">▼ 関連リンク / References</div>
+    <ol>
+      
+      <li id="ref-1">
+        <a href="https://www.llms.blog/posts/nine-cents-a-gigabyte-then-zero-the-cloud-egress-price-list-for-ai-workloads-in-late-2026" target="_blank" rel="noopener noreferrer">Nine Cents a Gigabyte, Then Zero: The Cloud Egress Price List for AI Workloads in Late 2026 | LLMs Blog</a>
+        <span class="ref-source">— LLMs Blog</span>
+      </li>
+      
+      <li id="ref-2">
+        <a href="https://www.growthcentr.com/aws-vs-azure-b2b-saas" target="_blank" rel="noopener noreferrer">AWS vs Azure for B2B SaaS in 2026: Pricing, AI and Verdict</a>
+        <span class="ref-source">— GrowthCentr</span>
+      </li>
+      
+      <li id="ref-3">
+        <a href="https://clouddeckcalc.com/benchmarks/cloud-tco" target="_blank" rel="noopener noreferrer">Egress, Commitments &amp; Storage Benchmarks | CloudDeckCalc</a>
+        <span class="ref-source">— CloudDeckCalc</span>
+      </li>
+      
+      <li id="ref-4">
+        <a href="https://backupstorageprices.com/object-storage-egress-fees" target="_blank" rel="noopener noreferrer">Object storage egress fees by provider</a>
+        <span class="ref-source">— backupstorageprices.com</span>
+      </li>
+      
+      <li id="ref-5">
+        <a href="https://getdeploying.com/aws-vs-leaseweb" target="_blank" rel="noopener noreferrer">AWS vs Leaseweb: Pricing &amp; Pros (2026)</a>
+        <span class="ref-source">— GetDeploying</span>
+      </li>
+      
+      <li id="ref-6">
+        <a href="https://dev.to/vitaly_bykov_dd10957baace/running-aws-gcp-and-azure-together-46lc" target="_blank" rel="noopener noreferrer">Running AWS, GCP and Azure Together - DEV Community</a>
+        <span class="ref-source">— DEV Community</span>
+      </li>
+      
+      <li id="ref-7">
+        <a href="https://weshallneversurrender.com/aws-alternative-2026-pricing" target="_blank" rel="noopener noreferrer">AWS Alternative in 2026: Hetzner, DigitalOcean, Render or R2 — Priced by Workload | Decided Daily — AI &amp; Tech Hot Topics</a>
+        <span class="ref-source">— Decided Daily</span>
+      </li>
+      
+      <li id="ref-8">
+        <a href="https://getdeploying.com/google-cloud-vs-sevalla" target="_blank" rel="noopener noreferrer">Google Cloud vs Sevalla: Pricing &amp; Pros (2026)</a>
+        <span class="ref-source">— GetDeploying</span>
+      </li>
+      
+    </ol>
+  </div>
+  
+</main>
+
+<footer class="foot">本記事は複数の公開情報を基にAIが作成したオリジナルの日本語解説です。引用元の原文は上記リンクをご参照ください。</footer>
+</body>
+</html>

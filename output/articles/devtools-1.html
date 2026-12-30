@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Claude Code 2.1.353でMCPサーバーのSkillsが一般提供、バックグラウンド作業の結果取得と拒否操作も強化 | AI・クラウド ニュースダイジェスト</title>
+<title>GitHub Copilot for JetBrainsにCron自動化と双方向リモートセッションが追加 | AI・クラウド ニュースダイジェスト</title>
 <link rel="icon" href="../static/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,21 +19,25 @@
 <main class="article-container">
   <div class="article-meta">
     <span class="pill" style="background:#6B2EB0"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></svg>AI開発ツール</span>
-    <span class="article-date">2026-12-29</span>
+    <span class="article-date">2026-12-30</span>
   </div>
-  <h1 class="article-title"><mark style="background:#8A3FE026">Claude Code</mark> <mark style="background:#8A3FE026">2.1.353</mark>でMCPサーバーのSkillsが一般提供、バックグラウンド作業の結果取得と拒否操作も強化</h1>
+  <h1 class="article-title">GitHub <mark style="background:#8A3FE026">Copilot</mark> for <mark style="background:#8A3FE026">JetBrains</mark>に<mark style="background:#8A3FE026">Cron</mark>自動化と双方向リモートセッションが追加</h1>
 
   <div class="three-block">
     <div class="three-block-head">3行でわかる！今日のニュース</div>
-    <ul><li>MCPサーバーの<mark style="background:#8A3FE026">Skills</mark>がGAになった。</li><li>背景実行の結果参照が見やすくなった。</li><li>拒否操作を速く実行できる。</li></ul>
+    <ul><li>Copilot for JetBrainsに<mark style="background:#8A3FE026">Cron</mark>自動化が入った。</li><li><mark style="background:#8A3FE026">MCP</mark>入力待ちと双方向<mark style="background:#8A3FE026">リモート</mark>も広がった。</li><li>開発者エージェントの運用幅が一段増した。</li></ul>
   </div>
 
   <div class="summary-pair">
-    <p class="sum-ja">Claude Code 2.1.353で、MCPサーバー由来のSkillsが一般提供になった。あわせて、バックグラウンド作業で次のターンに入った際の結果参照や、ブロックされたサイト・コマンドの拒否操作も使いやすくなった。</p>
-    <p class="sum-en">Claude Code 2.1.353 makes MCP server-provided Skills generally available, while improving result retrieval for background-triggered turns and adding a faster deny action for blocked sites or commands.</p>
+    <p class="sum-ja">GitHub CopilotのJetBrains向け更新で、定期実行できるCronトリガー、MCPの対話入力、双方向のリモートセッション開始などが加わった。開発エージェントを「待ち受け型」から「予定実行型」へ広げる動きで、Claude CodeやCursor、LangChain系の自動化ワークフローにも影響しそうだ。</p>
+    <p class="sum-en">GitHub Copilot for JetBrains now adds cron-triggered automations, MCP elicitation, and bidirectional remote session starts, pushing developer agents toward scheduled, interactive workflows.</p>
   </div>
 
-  <div class="article-body"><p>Claude Codeの2.1.353は、開発者向けエージェントツールの中でも「MCP連携」を一段押し上げた更新だ。Patch Notesでは、この版でMCPサーバーが提供するSkillsが一般提供になり、同時に `claude -p --output-format json` ではバックグラウンド作業が別ターンを起こしたときに `earlier_results` を受け取れるようになったと整理されている<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup>。つまり、外部サーバーが手順を“道具”として渡すだけでなく、その手順をClaude Code側で安定して使える段階に入った、というのが今回の肝だ。\n\nSkillsの一般提供は、MCPでつながった情報源ごとに毎回同じ手順を手入力する手間を減らす方向に働く。別ソースでも、MCP Skillsは「一般提供」やサーバー由来のskillsとして扱われ、ローカルのskillファイルとは別物だと説明されている<sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup><sup class="cite"><a id="cite-6" href="#ref-6" style="color:#8A3FE0">[6]</a></sup>。さらに、別の更新解説では2.1.353のSkillsはProやMax、Ultraで標準有効だとされ、MCPサーバーがtoolsだけでなくskillsも供給できる点が強調されていた。要するに、MCPの接続先が単なるAPI置き場ではなく、作業手順そのものを配布する場所へ近づいたわけだ<sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup><sup class="cite"><a id="cite-6" href="#ref-6" style="color:#8A3FE0">[6]</a></sup>。\n\n実務面で地味に効くのが、バックグラウンド作業の結果取得の改善だ。`earlier_results` が入ることで、長い処理が別ターンにまたがっても、前の応答をJSONで追いやすくなる<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-7" href="#ref-7" style="color:#8A3FE0">[7]</a></sup>。エージェントが複数ターンで動くほど、途中経過と最終結果の対応づけは重要になるため、この変更は自動化やログ処理との相性がよい<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup>。\n\nもう一つの小さくて実用的な変更が、`ctrl+x d` でブロックされたサイトやコマンドを拒否できるようになった点だ<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-7" href="#ref-7" style="color:#8A3FE0">[7]</a></sup>。危険な操作を止める選択肢が、キーボードから素早く呼べることで、対話の流れを崩さずに安全性を確保しやすくなる。開発者向けCLIは、機能の派手さだけでなく、こうした“止める・戻る・追う”操作の磨き込みで使い勝手が決まる。\n\n今回の2.1.353は、Claude Codeを「MCPで拡張できるターミナルAI」から、「拡張された手順を実務で回せる道具」へ寄せた更新と見るとわかりやすい。SkillsのGAで連携の土台を固め、結果取得と拒否操作で運用の摩擦を減らした。開発者ツール競争が激しいなかでも、こうした細部の改善は、CursorやGitHub Copilot、LangChain系のワークフローを比較する際の判断材料になりそうだ<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup><sup class="cite"><a id="cite-4" href="#ref-4" style="color:#8A3FE0">[4]</a></sup>。</p></div>
+  <div class="article-body"><p>GitHub Copilot for JetBrainsの2026年12月24日更新は、単なるIDE補助の強化ではなく、開発者向けエージェントの運用モデルを少し押し広げる内容だった。複数の報道・まとめでは、Cronベースの自動化スケジューリング、実行中ジョブの停止、MCPサーバーからの入力要求への対応、そしてインラインチャットからのハンドオフが確認できる <sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup><sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup>。GitHub Changelogの告知でも、インラインチャットの引き継ぎや自動化のスケジューリング拡張が示されている <sup class="cite"><a id="cite-8" href="#ref-8" style="color:#8A3FE0">[8]</a></sup>。</p>
+<p>注目点の1つは、Cronトリガーがプレビューとして入ったことだ。これにより、ユーザーがその場で指示するだけでなく、定期的に走る“待機中のコード作業”をCopilotに持たせやすくなる <sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup><sup class="cite"><a id="cite-4" href="#ref-4" style="color:#8A3FE0">[4]</a></sup><sup class="cite"><a id="cite-6" href="#ref-6" style="color:#8A3FE0">[6]</a></sup>。たとえば、日次の軽い保守、定期チェック、繰り返し発生するリポジトリ作業の下ごしらえなど、エージェントに向く反復タスクをIDE内で回しやすくなる。Medium系の整理でも、Cronトリガーに加え、アクティブな実行を止められる点が要約されている <sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup>。</p>
+<p>もう1つの実務的な変化が、MCP elicitation supportだ。要するに、処理の途中でサーバー側がユーザーに入力を求められるようになった、ということだ <sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup><sup class="cite"><a id="cite-4" href="#ref-4" style="color:#8A3FE0">[4]</a></sup><sup class="cite"><a id="cite-6" href="#ref-6" style="color:#8A3FE0">[6]</a></sup>。完全自律で走り切るのではなく、必要なところだけ人に確認を返す設計は、AI開発ツールでいま重視される「途中参加型」の操作感に近い。GitHub側の更新説明でも、チャットフォームやブラウザリンク経由で入力を受けられる流れが示されており、エージェントの暴走を避けながら作業を進める方向性が読み取れる <sup class="cite"><a id="cite-6" href="#ref-6" style="color:#8A3FE0">[6]</a></sup><sup class="cite"><a id="cite-8" href="#ref-8" style="color:#8A3FE0">[8]</a></sup>。</p>
+<p>さらに、双方向リモートセッションの開始が入った点も見逃せない。報道では、接続のどちら側からでもリモートセッションを始められる、あるいは“remote session starts from either side of a connection”と整理されている <sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup><sup class="cite"><a id="cite-4" href="#ref-4" style="color:#8A3FE0">[4]</a></sup>。これは、ローカルIDEとリモート環境の境目を薄くし、共同作業や外部環境へのハンドオフを自然にする機能といえる。Copilotが単独の補助AIではなく、リモート実行やセッション管理まで含む作業基盤へ近づいていることを示す。</p>
+<p>こうした流れは、Claude Code、Cursor、LangChain系の開発者ツールにも共通する潮流と重なる。つまり、AIは「質問に答える」段階から、「定期実行する」「途中で確認を挟む」「別セッションへ受け渡す」段階へ進んでいる。今回のCopilot for JetBrains更新は、その移行をJetBrainsユーザー向けに具体化したものだといえる <sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup><sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup><sup class="cite"><a id="cite-4" href="#ref-4" style="color:#8A3FE0">[4]</a></sup>。開発現場では、単発の生成精度だけでなく、運用時の止めやすさ、確認の入れ方、外部接続とのつなぎ方が、ツール選定の重要条件になっていきそうだ。</p></div>
 
   
   <div class="references">
@@ -41,38 +45,43 @@
     <ol>
       
       <li id="ref-1">
-        <a href="https://rexranksai.beehiiv.com/p/patch-notes-10-replit-buys-cline-nerf-opencode-ditches-electron-and-cursor-is-now-grok-build" target="_blank" rel="noopener noreferrer">Patch Notes #10: Replit buys Cline (nerf), OpenCode ditches Electron, and Cursor is now Grok Build</a>
-        <span class="ref-source">— rexranksai.beehiiv.com</span>
+        <a href="https://vinish.dev/github-copilot-jetbrains-cron-automations-mcp-elicitation" target="_blank" rel="noopener noreferrer">GitHub Copilot for JetBrains Adds Cron Automations and MCP Elicitation Support • Vinish.Dev</a>
+        <span class="ref-source">— Vinish.Dev</span>
       </li>
       
       <li id="ref-2">
-        <a href="https://www.youtube.com/watch?v=I087ZuPG3lo" target="_blank" rel="noopener noreferrer">Claude Code MCP Skills: On for Pro, Team Default-On January 21, 2027</a>
-        <span class="ref-source">— YouTube</span>
+        <a href="https://appdevelopermagazine.com/copilot-for-jetbrains-update" target="_blank" rel="noopener noreferrer">Copilot for JetBrains Update | App Developer Magazine</a>
+        <span class="ref-source">— App Developer Magazine</span>
       </li>
       
       <li id="ref-3">
-        <a href="https://www.aiposthub.com/en/claude-code-mcp-server-skills-ga-local-remote-guide-20261223-en-en-a090e5" target="_blank" rel="noopener noreferrer">Claude Code MCP Skills GA: Versions, Accounts and Local Limits</a>
-        <span class="ref-source">— aiposthub.com</span>
+        <a href="https://medium.com/ai-workflows-from-japan/copilot-for-jetbrains-cron-automations-schedule-a-coding-agent-and-check-the-remote-session-1a6dd54faa5b" target="_blank" rel="noopener noreferrer">Copilot for JetBrains Cron Automations: Schedule a Coding Agent, and Check the Remote-Session Default</a>
+        <span class="ref-source">— Medium</span>
       </li>
       
       <li id="ref-4">
-        <a href="https://agentvera.dev/en/blog/claude-code-december-2026-updates" target="_blank" rel="noopener noreferrer">What’s new in Claude Code: December 2026 updates | AgentVera</a>
-        <span class="ref-source">— agentvera.dev</span>
+        <a href="https://aicoder.com/news/news-20261225-github-copilot-jetbrains-cron-automations-mcp-elicitation" target="_blank" rel="noopener noreferrer">GitHub Copilot for JetBrains Adds Cron-Triggered Automations, Bidirectional Remote Sessions, MCP Elicitation, and Assisted Approvals GA — AICoder</a>
+        <span class="ref-source">— AICoder</span>
       </li>
       
       <li id="ref-5">
-        <a href="https://coldstew.tistory.com/196" target="_blank" rel="noopener noreferrer">Claude Code 2.1.358 vs Codex CLI 0.180 総まとめ</a>
-        <span class="ref-source">— coldstew.tistory.com</span>
+        <a href="https://agent-rank.onesolo.app/blog/github-copilot-review-jetbrains-automations-cron-agentrank" target="_blank" rel="noopener noreferrer">Copilot for JetBrains Adds Cron Automations. AgentRank Still Places GitHub Copilot at 90 | AgentRank</a>
+        <span class="ref-source">— AgentRank</span>
       </li>
       
       <li id="ref-6">
-        <a href="https://agentvera.dev/ru/blog/claude-code-december-2026-updates" target="_blank" rel="noopener noreferrer">Что нового в Claude Code: обновления декабря 2026 | AgentVera</a>
-        <span class="ref-source">— agentvera.dev</span>
+        <a href="https://www.purist.online/pages/news/copilot-for-jetbrains-adds-cron-automations-mcp-forms" target="_blank" rel="noopener noreferrer">Copilot for JetBrains adds cron automations, MCP forms</a>
+        <span class="ref-source">— Purist Online</span>
       </li>
       
       <li id="ref-7">
-        <a href="https://agentsroom.dev/pt/cli-changelogs/claude-code" target="_blank" rel="noopener noreferrer">Changelog do Claude Code: última versão 2.1.358 e notas de versão | AgentsRoom</a>
-        <span class="ref-source">— agentsroom.dev</span>
+        <a href="https://aicode-nexus.github.io/website/blog/daily-brief-2026-12-27" target="_blank" rel="noopener noreferrer">AI Coding Daily Brief | 2026-12-27 | MCP、安全与Copilot的最新工程信号 | AICode-Nexus</a>
+        <span class="ref-source">— AICode-Nexus</span>
+      </li>
+      
+      <li id="ref-8">
+        <a href="https://x.com/GHchangelog/status/2136186428954419257" target="_blank" rel="noopener noreferrer">GitHub Changelog on X: &#34;Copilot for JetBrains now supports inline chat handoff, cron scheduling for automations, and startin…&#34;</a>
+        <span class="ref-source">— GitHub Changelog on X</span>
       </li>
       
     </ol>

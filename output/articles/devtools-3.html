@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude Codeの最新更新でMEMORY.mdの扱いを変更、メモリ管理の“読み方”に警告と上限 | AI・クラウド ニュースダイジェスト</title>
+<link rel="icon" href="../static/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,700;125,800&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../static/style.css">
+<script data-goatcounter="https://shinmews.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body style="--cat-light:#8A3FE0;--cat-dark:#6B2EB0;--hl:#8A3FE026">
+<header class="masthead">
+  <a class="back-link" href="../index.html">← ダイジェスト一覧へ</a>
+</header>
+
+<main class="article-container">
+  <div class="article-meta">
+    <span class="pill" style="background:#6B2EB0"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></svg>AI開発ツール</span>
+    <span class="article-date">2026-12-30</span>
+  </div>
+  <h1 class="article-title"><mark style="background:#8A3FE026">Claude Code</mark>の最新更新で<mark style="background:#8A3FE026">MEMORY.md</mark>の扱いを変更、メモリ管理の“読み方”に警告と上限</h1>
+
+  <div class="three-block">
+    <div class="three-block-head">3行でわかる！今日のニュース</div>
+    <ul><li><mark style="background:#8A3FE026">Claude Code</mark>はMEMORY.mdの扱いを緩めた。</li><li>読み込みは<mark style="background:#8A3FE026">200行</mark>か<mark style="background:#8A3FE026">25KB</mark>で頭打ちになる。</li><li>AI開発者はメモリ設計を見直す必要がある。</li></ul>
+  </div>
+
+  <div class="summary-pair">
+    <p class="sum-ja">AnthropicのClaude Codeでは、12月中旬以降の更新でMEMORY.mdの扱いが見直され、従来より「厳格な指示」としては読まれなくなったうえ、読み込み対象にも200行または25KBの上限が意識されるようになりました。開発者がAIコーディングエージェントを使う際は、メモリに何を書き、どこまで読ませるかを前提から設計し直す必要があります。</p>
+    <p class="sum-en">Anthropic’s Claude Code changed how it handles MEMORY.md in recent updates: it is no longer treated as strict instructions, and a 200-line or 25KB loading cap is now part of the workflow. Developers building with AI coding agents should rethink how they structure memory files and rely on them.</p>
+  </div>
+
+  <div class="article-body"><p>AnthropicのClaude Codeで、メモリ管理の前提が静かに変わっています。12月15日以降の変更を追ったまとめでは、MEMORY.mdがもはや「厳格な指示」として扱われないことが明記されており、開発者向けのコーディングエージェント運用に影響する論点として整理されています<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup>。これまでのように「書いておけば必ず従う」前提ではなくなった、というのがまず大きなポイントです。</p>
+<p>さらに実際の運用面では、MEMORY.mdの読み込みに上限があることが複数の観測で確認されています。外部の実測記事では、Claude Codeは起動時にMEMORY.mdの先頭200行または25KBまでを読み込み、それを超えると後半が最初から読まれないケースが報告されています<sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup><sup class="cite"><a id="cite-4" href="#ref-4" style="color:#8A3FE0">[4]</a></sup><sup class="cite"><a id="cite-6" href="#ref-6" style="color:#8A3FE0">[6]</a></sup>。日本語の検証でも、後ろ側に追記されたメモがセッション開始時に読み落とされる例が示されており、単なる理論上の制約ではなく、日常的な開発体験に直結する問題だと分かります<sup class="cite"><a id="cite-4" href="#ref-4" style="color:#8A3FE0">[4]</a></sup>。</p>
+<p>更新の流れとしては、12月21日公開のv2.1.354で起動時警告が追加され、/status表示でもMEMORY.mdのサイズに触れるようになったとされています<sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup><sup class="cite"><a id="cite-7" href="#ref-7" style="color:#8A3FE0">[7]</a></sup>。つまり、上限を超えたからといって自動メモリへの書き込み自体が止まるわけではなく、保存されたように見えても次回起動時には読み込まれない、というズレが起きうる点が重要です<sup class="cite"><a id="cite-2" href="#ref-2" style="color:#8A3FE0">[2]</a></sup>。このため、メモリファイルは「長く足し続けるログ」ではなく、「短く保つ目次」として運用する設計が求められます<sup class="cite"><a id="cite-3" href="#ref-3" style="color:#8A3FE0">[3]</a></sup><sup class="cite"><a id="cite-6" href="#ref-6" style="color:#8A3FE0">[6]</a></sup>。</p>
+<p>この変更は、Claude Codeだけの話にとどまりません。AI開発ツール全般で、エージェントに渡すコンテキストをどこまで信用し、どの層を厳密なルールとして扱うかは、CursorやGitHub Copilot、LangChain系の実装でも共通の設計論になっています。今回のClaude Codeの見直しは、メモリや指示文を「たくさん書くほど安心」という発想から、「短く、構造化し、前提を明示する」方向へ開発現場を押し戻す出来事と言えます<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#8A3FE0">[1]</a></sup>。</p></div>
+
+  
+  <div class="references">
+    <div class="ref-head">▼ 関連リンク / References</div>
+    <ol>
+      
+      <li id="ref-1">
+        <a href="https://www.linkedin.com/posts/ayushkumar912_claude-code-changelog-claude-code-docs-activity-7541852955897962496-fubA" target="_blank" rel="noopener noreferrer">Claude Code changelog - Claude Code Docs | Ayush Kumar ❄️</a>
+        <span class="ref-source">— LinkedIn</span>
+      </li>
+      
+      <li id="ref-2">
+        <a href="https://www.instagram.com/reel/DhXziOAiMYu" target="_blank" rel="noopener noreferrer">Lareb Zafar | AI that ships on Instagram: &#34;Claude Code drops everything past line 200 or 25KB of MEMORY.md at session start. Auto memory writes…&#34;</a>
+        <span class="ref-source">— Instagram</span>
+      </li>
+      
+      <li id="ref-3">
+        <a href="https://www.claude-code-lab.com/blog/claude-code-memory-md-limit" target="_blank" rel="noopener noreferrer">Claude Codeのメモリ機能の上限は？MEMORY.mdが200行を超えると忘れるルールをモデル別に実測 | Claude Code研究所</a>
+        <span class="ref-source">— Claude Code研究所</span>
+      </li>
+      
+      <li id="ref-4">
+        <a href="https://note.com/s_kashiwakura/n/nb4a903f4c444" target="_blank" rel="noopener noreferrer">MEMORY.md の上限は200行か25KB、Claude Code で95行あふれた｜シンタロウ｜非エンジニアのAI実測</a>
+        <span class="ref-source">— note.com</span>
+      </li>
+      
+      <li id="ref-5">
+        <a href="https://synon.co.jp/article/news/2026-12-24-claude-code-daily" target="_blank" rel="noopener noreferrer">Code 2.1.357は修正のみ、自動メモリーの読み込み上限、デザイナーの使い分け｜Claude Code・Desktopデイリー｜シンオン株式会社</a>
+        <span class="ref-source">— シンオン株式会社</span>
+      </li>
+      
+      <li id="ref-6">
+        <a href="https://www.carlosaragon.online/blog/claude-code-memory-md-200-line-limit" target="_blank" rel="noopener noreferrer">Claude Code MEMORY.md Limit: What Gets Cut at 200 Lines</a>
+        <span class="ref-source">— Carlos Aragon Blog</span>
+      </li>
+      
+      <li id="ref-7">
+        <a href="https://dev.to/raxxostudios/claude-code-21354-adds-sandbox-prompts-and-a-memory-size-limit-50j1" target="_blank" rel="noopener noreferrer">Claude Code 2.1.354 Adds Sandbox Prompts and a Memory Size Limit - DEV Community</a>
+        <span class="ref-source">— DEV Community</span>
+      </li>
+      
+    </ol>
+  </div>
+  
+</main>
+
+<footer class="foot">本記事は複数の公開情報を基にAIが作成したオリジナルの日本語解説です。引用元の原文は上記リンクをご参照ください。</footer>
+</body>
+</html>
