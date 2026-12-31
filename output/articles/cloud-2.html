@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AIワークロードで際立つクラウド転送料金の非対称性、2026年末は「9セントからゼロ」へ | AI・クラウド ニュースダイジェスト</title>
+<title>AWS・Azure・GCP、2027年に学ぶならどれ？ AI時代の選び方を整理 | AI・クラウド ニュースダイジェスト</title>
 <link rel="icon" href="../static/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,26 +19,25 @@
 <main class="article-container">
   <div class="article-meta">
     <span class="pill" style="background:#28409E"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18h9a4 4 0 0 0 .5-7.97A5.5 5.5 0 0 0 6 9.5 3.5 3.5 0 0 0 7 18Z"/><path d="M10 13.5h2M12 13.5v2"/></svg>クラウド</span>
-    <span class="article-date">2026-12-30</span>
+    <span class="article-date">2026-12-31</span>
   </div>
-  <h1 class="article-title"><mark style="background:#3654D626">AI</mark>ワークロードで際立つクラウド転送料金の非対称性、2026年末は「9セントからゼロ」へ</h1>
+  <h1 class="article-title"><mark style="background:#3654D626">AWS</mark>・<mark style="background:#3654D626">Azure</mark>・<mark style="background:#3654D626">GCP</mark>、2027年に学ぶならどれ？ AI時代の選び方を整理</h1>
 
   <div class="three-block">
     <div class="three-block-head">3行でわかる！今日のニュース</div>
-    <ul><li>主要クラウドは<mark style="background:#3654D626">受信無料</mark>、送信課金を維持する。</li><li>AWSは0.09ドル前後、Azureは僅差で追随する。</li><li>AIやマルチクラウドでは出口料金が<mark style="background:#3654D626">TCO</mark>を左右する。</li></ul>
+    <ul><li><mark style="background:#3654D626">AWS</mark>は人材の厚みで学びやすい。</li><li><mark style="background:#3654D626">Azure</mark>は既存のMicrosoft資産と相性がよい。</li><li>GCPは<mark style="background:#3654D626">Gemini</mark>とデータ分析で強みを出す。</li></ul>
   </div>
 
   <div class="summary-pair">
-    <p class="sum-ja">2026年末のクラウド料金を比べると、AIワークロードで効いてくるのは計算資源だけではなく、データ転送の扱いだ。主要3社は受信を無料にしつつ、送信は従量課金を維持しており、AWSは0.09ドル/GB、Azureはその近辺、Google Cloudも同様に高止まりしている。複数の比較記事は、マルチクラウドやAIのデータ移動でこの「出口料金」がTCOを左右すると指摘している。[1][2][3][6]</p>
-    <p class="sum-en">At the end of 2026, cloud pricing for AI workloads is shaped not just by compute, but by data movement. Major providers still charge nothing for inbound transfer while keeping outbound egress paid, with AWS around $0.09/GB and Azure and Google Cloud in the same neighborhood. Several comparisons say this exit fee is now a major TCO driver for AI and multi-cloud setups.[1][2][3][6]</p>
+    <p class="sum-ja">2026年末時点の断片的な報道をつなぐと、2027年のクラウド選びは「どれが最強か」ではなく「何を動かすか」で決まる。AWSは人材と基盤の厚み、AzureはMicrosoft資産との親和性、GCPはGeminiやデータ分析での存在感が軸になりつつ、AI需要と専用チップの価格競争が判断材料を増やしている。</p>
+    <p class="sum-en">Based only on the provided search snippets, the 2027 cloud choice looks less like a winner-takes-all race and more like a workload decision: AWS for talent and breadth, Azure for Microsoft-heavy shops, and GCP for Gemini-centric or data-intensive applications. AI demand, chip pricing, and exam updates are reshaping the learning calculus.</p>
   </div>
 
-  <div class="article-body"><p>2026年末のクラウド料金表を眺めると、AI向けの競争軸は「どれだけ安く計算できるか」だけではない。むしろ、学習データや推論結果をどれだけ外へ出すかで、総コストの印象が大きく変わる。LLMs Blogは、主要クラウドが受信転送を無料にしている一方で、送信側には課金を残している点を「非対称性」と表現している。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#3654D6">[1]</a></sup></p>
-<p>実際、AWSとAzureの比較では、インターネット向けの転送料金は100GBの無料枠を超えるとAWSが0.09ドル/GB、Azureが0.087ドル/GBとほぼ横並びだ。CloudDeckCalcのベンチマークでも、AWS・Azure・Google Cloudをまたぐインターネット・エグレスは、50TB規模で概ね0.084〜0.086ドル/GBの帯に収まり、最初の有料帯は0.087〜0.12ドル/GBと整理されている。<sup class="cite"><a id="cite-2" href="#ref-2" style="color:#3654D6">[2]</a></sup><sup class="cite"><a id="cite-3" href="#ref-3" style="color:#3654D6">[3]</a></sup></p>
-<p>この価格帯が重要なのは、AIワークロードではデータが大きく動きやすいからだ。モデル学習のためのデータ投入、推論ログの回収、別クラウドへの退避、分析基盤への連携など、いずれも「出す量」が増えやすい。DEV Communityの解説も、マルチクラウドでは「リクエスト経路を一つのクラウドに保て」とし、出口料金を見落としやすいコストとして挙げている。<sup class="cite"><a id="cite-6" href="#ref-6" style="color:#3654D6">[6]</a></sup></p>
-<p>さらに、オブジェクトストレージの転送料を比較した記事では、各ベンダーが互換性のない料金体系を持ち、移動先や転送経路で請求の形が変わることが示されている。つまり、AI向けに大量のデータを保管・配布するほど、単純なストレージ単価よりも「どこからどこへ動かすか」が効く。<sup class="cite"><a id="cite-4" href="#ref-4" style="color:#3654D6">[4]</a></sup></p>
-<p>一方で、代替基盤を探す動きもある。AWS代替として紹介された比較では、HetznerがEUロケーションで20TBの送信分を含むなど、転送料込みの設計で差別化している。Google Cloudの比較でも、ロードバランサーやエグレス許容量のように、周辺ネットワーク費用が構成判断に直結することが見て取れる。<sup class="cite"><a id="cite-7" href="#ref-7" style="color:#3654D6">[7]</a></sup><sup class="cite"><a id="cite-8" href="#ref-8" style="color:#3654D6">[8]</a></sup></p>
-<p>結論として、2026年末のクラウド市場では、AI向け機能や価格競争が続く一方で、出口料金は依然として「最後に効く」コストだ。受信無料・送信有料という基本構造は変わっておらず、AWS、Azure、Google Cloudをまたぐ設計ほど、その差が見えにくい形で積み上がる。<sup class="cite"><a id="cite-1" href="#ref-1" style="color:#3654D6">[1]</a></sup><sup class="cite"><a id="cite-2" href="#ref-2" style="color:#3654D6">[2]</a></sup><sup class="cite"><a id="cite-3" href="#ref-3" style="color:#3654D6">[3]</a></sup><sup class="cite"><a id="cite-6" href="#ref-6" style="color:#3654D6">[6]</a></sup></p></div>
+  <div class="article-body"><p>2027年に「どのクラウドを学ぶべきか」を考えるとき、まず押さえたいのは、勝者を一つ選ぶ発想がだんだん通用しにくくなっていることだ。検索結果の範囲でも、選び方は「いま自分が何を動かしているか」に寄っており、AWSは人材の多さ、AzureはMicrosoftライセンスや既存資産との相性、GCPはGeminiや重いデータ分析向けという整理が最も実用的だと読める <sup class="cite"><a id="cite-1" href="#ref-1" style="color:#3654D6">[1]</a></sup><sup class="cite"><a id="cite-4" href="#ref-4" style="color:#3654D6">[4]</a></sup>。</p>
+<p>市場面では、AWSが依然として最大手で、Azureがそれを追い、Google Cloudが差を縮めているという構図が見える。ある記事では、クラウド支出が2026年7〜9月期に約1680億ドル規模へ達し、AIが新規需要の大きな部分を押し上げているとされる。また別の抜粋では、Google Cloudの売上が急伸し、Microsoft Azureとの差を詰めていると紹介されている <sup class="cite"><a id="cite-6" href="#ref-6" style="color:#3654D6">[6]</a></sup><sup class="cite"><a id="cite-7" href="#ref-7" style="color:#3654D6">[7]</a></sup>。つまり2027年のクラウド学習は、単なるシェア順位の暗記ではなく、AI需要でどの領域が伸びるかを見ながら考えるのが筋になっている。</p>
+<p>AI機能の文脈では、AWSとMicrosoftが2026年に試験体系をAI寄りに刷新し、Googleも試験と更新ルールを見直したという点が重要だ <sup class="cite"><a id="cite-6" href="#ref-6" style="color:#3654D6">[6]</a></sup>。これはベンダー各社が、従来のインフラ運用だけでなく、生成AIやデータ活用を前提に人材育成を組み替えているサインと読める。学習者にとっては、どのクラウドを選んでも、今後はAI関連の設計・運用・コスト理解が避けられない。</p>
+<p>価格面では、非NVIDIA系AIチップの比較が示すように、TrainiumやTPUのような専用アクセラレータがコスト判断の主戦場になっている <sup class="cite"><a id="cite-2" href="#ref-2" style="color:#3654D6">[2]</a></sup>。抜粋ではAWS側の価格が複数の公式ソースにまたがっていることが示されており、クラウド選定が「汎用GPUを借りる」時代から「どの専用チップを、どの料金体系で使うか」を比べる時代に移っていることがわかる。AIワークロードの採算は、単にモデル性能だけでなく、チップの単価と使い方で大きく変わる。</p>
+<p>総合すると、2027年に学ぶクラウドは、初学者ならAWSが最も無難だが、職場がMicrosoft中心ならAzure、生成AIや大規模データ処理を深掘りしたいならGCPが有力候補になる <sup class="cite"><a id="cite-1" href="#ref-1" style="color:#3654D6">[1]</a></sup><sup class="cite"><a id="cite-4" href="#ref-4" style="color:#3654D6">[4]</a></sup><sup class="cite"><a id="cite-5" href="#ref-5" style="color:#3654D6">[5]</a></sup>。実務では一つを深く学び、その後に他クラウドへ横展開するほうが効率的だという見方も示されている <sup class="cite"><a id="cite-5" href="#ref-5" style="color:#3654D6">[5]</a></sup>。結局のところ、AI時代のクラウド学習は「ブランド選び」ではなく、「自分の業務と将来のAI基盤に合うか」を軸に決めるのが最適解に近い。</p></div>
 
   
   <div class="references">
@@ -46,43 +45,38 @@
     <ol>
       
       <li id="ref-1">
-        <a href="https://www.llms.blog/posts/nine-cents-a-gigabyte-then-zero-the-cloud-egress-price-list-for-ai-workloads-in-late-2026" target="_blank" rel="noopener noreferrer">Nine Cents a Gigabyte, Then Zero: The Cloud Egress Price List for AI Workloads in Late 2026 | LLMs Blog</a>
-        <span class="ref-source">— LLMs Blog</span>
+        <a href="https://www.techrev.us/blog/aws-vs-azure-vs-google-cloud-2027" target="_blank" rel="noopener noreferrer">AWS vs Azure vs Google Cloud 2027: Which Fits Your App? - TechRev-Blog</a>
+        <span class="ref-source">— TechRev-Blog</span>
       </li>
       
       <li id="ref-2">
-        <a href="https://www.growthcentr.com/aws-vs-azure-b2b-saas" target="_blank" rel="noopener noreferrer">AWS vs Azure for B2B SaaS in 2026: Pricing, AI and Verdict</a>
-        <span class="ref-source">— GrowthCentr</span>
+        <a href="https://www.b2bcentr.com/aws-trainium-vs-google-cloud-tpu-pricing-benchmarks" target="_blank" rel="noopener noreferrer">AWS Trainium vs Google Cloud TPU Pricing in 2027: Non-NVIDIA AI Chip Benchmarks</a>
+        <span class="ref-source">— B2BCentr</span>
       </li>
       
       <li id="ref-3">
-        <a href="https://clouddeckcalc.com/benchmarks/cloud-tco" target="_blank" rel="noopener noreferrer">Egress, Commitments &amp; Storage Benchmarks | CloudDeckCalc</a>
-        <span class="ref-source">— CloudDeckCalc</span>
+        <a href="https://www.weex.com/learn/articles/microsoft-stock-price-prediction-2026-2027-can-msft-reach-600-after-the-azure-beat-yajkeyc6t0x8xgcdhh136acy" target="_blank" rel="noopener noreferrer">Microsoft Stock Price Prediction 2026-2027: Can MSFT Reach $600 After the Azure Beat?</a>
+        <span class="ref-source">— Weex</span>
       </li>
       
       <li id="ref-4">
-        <a href="https://backupstorageprices.com/object-storage-egress-fees" target="_blank" rel="noopener noreferrer">Object storage egress fees by provider</a>
-        <span class="ref-source">— backupstorageprices.com</span>
+        <a href="https://softaims.com/blog/aws-vs-azure" target="_blank" rel="noopener noreferrer">AWS vs Azure: Key Differences and Which to Choose</a>
+        <span class="ref-source">— SoftAims</span>
       </li>
       
       <li id="ref-5">
-        <a href="https://getdeploying.com/aws-vs-leaseweb" target="_blank" rel="noopener noreferrer">AWS vs Leaseweb: Pricing &amp; Pros (2026)</a>
-        <span class="ref-source">— GetDeploying</span>
+        <a href="https://www.youtube.com/watch?v=_v6ey-aG8v8" target="_blank" rel="noopener noreferrer">Which Cloud Should Data Engineers Learn First in 2027? AWS vs Azure vs GCP</a>
+        <span class="ref-source">— YouTube</span>
       </li>
       
       <li id="ref-6">
-        <a href="https://dev.to/vitaly_bykov_dd10957baace/running-aws-gcp-and-azure-together-46lc" target="_blank" rel="noopener noreferrer">Running AWS, GCP and Azure Together - DEV Community</a>
-        <span class="ref-source">— DEV Community</span>
+        <a href="https://www.techwrix.com/aws-vs-azure-vs-gcp-which-cloud-platform-should-you-learn" target="_blank" rel="noopener noreferrer">AWS vs Azure vs GCP in 2027: Which Cloud Should You Learn?</a>
+        <span class="ref-source">— TechWrix</span>
       </li>
       
       <li id="ref-7">
-        <a href="https://weshallneversurrender.com/aws-alternative-2026-pricing" target="_blank" rel="noopener noreferrer">AWS Alternative in 2026: Hetzner, DigitalOcean, Render or R2 — Priced by Workload | Decided Daily — AI &amp; Tech Hot Topics</a>
-        <span class="ref-source">— Decided Daily</span>
-      </li>
-      
-      <li id="ref-8">
-        <a href="https://getdeploying.com/google-cloud-vs-sevalla" target="_blank" rel="noopener noreferrer">Google Cloud vs Sevalla: Pricing &amp; Pros (2026)</a>
-        <span class="ref-source">— GetDeploying</span>
+        <a href="https://tech-insider.org/google-cloud-market-share-37-billion-q4-projection-azure-synergy-16-percent" target="_blank" rel="noopener noreferrer">Google Cloud Market Share: $37B Q4 Pass Is a Forecast</a>
+        <span class="ref-source">— Tech Insider</span>
       </li>
       
     </ol>
